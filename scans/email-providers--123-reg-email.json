@@ -33,7 +33,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-11-28T13:06:52.122Z",
+    "tested_at": "2026-11-29T13:27:48.070Z",
     "imap": {
       "host": "imap.secureserver.net",
       "port": 993,
@@ -81,14 +81,14 @@
   },
   "mail_domain": "123-reg.co.uk",
   "observatory": {
-    "grade": "F",
-    "score": 0,
-    "tests_passed": 5,
+    "grade": "D",
+    "score": 35,
+    "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.123-reg.co.uk",
-    "tested_at": "2026-11-16T12:50:00.553Z"
+    "tested_at": "2026-11-29T13:27:45.217Z"
   },
-  "scanned_at": "2026-11-28T13:06:53.209Z",
+  "scanned_at": "2026-11-29T13:27:49.259Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

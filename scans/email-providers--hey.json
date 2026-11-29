@@ -33,7 +33,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-11-28T13:07:02.157Z",
+    "tested_at": "2026-11-29T13:27:58.156Z",
     "imap": {
       "offered": false
     },
@@ -51,9 +51,9 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.hey.com",
-    "tested_at": "2026-11-16T12:50:05.732Z"
+    "tested_at": "2026-11-29T13:27:49.355Z"
   },
-  "scanned_at": "2026-11-28T13:07:02.158Z",
+  "scanned_at": "2026-11-29T13:27:58.156Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

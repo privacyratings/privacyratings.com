@@ -34,7 +34,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-11-28T13:07:00.918Z",
+    "tested_at": "2026-11-29T13:27:57.143Z",
     "imap": {
       "host": "imap.gmx.com",
       "port": 993,
@@ -92,9 +92,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.gmx.com",
-    "tested_at": "2026-11-16T12:50:04.827Z"
+    "tested_at": "2026-11-29T13:27:49.050Z"
   },
-  "scanned_at": "2026-11-28T13:07:03.410Z",
+  "scanned_at": "2026-11-29T13:27:59.611Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

@@ -3,9 +3,9 @@
     "repo": "vercel/next.js",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-11-03T01:39:33.063Z"
+    "checked_at": "2026-11-29T13:27:45.513Z"
   },
-  "scanned_at": "2026-11-03T01:40:34.100Z",
+  "scanned_at": "2026-11-29T13:27:45.513Z",
   "trackers": {
     "url": "https://nextjs.org/docs/app/api-reference/turbopack",
     "found": [],

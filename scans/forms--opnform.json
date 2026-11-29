@@ -21,7 +21,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=opnform.com",
     "tested_at": "2026-11-26T13:57:24.973Z"
   },
-  "scanned_at": "2026-11-26T13:57:26.725Z",
+  "scanned_at": "2026-11-29T13:40:23.033Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,

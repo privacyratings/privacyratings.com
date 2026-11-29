@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=docs.proton.me",
     "tested_at": "2026-11-25T14:29:33.547Z"
   },
-  "scanned_at": "2026-11-25T14:29:34.983Z",
+  "scanned_at": "2026-11-29T13:33:52.071Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=docs.proton.me&hideResults=on",
-    "tested_at": "2026-11-14T11:43:14.061Z"
+    "tested_at": "2026-11-29T13:33:52.071Z"
   },
   "trackers": {
     "url": "https://proton.me/drive/docs",

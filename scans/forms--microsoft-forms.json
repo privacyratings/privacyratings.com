@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=forms.cloud.microsoft",
     "tested_at": "2026-11-26T13:57:24.531Z"
   },
-  "scanned_at": "2026-11-26T13:57:24.842Z",
+  "scanned_at": "2026-11-29T13:40:29.863Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=forms.cloud.microsoft&hideResults=on",
-    "tested_at": "2026-11-14T11:46:21.093Z"
+    "tested_at": "2026-11-29T13:40:29.863Z"
   },
   "trackers": {
     "url": "https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes",

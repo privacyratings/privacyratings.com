@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.vultr.com",
-    "tested_at": "2026-11-16T12:50:15.774Z"
+    "tested_at": "2026-11-29T13:27:58.994Z"
   },
-  "scanned_at": "2026-11-28T13:18:40.530Z",
+  "scanned_at": "2026-11-29T13:27:59.147Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,

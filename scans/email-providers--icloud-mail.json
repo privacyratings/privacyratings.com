@@ -40,7 +40,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-11-28T13:07:03.464Z",
+    "tested_at": "2026-11-29T13:27:59.443Z",
     "imap": {
       "host": "imap.mail.me.com",
       "port": 993,
@@ -61,8 +61,8 @@
     },
     "smtp": {
       "host": "smtp.mail.me.com",
-      "port": 465,
-      "tls": "implicit",
+      "port": 587,
+      "tls": "starttls",
       "extensions": [
         "PIPELINING",
         "SIZE",
@@ -83,9 +83,9 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.icloud.com",
-    "tested_at": "2026-11-16T12:50:05.788Z"
+    "tested_at": "2026-11-29T13:27:49.927Z"
   },
-  "scanned_at": "2026-11-28T13:07:04.001Z",
+  "scanned_at": "2026-11-29T13:28:15.369Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

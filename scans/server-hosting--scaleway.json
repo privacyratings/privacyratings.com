@@ -8,19 +8,19 @@
     }
   },
   "observatory": {
-    "grade": "B",
-    "score": 75,
-    "tests_passed": 10,
+    "grade": "D",
+    "score": 30,
+    "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=console.scaleway.com",
-    "tested_at": "2026-11-16T12:50:14.090Z"
+    "tested_at": "2026-11-29T13:27:57.039Z"
   },
-  "scanned_at": "2026-11-28T13:17:23.406Z",
+  "scanned_at": "2026-11-29T13:31:56.488Z",
   "ssllabs": {
-    "grade": "A+",
+    "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=console.scaleway.com&hideResults=on",
-    "tested_at": "2026-11-13T12:22:50.438Z"
+    "tested_at": "2026-11-29T13:31:56.488Z"
   },
   "trackers": {
     "url": "https://www.scaleway.com/en/",

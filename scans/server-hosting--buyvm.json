@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=my.frantech.ca",
-    "tested_at": "2026-11-16T12:50:13.591Z"
+    "tested_at": "2026-11-29T13:27:55.762Z"
   },
-  "scanned_at": "2026-11-27T14:11:11.652Z",
+  "scanned_at": "2026-11-29T13:27:56.595Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 1,

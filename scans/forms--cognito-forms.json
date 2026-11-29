@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.cognitoforms.com",
     "tested_at": "2026-11-25T14:29:45.546Z"
   },
-  "scanned_at": "2026-11-25T14:29:46.441Z",
+  "scanned_at": "2026-11-29T13:37:28.083Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.cognitoforms.com&hideResults=on",
-    "tested_at": "2026-11-14T11:46:14.807Z"
+    "tested_at": "2026-11-29T13:37:28.083Z"
   },
   "trackers": {
     "url": "https://www.cognitoforms.com",

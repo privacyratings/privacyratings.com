@@ -13,14 +13,14 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=hub.upcloud.com",
-    "tested_at": "2026-11-16T12:50:15.241Z"
+    "tested_at": "2026-11-29T13:27:58.486Z"
   },
-  "scanned_at": "2026-11-28T13:17:50.055Z",
+  "scanned_at": "2026-11-29T13:33:47.904Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=hub.upcloud.com&hideResults=on",
-    "tested_at": "2026-11-13T12:30:17.169Z"
+    "tested_at": "2026-11-29T13:33:47.904Z"
   },
   "trackers": {
     "url": "https://upcloud.com",

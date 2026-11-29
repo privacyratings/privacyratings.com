@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=libretranslate.com",
     "tested_at": "2026-11-26T13:57:33.708Z"
   },
-  "scanned_at": "2026-11-26T13:57:35.808Z",
+  "scanned_at": "2026-11-29T13:37:59.027Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=libretranslate.com&hideResults=on",
-    "tested_at": "2026-11-15T12:02:55.778Z"
+    "tested_at": "2026-11-29T13:37:59.026Z"
   },
   "trackers": {
     "url": "https://libretranslate.com",

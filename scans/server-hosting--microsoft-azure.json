@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=portal.azure.com",
-    "tested_at": "2026-11-16T12:50:13.525Z"
+    "tested_at": "2026-11-29T13:27:56.639Z"
   },
-  "scanned_at": "2026-11-27T14:11:11.209Z",
+  "scanned_at": "2026-11-29T13:27:56.857Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

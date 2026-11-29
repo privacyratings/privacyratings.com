@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=dash.bunny.net",
     "tested_at": "2026-11-23T14:45:59.113Z"
   },
-  "scanned_at": "2026-11-28T13:09:53.672Z",
+  "scanned_at": "2026-11-29T13:27:45.611Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=dash.bunny.net&hideResults=on",
-    "tested_at": "2026-11-13T12:16:53.697Z"
+    "tested_at": "2026-11-29T13:27:45.610Z"
   },
   "trackers": {
     "url": "https://bunny.net/dns/",

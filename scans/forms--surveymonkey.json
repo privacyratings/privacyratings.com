@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.surveymonkey.com",
     "tested_at": "2026-11-26T13:57:28.703Z"
   },
-  "scanned_at": "2026-11-26T13:57:29.048Z",
+  "scanned_at": "2026-11-29T13:44:47.919Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.surveymonkey.com&hideResults=on",
-    "tested_at": "2026-11-14T11:48:20.035Z"
+    "tested_at": "2026-11-29T13:44:47.918Z"
   },
   "trackers": {
     "url": "https://www.surveymonkey.com",

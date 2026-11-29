@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=bookings.cloud.microsoft",
     "tested_at": "2026-11-25T14:29:24.037Z"
   },
-  "scanned_at": "2026-11-25T14:29:24.491Z",
+  "scanned_at": "2026-11-29T13:29:26.269Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 16,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=bookings.cloud.microsoft&hideResults=on",
-    "tested_at": "2026-11-14T11:48:14.089Z"
+    "tested_at": "2026-11-29T13:29:26.269Z"
   },
   "trackers": {
     "url": "https://www.microsoft.com/en-us/microsoft-365/business/scheduling-and-booking-app",
