@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=dashboard.heimdalsecurity.com",
-    "tested_at": "2026-11-17T13:31:49.707Z"
+    "tested_at": "2026-11-30T15:34:46.655Z"
   },
-  "scanned_at": "2026-11-17T13:34:01.535Z",
+  "scanned_at": "2026-11-30T15:34:49.460Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

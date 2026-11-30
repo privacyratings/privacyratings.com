@@ -3,9 +3,9 @@
     "repo": "electron/electron",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-11-03T01:39:34.649Z"
+    "checked_at": "2026-11-30T15:34:35.422Z"
   },
-  "scanned_at": "2026-11-03T01:40:35.227Z",
+  "scanned_at": "2026-11-30T15:34:35.422Z",
   "trackers": {
     "url": "https://www.electronjs.org",
     "found": [

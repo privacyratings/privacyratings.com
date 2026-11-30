@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.signwell.com",
     "tested_at": "2026-11-25T14:29:43.255Z"
   },
-  "scanned_at": "2026-11-29T13:37:58.220Z",
+  "scanned_at": "2026-11-30T15:41:12.010Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.signwell.com&hideResults=on",
-    "tested_at": "2026-11-14T11:50:12.915Z"
+    "tested_at": "2026-11-30T15:41:12.010Z"
   },
   "trackers": {
     "url": "https://www.signwell.com",

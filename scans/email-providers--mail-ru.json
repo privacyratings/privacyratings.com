@@ -32,7 +32,7 @@
         },
         "submission": {
           "host": "smtp.mail.ru",
-          "port": 2525
+          "port": 25
         },
         "imaps": {
           "host": "imap.mail.ru",
@@ -48,7 +48,7 @@
         }
       }
     },
-    "tested_at": "2026-11-29T13:28:21.723Z",
+    "tested_at": "2026-11-30T15:35:03.873Z",
     "imap": {
       "host": "imap.mail.ru",
       "port": 993,
@@ -103,7 +103,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mail.ru",
     "tested_at": "2026-11-29T13:27:51.960Z"
   },
-  "scanned_at": "2026-11-29T13:28:26.091Z",
+  "scanned_at": "2026-11-30T15:35:06.981Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 6,

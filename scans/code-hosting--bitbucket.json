@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=bitbucket.org",
     "tested_at": "2026-11-27T13:56:36.642Z"
   },
-  "scanned_at": "2026-11-27T13:56:37.877Z",
+  "scanned_at": "2026-11-30T15:44:29.106Z",
   "ssllabs": {
     "grade": "A+",
-    "endpoints": 4,
+    "endpoints": 6,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=bitbucket.org&hideResults=on",
-    "tested_at": "2026-11-15T12:15:48.273Z"
+    "tested_at": "2026-11-30T15:44:29.106Z"
   },
   "trackers": {
     "url": "https://bitbucket.org",

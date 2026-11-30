@@ -39,7 +39,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-11-28T13:07:40.146Z",
+    "tested_at": "2026-11-30T15:35:24.656Z",
     "imap": {
       "offered": false
     },
@@ -57,9 +57,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=relay.firefox.com",
-    "tested_at": "2026-11-17T13:31:44.458Z"
+    "tested_at": "2026-11-30T15:34:42.427Z"
   },
-  "scanned_at": "2026-11-28T13:07:40.146Z",
+  "scanned_at": "2026-11-30T15:35:24.656Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 8,

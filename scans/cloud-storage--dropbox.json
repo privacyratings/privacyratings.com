@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.dropbox.com",
     "tested_at": "2026-11-26T13:57:54.227Z"
   },
-  "scanned_at": "2026-11-26T13:57:55.625Z",
+  "scanned_at": "2026-11-30T15:41:12.311Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.dropbox.com&hideResults=on",
-    "tested_at": "2026-11-15T12:09:52.455Z"
+    "tested_at": "2026-11-30T15:41:12.311Z"
   },
   "trackers": {
     "url": "https://www.dropbox.com",

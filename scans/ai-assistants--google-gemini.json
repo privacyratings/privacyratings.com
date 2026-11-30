@@ -7,12 +7,12 @@
       "tested_at": "2026-11-24T15:33:17.285Z"
     }
   },
-  "scanned_at": "2026-11-29T13:28:29.952Z",
+  "scanned_at": "2026-11-30T15:40:47.608Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 16,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=gemini.google.com&hideResults=on",
-    "tested_at": "2026-11-15T12:05:16.930Z"
+    "tested_at": "2026-11-30T15:40:47.608Z"
   },
   "trackers": {
     "error": "Parse Error: Header overflow",

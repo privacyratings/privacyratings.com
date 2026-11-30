@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=onedrive.live.com",
     "tested_at": "2026-11-27T13:56:32.125Z"
   },
-  "scanned_at": "2026-11-27T13:56:35.764Z",
+  "scanned_at": "2026-11-30T15:44:12.806Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=onedrive.live.com&hideResults=on",
-    "tested_at": "2026-11-15T12:13:03.310Z"
+    "tested_at": "2026-11-30T15:44:12.805Z"
   },
   "trackers": {
     "url": "https://www.microsoft.com/en-us/microsoft-365/onedrive/online-cloud-storage",

@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.fortimailcloud.com",
-    "tested_at": "2026-11-17T13:31:49.483Z"
+    "tested_at": "2026-11-30T15:34:46.298Z"
   },
-  "scanned_at": "2026-11-22T12:41:20.878Z",
+  "scanned_at": "2026-11-30T15:34:46.556Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

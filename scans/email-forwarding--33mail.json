@@ -39,7 +39,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-11-28T13:07:38.032Z",
+    "tested_at": "2026-11-30T15:35:23.406Z",
     "imap": {
       "offered": false
     },
@@ -57,9 +57,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.33mail.com",
-    "tested_at": "2026-11-17T13:31:43.453Z"
+    "tested_at": "2026-11-30T15:34:40.668Z"
   },
-  "scanned_at": "2026-11-28T13:07:38.033Z",
+  "scanned_at": "2026-11-30T15:35:23.406Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 2,

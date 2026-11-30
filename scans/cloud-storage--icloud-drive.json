@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.icloud.com",
     "tested_at": "2026-11-27T13:56:27.467Z"
   },
-  "scanned_at": "2026-11-27T13:56:27.782Z",
+  "scanned_at": "2026-11-30T15:41:27.880Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.icloud.com&hideResults=on",
-    "tested_at": "2026-11-15T12:09:02.693Z"
+    "tested_at": "2026-11-30T15:41:27.880Z"
   },
   "trackers": {
     "url": "https://www.icloud.com/iclouddrive",

@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=copilot.microsoft.com",
     "tested_at": "2026-11-26T13:57:51.506Z"
   },
-  "scanned_at": "2026-11-26T13:57:52.047Z",
+  "scanned_at": "2026-11-30T15:48:04.026Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=copilot.microsoft.com&hideResults=on",
-    "tested_at": "2026-11-15T12:06:35.270Z"
+    "tested_at": "2026-11-30T15:48:04.025Z"
   },
   "trackers": {
     "url": "https://copilot.com/?fromcode=cmmlf487uwy&sessionId=0c518d9d-e18a-4f62-8e48-af3bf34d1bb1&",

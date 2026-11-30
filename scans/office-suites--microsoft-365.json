@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=m365.cloud.microsoft",
     "tested_at": "2026-11-25T14:29:32.899Z"
   },
-  "scanned_at": "2026-11-29T13:34:22.520Z",
+  "scanned_at": "2026-11-30T15:34:35.264Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=m365.cloud.microsoft&hideResults=on",
-    "tested_at": "2026-11-15T11:59:11.672Z"
+    "tested_at": "2026-11-30T15:34:35.264Z"
   },
   "trackers": {
     "url": "https://www.microsoft.com/en-us/microsoft-365",

@@ -3,9 +3,9 @@
     "repo": "dotnet/maui",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-11-03T01:39:35.331Z"
+    "checked_at": "2026-11-30T15:34:36.632Z"
   },
-  "scanned_at": "2026-11-03T01:40:36.159Z",
+  "scanned_at": "2026-11-30T15:34:36.632Z",
   "trackers": {
     "url": "https://dotnet.microsoft.com/en-us/apps/maui",
     "found": [],

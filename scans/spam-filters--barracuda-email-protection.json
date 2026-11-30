@@ -13,9 +13,9 @@
     "tests_passed": 7,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=us.ess.barracudanetworks.com",
-    "tested_at": "2026-11-17T13:31:45.203Z"
+    "tested_at": "2026-11-30T15:34:43.482Z"
   },
-  "scanned_at": "2026-11-22T12:38:54.986Z",
+  "scanned_at": "2026-11-30T15:34:44.419Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,

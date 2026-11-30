@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=github.com",
     "tested_at": "2026-11-24T14:55:57.405Z"
   },
-  "scanned_at": "2026-11-24T14:56:07.312Z",
+  "scanned_at": "2026-11-30T15:44:29.173Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=github.com&hideResults=on",
-    "tested_at": "2026-11-16T12:53:04.702Z"
+    "tested_at": "2026-11-30T15:44:29.173Z"
   },
   "trackers": {
     "url": "https://github.com",

@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=claude.ai",
     "tested_at": "2026-11-26T13:57:41.303Z"
   },
-  "scanned_at": "2026-11-26T13:57:41.513Z",
+  "scanned_at": "2026-11-30T15:40:46.935Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=claude.ai&hideResults=on",
-    "tested_at": "2026-11-15T12:05:14.566Z"
+    "tested_at": "2026-11-30T15:40:46.935Z"
   },
   "trackers": {
     "url": "https://claude.ai/login",
