@@ -98,6 +98,22 @@
       "request_id": "ee2ad5b797914b99a6ae76002d8f3add",
       "status": "done",
       "finished_at": "2026-11-24T15:33:17.691Z"
+    },
+    {
+      "kind": "web",
+      "submitted_at": "2026-12-01T23:00:39.131Z",
+      "domains": 444,
+      "request_id": "9d4838ec62174930b6c0b02d77aa168d",
+      "status": "done",
+      "finished_at": "2026-12-01T23:50:50.693Z"
+    },
+    {
+      "kind": "mail",
+      "submitted_at": "2026-12-01T23:00:39.722Z",
+      "domains": 48,
+      "request_id": "4cc7b4cf338f4c36a1682babb98ca61e",
+      "status": "done",
+      "finished_at": "2026-12-01T23:50:51.009Z"
     }
   ]
 }

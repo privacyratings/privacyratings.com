@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 47,
-      "report": "https://batch.internet.nl/site/mailgun.com/23093708/",
-      "tested_at": "2026-11-24T15:33:17.285Z"
+      "report": "https://batch.internet.nl/site/mailgun.com/23247087/",
+      "tested_at": "2026-12-01T23:50:50.576Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mailgun.com",
-    "tested_at": "2026-11-18T13:08:29.588Z"
+    "tested_at": "2026-12-01T22:44:43.090Z"
   },
-  "scanned_at": "2026-11-22T12:41:56.444Z",
+  "scanned_at": "2026-12-01T22:44:45.080Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

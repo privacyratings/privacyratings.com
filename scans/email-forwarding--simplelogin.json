@@ -8,14 +8,14 @@
   },
   "internetnl": {
     "web": {
-      "score": 74,
-      "report": "https://batch.internet.nl/site/simplelogin.io/23093771/",
-      "tested_at": "2026-11-24T15:33:17.285Z"
+      "score": 82,
+      "report": "https://batch.internet.nl/site/simplelogin.io/23245802/",
+      "tested_at": "2026-12-01T23:50:50.576Z"
     },
     "mail": {
       "score": 90,
-      "report": "https://batch.internet.nl/mail/simplelogin.io/23151598/",
-      "tested_at": "2026-11-24T15:33:17.678Z"
+      "report": "https://batch.internet.nl/mail/simplelogin.io/23256313/",
+      "tested_at": "2026-12-01T23:50:50.996Z"
     }
   },
   "mail": {
@@ -60,12 +60,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=simplelogin.io",
     "tested_at": "2026-11-30T15:34:42.989Z"
   },
-  "scanned_at": "2026-11-30T15:35:25.845Z",
+  "scanned_at": "2026-12-01T22:44:35.770Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=simplelogin.io&hideResults=on",
-    "tested_at": "2026-11-17T13:33:43.648Z"
+    "tested_at": "2026-12-01T22:44:35.770Z"
   },
   "trackers": {
     "url": "https://simplelogin.io",

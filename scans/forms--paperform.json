@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 62,
-      "report": "https://batch.internet.nl/site/paperform.co/23093861/",
-      "tested_at": "2026-11-24T15:33:17.285Z"
+      "report": "https://batch.internet.nl/site/paperform.co/23246795/",
+      "tested_at": "2026-12-01T23:50:50.576Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=paperform.co",
     "tested_at": "2026-11-26T13:57:26.837Z"
   },
-  "scanned_at": "2026-11-26T13:57:27.509Z",
+  "scanned_at": "2026-12-01T22:46:16.976Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=paperform.co&hideResults=on",
-    "tested_at": "2026-11-16T12:57:08.646Z"
+    "tested_at": "2026-12-01T22:46:16.976Z"
   },
   "trackers": {
     "url": "https://paperform.co",

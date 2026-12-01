@@ -3,13 +3,13 @@
   "internetnl": {
     "mail": {
       "score": 69,
-      "report": "https://batch.internet.nl/mail/privatemail.com/23151632/",
-      "tested_at": "2026-11-24T15:33:17.678Z"
+      "report": "https://batch.internet.nl/mail/privatemail.com/23256384/",
+      "tested_at": "2026-12-01T23:50:50.996Z"
     },
     "web": {
       "score": 75,
-      "report": "https://batch.internet.nl/site/privatemail.com/23093889/",
-      "tested_at": "2026-11-24T15:33:17.285Z"
+      "report": "https://batch.internet.nl/site/privatemail.com/23247152/",
+      "tested_at": "2026-12-01T23:50:50.576Z"
     }
   },
   "mail": {
@@ -34,7 +34,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-11-30T15:35:14.908Z",
+    "tested_at": "2026-12-01T22:45:23.326Z",
     "imap": {
       "host": null,
       "error": "No server found (set a host in the rating file or publish RFC 6186 SRV records)"
@@ -57,7 +57,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=privatemail.com",
     "tested_at": "2026-11-30T15:34:35.322Z"
   },
-  "scanned_at": "2026-11-30T15:35:14.908Z",
+  "scanned_at": "2026-12-01T22:45:23.326Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,

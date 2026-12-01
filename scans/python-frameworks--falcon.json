@@ -3,9 +3,9 @@
     "repo": "falconry/falcon",
     "license": "Apache-2.0",
     "archived": false,
-    "checked_at": "2026-11-03T01:39:36.059Z"
+    "checked_at": "2026-12-01T22:44:35.450Z"
   },
-  "scanned_at": "2026-11-03T01:40:37.272Z",
+  "scanned_at": "2026-12-01T22:44:35.450Z",
   "trackers": {
     "url": "https://falconframework.org",
     "found": [

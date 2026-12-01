@@ -9,8 +9,8 @@
   "internetnl": {
     "web": {
       "score": 80,
-      "report": "https://batch.internet.nl/site/matomo.org/23094073/",
-      "tested_at": "2026-11-24T15:33:17.285Z"
+      "report": "https://batch.internet.nl/site/matomo.org/23247294/",
+      "tested_at": "2026-12-01T23:50:50.576Z"
     }
   },
   "observatory": {
@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=matomo.org",
     "tested_at": "2026-11-27T13:56:39.555Z"
   },
-  "scanned_at": "2026-11-27T13:56:43.285Z",
+  "scanned_at": "2026-12-01T22:50:17.294Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 12,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=matomo.org&hideResults=on",
-    "tested_at": "2026-11-16T13:09:34.219Z"
+    "tested_at": "2026-12-01T22:50:17.294Z"
   },
   "trackers": {
     "url": "https://matomo.org",

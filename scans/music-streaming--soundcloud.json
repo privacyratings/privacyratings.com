@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 66,
-      "report": "https://batch.internet.nl/site/soundcloud.com/23093711/",
-      "tested_at": "2026-11-24T15:33:17.285Z"
+      "report": "https://batch.internet.nl/site/soundcloud.com/23246176/",
+      "tested_at": "2026-12-01T23:50:50.576Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=soundcloud.com",
     "tested_at": "2026-11-28T13:07:29.835Z"
   },
-  "scanned_at": "2026-11-28T13:07:30.958Z",
+  "scanned_at": "2026-12-01T22:55:25.011Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=soundcloud.com&hideResults=on",
-    "tested_at": "2026-11-16T13:02:14.392Z"
+    "tested_at": "2026-12-01T22:55:25.011Z"
   },
   "trackers": {
     "url": "https://soundcloud.com",

@@ -3,13 +3,13 @@
   "internetnl": {
     "web": {
       "score": 86,
-      "report": "https://batch.internet.nl/site/disroot.org/23093701/",
-      "tested_at": "2026-11-24T15:33:17.285Z"
+      "report": "https://batch.internet.nl/site/disroot.org/23246778/",
+      "tested_at": "2026-12-01T23:50:50.576Z"
     },
     "mail": {
-      "score": 88,
-      "report": "https://batch.internet.nl/mail/disroot.org/23151595/",
-      "tested_at": "2026-11-24T15:33:17.678Z"
+      "score": 84,
+      "report": "https://batch.internet.nl/mail/disroot.org/23256266/",
+      "tested_at": "2026-12-01T23:50:50.996Z"
     }
   },
   "mail": {
@@ -42,7 +42,7 @@
         }
       }
     },
-    "tested_at": "2026-11-30T15:34:39.706Z",
+    "tested_at": "2026-12-01T22:44:43.331Z",
     "imap": {
       "host": "disroot.org",
       "port": 993,
@@ -100,7 +100,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=disroot.org",
     "tested_at": "2026-11-29T13:27:47.365Z"
   },
-  "scanned_at": "2026-11-30T15:34:41.996Z",
+  "scanned_at": "2026-12-01T22:44:45.800Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

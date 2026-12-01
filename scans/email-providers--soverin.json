@@ -3,13 +3,13 @@
   "internetnl": {
     "mail": {
       "score": 100,
-      "report": "https://batch.internet.nl/mail/soverin.nl/23151604/",
-      "tested_at": "2026-11-24T15:33:17.678Z"
+      "report": "https://batch.internet.nl/mail/soverin.nl/23256292/",
+      "tested_at": "2026-12-01T23:50:50.996Z"
     },
     "web": {
       "score": 100,
-      "report": "https://batch.internet.nl/site/soverin.com/23093875/",
-      "tested_at": "2026-11-24T15:33:17.285Z"
+      "report": "https://batch.internet.nl/site/soverin.com/23246882/",
+      "tested_at": "2026-12-01T23:50:50.576Z"
     }
   },
   "mail": {
@@ -42,7 +42,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-11-29T13:28:41.619Z",
+    "tested_at": "2026-12-01T22:45:31.694Z",
     "imap": {
       "host": "imap.soverin.net",
       "port": 993,
@@ -89,7 +89,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=soverin.com",
     "tested_at": "2026-11-30T15:34:38.118Z"
   },
-  "scanned_at": "2026-11-30T15:34:41.048Z",
+  "scanned_at": "2026-12-01T22:45:32.826Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

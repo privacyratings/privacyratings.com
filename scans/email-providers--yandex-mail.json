@@ -2,14 +2,14 @@
   "domain": "mail.yandex.com",
   "internetnl": {
     "web": {
-      "score": 75,
-      "report": "https://batch.internet.nl/site/mail.yandex.com/23093699/",
-      "tested_at": "2026-11-24T15:33:17.285Z"
+      "score": 60,
+      "report": "https://batch.internet.nl/site/mail.yandex.com/23246379/",
+      "tested_at": "2026-12-01T23:50:50.576Z"
     },
     "mail": {
       "score": 74,
-      "report": "https://batch.internet.nl/mail/yandex.com/23151613/",
-      "tested_at": "2026-11-24T15:33:17.678Z"
+      "report": "https://batch.internet.nl/mail/yandex.com/23256288/",
+      "tested_at": "2026-12-01T23:50:50.996Z"
     }
   },
   "mail": {

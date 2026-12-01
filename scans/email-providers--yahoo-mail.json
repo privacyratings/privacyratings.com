@@ -3,13 +3,13 @@
   "internetnl": {
     "web": {
       "score": 51,
-      "report": "https://batch.internet.nl/site/mail.yahoo.com/23093641/",
-      "tested_at": "2026-11-24T15:33:17.285Z"
+      "report": "https://batch.internet.nl/site/mail.yahoo.com/23247099/",
+      "tested_at": "2026-12-01T23:50:50.576Z"
     },
     "mail": {
-      "score": 26,
-      "report": "https://batch.internet.nl/mail/yahoo.com/23151629/",
-      "tested_at": "2026-11-24T15:33:17.678Z"
+      "score": 30,
+      "report": "https://batch.internet.nl/mail/yahoo.com/23256385/",
+      "tested_at": "2026-12-01T23:50:50.996Z"
     }
   },
   "mail": {
@@ -17,8 +17,8 @@
       "domain": "yahoo.com",
       "dnssec": false,
       "mx": [
-        "mta6.am0.yahoodns.net",
         "mta7.am0.yahoodns.net",
+        "mta6.am0.yahoodns.net",
         "mta5.am0.yahoodns.net"
       ],
       "spf": true,
@@ -35,7 +35,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-11-29T13:28:48.880Z",
+    "tested_at": "2026-12-01T22:45:36.207Z",
     "imap": {
       "host": "imap.mail.yahoo.com",
       "port": 993,
@@ -105,7 +105,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mail.yahoo.com",
     "tested_at": "2026-11-30T15:34:39.635Z"
   },
-  "scanned_at": "2026-11-30T15:34:39.986Z",
+  "scanned_at": "2026-12-01T22:45:37.373Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

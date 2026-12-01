@@ -3,9 +3,9 @@
     "repo": "tornadoweb/tornado",
     "license": "Apache-2.0",
     "archived": false,
-    "checked_at": "2026-11-03T01:39:36.788Z"
+    "checked_at": "2026-12-01T22:44:36.399Z"
   },
-  "scanned_at": "2026-11-03T01:40:38.213Z",
+  "scanned_at": "2026-12-01T22:44:36.399Z",
   "trackers": {
     "url": "https://www.tornadoweb.org/en/stable/",
     "found": [],

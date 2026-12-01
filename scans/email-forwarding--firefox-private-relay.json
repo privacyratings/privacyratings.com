@@ -9,13 +9,13 @@
   "internetnl": {
     "web": {
       "score": 75,
-      "report": "https://batch.internet.nl/site/relay.firefox.com/23093661/",
-      "tested_at": "2026-11-24T15:33:17.285Z"
+      "report": "https://batch.internet.nl/site/relay.firefox.com/23245631/",
+      "tested_at": "2026-12-01T23:50:50.576Z"
     },
     "mail": {
       "score": 67,
-      "report": "https://batch.internet.nl/mail/mozmail.com/23151635/",
-      "tested_at": "2026-11-24T15:33:17.678Z"
+      "report": "https://batch.internet.nl/mail/mozmail.com/23256254/",
+      "tested_at": "2026-12-01T23:50:50.996Z"
     }
   },
   "mail": {

@@ -3,9 +3,9 @@
     "repo": "django/django",
     "license": "BSD-3-Clause",
     "archived": false,
-    "checked_at": "2026-11-03T01:39:35.986Z"
+    "checked_at": "2026-12-01T22:44:35.449Z"
   },
-  "scanned_at": "2026-11-03T01:40:37.132Z",
+  "scanned_at": "2026-12-01T22:44:35.449Z",
   "trackers": {
     "url": "https://www.djangoproject.com",
     "found": [],

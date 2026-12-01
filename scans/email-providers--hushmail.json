@@ -3,13 +3,13 @@
   "internetnl": {
     "mail": {
       "score": 66,
-      "report": "https://batch.internet.nl/mail/hushmail.com/23151620/",
-      "tested_at": "2026-11-24T15:33:17.678Z"
+      "report": "https://batch.internet.nl/mail/hushmail.com/23256234/",
+      "tested_at": "2026-12-01T23:50:50.996Z"
     },
     "web": {
-      "score": 73,
-      "report": "https://batch.internet.nl/site/www.hushmail.com/23093741/",
-      "tested_at": "2026-11-24T15:33:17.285Z"
+      "score": 78,
+      "report": "https://batch.internet.nl/site/www.hushmail.com/23247062/",
+      "tested_at": "2026-12-01T23:50:50.576Z"
     }
   },
   "mail": {
@@ -46,7 +46,7 @@
         }
       }
     },
-    "tested_at": "2026-11-30T15:34:42.627Z",
+    "tested_at": "2026-12-01T22:44:47.198Z",
     "imap": {
       "host": "imap.hushmail.com",
       "port": 993,
@@ -88,7 +88,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.hushmail.com",
     "tested_at": "2026-11-29T13:27:49.767Z"
   },
-  "scanned_at": "2026-11-30T15:34:44.004Z",
+  "scanned_at": "2026-12-01T22:44:48.467Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

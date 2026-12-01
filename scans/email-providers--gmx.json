@@ -3,13 +3,13 @@
   "internetnl": {
     "web": {
       "score": 61,
-      "report": "https://batch.internet.nl/site/www.gmx.com/23093858/",
-      "tested_at": "2026-11-24T15:33:17.285Z"
+      "report": "https://batch.internet.nl/site/www.gmx.com/23247110/",
+      "tested_at": "2026-12-01T23:50:50.576Z"
     },
     "mail": {
-      "score": 54,
-      "report": "https://batch.internet.nl/mail/gmx.com/23151607/",
-      "tested_at": "2026-11-24T15:33:17.678Z"
+      "score": 82,
+      "report": "https://batch.internet.nl/mail/gmx.com/23256280/",
+      "tested_at": "2026-12-01T23:50:50.996Z"
     }
   },
   "mail": {
@@ -34,7 +34,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-11-30T15:34:43.129Z",
+    "tested_at": "2026-12-01T22:44:45.263Z",
     "imap": {
       "host": "imap.gmx.com",
       "port": 993,
@@ -94,7 +94,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.gmx.com",
     "tested_at": "2026-11-29T13:27:49.050Z"
   },
-  "scanned_at": "2026-11-30T15:34:44.731Z",
+  "scanned_at": "2026-12-01T22:44:47.196Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

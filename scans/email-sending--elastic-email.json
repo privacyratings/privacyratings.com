@@ -3,19 +3,19 @@
   "internetnl": {
     "web": {
       "score": 64,
-      "report": "https://batch.internet.nl/site/elasticemail.com/23093720/",
-      "tested_at": "2026-11-24T15:33:17.285Z"
+      "report": "https://batch.internet.nl/site/elasticemail.com/23245605/",
+      "tested_at": "2026-12-01T23:50:50.576Z"
     }
   },
   "observatory": {
-    "grade": "B",
-    "score": 75,
-    "tests_passed": 10,
+    "grade": "B+",
+    "score": 80,
+    "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=elasticemail.com",
-    "tested_at": "2026-11-18T13:08:27.754Z"
+    "tested_at": "2026-12-01T22:44:41.458Z"
   },
-  "scanned_at": "2026-11-22T12:41:56.139Z",
+  "scanned_at": "2026-12-01T22:44:42.903Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

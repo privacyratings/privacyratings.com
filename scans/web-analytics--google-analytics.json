@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 71,
-      "report": "https://batch.internet.nl/site/analytics.google.com/23093674/",
-      "tested_at": "2026-11-24T15:33:17.285Z"
+      "report": "https://batch.internet.nl/site/analytics.google.com/23245900/",
+      "tested_at": "2026-12-01T23:50:50.576Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=analytics.google.com",
     "tested_at": "2026-11-27T13:56:39.016Z"
   },
-  "scanned_at": "2026-11-27T13:56:39.453Z",
+  "scanned_at": "2026-12-01T22:50:16.987Z",
   "ssllabs": {
     "grade": "B",
-    "endpoints": 10,
+    "endpoints": 8,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=analytics.google.com&hideResults=on",
-    "tested_at": "2026-11-16T12:54:51.994Z"
+    "tested_at": "2026-12-01T22:50:16.986Z"
   },
   "trackers": {
     "url": "https://marketingplatform.google.com/about/analytics/",

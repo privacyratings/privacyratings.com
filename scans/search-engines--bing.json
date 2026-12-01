@@ -2,9 +2,9 @@
   "domain": "www.bing.com",
   "internetnl": {
     "web": {
-      "score": 72,
-      "report": "https://batch.internet.nl/site/www.bing.com/23094066/",
-      "tested_at": "2026-11-24T15:33:17.285Z"
+      "score": 75,
+      "report": "https://batch.internet.nl/site/www.bing.com/23246338/",
+      "tested_at": "2026-12-01T23:50:50.576Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.bing.com",
-    "tested_at": "2026-11-18T13:08:33.839Z"
+    "tested_at": "2026-12-01T22:44:48.188Z"
   },
-  "scanned_at": "2026-11-22T12:43:21.441Z",
+  "scanned_at": "2026-12-01T22:44:48.562Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 12,

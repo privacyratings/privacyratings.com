@@ -3,13 +3,13 @@
   "internetnl": {
     "web": {
       "score": 75,
-      "report": "https://batch.internet.nl/site/www.123-reg.co.uk/23094043/",
-      "tested_at": "2026-11-24T15:33:17.285Z"
+      "report": "https://batch.internet.nl/site/www.123-reg.co.uk/23247261/",
+      "tested_at": "2026-12-01T23:50:50.576Z"
     },
     "mail": {
-      "score": 64,
-      "report": "https://batch.internet.nl/mail/123-reg.co.uk/23151599/",
-      "tested_at": "2026-11-24T15:33:17.678Z"
+      "score": 67,
+      "report": "https://batch.internet.nl/mail/123-reg.co.uk/23256317/",
+      "tested_at": "2026-12-01T23:50:50.996Z"
     }
   },
   "mail": {
@@ -33,7 +33,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-11-30T15:34:35.437Z",
+    "tested_at": "2026-12-01T22:44:36.859Z",
     "imap": {
       "host": "imap.secureserver.net",
       "port": 993,
@@ -88,7 +88,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.123-reg.co.uk",
     "tested_at": "2026-11-29T13:27:45.217Z"
   },
-  "scanned_at": "2026-11-30T15:34:36.593Z",
+  "scanned_at": "2026-12-01T22:44:38.112Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

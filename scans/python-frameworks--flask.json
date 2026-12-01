@@ -3,9 +3,9 @@
     "repo": "pallets/flask",
     "license": "BSD-3-Clause",
     "archived": false,
-    "checked_at": "2026-11-03T01:39:36.154Z"
+    "checked_at": "2026-12-01T22:44:35.719Z"
   },
-  "scanned_at": "2026-11-03T01:40:37.335Z",
+  "scanned_at": "2026-12-01T22:44:35.719Z",
   "trackers": {
     "url": "https://flask.palletsprojects.com/en/stable/",
     "found": [],

@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 62,
-      "report": "https://batch.internet.nl/site/eu1-smtp-ui.titanhq.com/23093963/",
-      "tested_at": "2026-11-24T15:33:17.285Z"
+      "report": "https://batch.internet.nl/site/eu1-smtp-ui.titanhq.com/23245686/",
+      "tested_at": "2026-12-01T23:50:50.576Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=eu1-smtp-ui.titanhq.com",
-    "tested_at": "2026-11-18T13:08:24.433Z"
+    "tested_at": "2026-12-01T22:44:37.515Z"
   },
-  "scanned_at": "2026-11-24T15:07:45.517Z",
+  "scanned_at": "2026-12-01T22:44:39.654Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

@@ -8,14 +8,14 @@
   },
   "internetnl": {
     "mail": {
-      "score": 67,
-      "report": "https://batch.internet.nl/mail/lavabit.com/23151612/",
-      "tested_at": "2026-11-24T15:33:17.678Z"
+      "score": 71,
+      "report": "https://batch.internet.nl/mail/lavabit.com/23256303/",
+      "tested_at": "2026-12-01T23:50:50.996Z"
     },
     "web": {
       "score": 68,
-      "report": "https://batch.internet.nl/site/lavabit.com/23093719/",
-      "tested_at": "2026-11-24T15:33:17.285Z"
+      "report": "https://batch.internet.nl/site/lavabit.com/23247174/",
+      "tested_at": "2026-12-01T23:50:50.576Z"
     }
   },
   "mail": {
@@ -51,7 +51,7 @@
         }
       }
     },
-    "tested_at": "2026-11-30T15:34:56.732Z",
+    "tested_at": "2026-12-01T22:45:02.563Z",
     "imap": {
       "host": "lavabit.com",
       "port": 993,
@@ -102,7 +102,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=lavabit.com",
     "tested_at": "2026-11-29T13:27:50.347Z"
   },
-  "scanned_at": "2026-11-30T15:34:58.855Z",
+  "scanned_at": "2026-12-01T22:45:05.185Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

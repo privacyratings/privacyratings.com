@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 71,
-      "report": "https://batch.internet.nl/site/www.blogger.com/23094013/",
-      "tested_at": "2026-11-24T15:33:17.285Z"
+      "report": "https://batch.internet.nl/site/www.blogger.com/23246373/",
+      "tested_at": "2026-12-01T23:50:50.576Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.blogger.com",
     "tested_at": "2026-11-28T13:07:31.828Z"
   },
-  "scanned_at": "2026-11-28T13:07:32.051Z",
+  "scanned_at": "2026-12-01T23:00:39.126Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.blogger.com&hideResults=on",
-    "tested_at": "2026-11-16T13:05:53.142Z"
+    "tested_at": "2026-12-01T23:00:39.126Z"
   },
   "trackers": {
     "url": "https://www.blogger.com/about/?bpli=1",

@@ -3,13 +3,13 @@
   "internetnl": {
     "web": {
       "score": 79,
-      "report": "https://batch.internet.nl/site/kolabnow.com/23093703/",
-      "tested_at": "2026-11-24T15:33:17.285Z"
+      "report": "https://batch.internet.nl/site/kolabnow.com/23246507/",
+      "tested_at": "2026-12-01T23:50:50.576Z"
     },
     "mail": {
-      "score": 84,
-      "report": "https://batch.internet.nl/mail/kolabnow.com/23151600/",
-      "tested_at": "2026-11-24T15:33:17.678Z"
+      "score": 70,
+      "report": "https://batch.internet.nl/mail/kolabnow.com/23256275/",
+      "tested_at": "2026-12-01T23:50:50.996Z"
     }
   },
   "mail": {
@@ -47,7 +47,7 @@
         }
       }
     },
-    "tested_at": "2026-11-30T15:34:52.239Z",
+    "tested_at": "2026-12-01T22:44:57.161Z",
     "imap": {
       "host": "imap.kolabnow.com",
       "port": 993,
@@ -160,7 +160,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=kolabnow.com",
     "tested_at": "2026-11-29T13:27:50.218Z"
   },
-  "scanned_at": "2026-11-30T15:34:54.273Z",
+  "scanned_at": "2026-12-01T22:44:59.488Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

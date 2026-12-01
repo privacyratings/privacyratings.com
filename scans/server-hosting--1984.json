@@ -2,9 +2,9 @@
   "domain": "1984.hosting",
   "internetnl": {
     "web": {
-      "score": 41,
-      "report": "https://batch.internet.nl/site/1984.hosting/23093796/",
-      "tested_at": "2026-11-24T15:33:17.285Z"
+      "score": 64,
+      "report": "https://batch.internet.nl/site/1984.hosting/23246749/",
+      "tested_at": "2026-12-01T23:50:50.576Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=1984.hosting",
     "tested_at": "2026-11-29T13:27:56.493Z"
   },
-  "scanned_at": "2026-11-30T15:37:35.369Z",
+  "scanned_at": "2026-12-01T22:46:16.723Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=1984.hosting&hideResults=on",
-    "tested_at": "2026-11-12T13:04:41.265Z"
+    "tested_at": "2026-12-01T22:46:16.723Z"
   },
   "trackers": {
     "url": "https://1984.hosting",

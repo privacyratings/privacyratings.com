@@ -3,13 +3,13 @@
   "internetnl": {
     "web": {
       "score": 100,
-      "report": "https://batch.internet.nl/site/posteo.de/23093852/",
-      "tested_at": "2026-11-24T15:33:17.285Z"
+      "report": "https://batch.internet.nl/site/posteo.de/23246772/",
+      "tested_at": "2026-12-01T23:50:50.576Z"
     },
     "mail": {
       "score": 54,
-      "report": "https://batch.internet.nl/mail/posteo.de/23151618/",
-      "tested_at": "2026-11-24T15:33:17.678Z"
+      "report": "https://batch.internet.nl/mail/posteo.de/23256353/",
+      "tested_at": "2026-12-01T23:50:50.996Z"
     }
   },
   "mail": {
@@ -45,7 +45,7 @@
         }
       }
     },
-    "tested_at": "2026-11-30T15:35:13.200Z",
+    "tested_at": "2026-12-01T22:45:21.039Z",
     "imap": {
       "host": "posteo.de",
       "port": 993,
@@ -103,7 +103,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=posteo.de",
     "tested_at": "2026-11-30T15:34:34.678Z"
   },
-  "scanned_at": "2026-11-30T15:35:14.770Z",
+  "scanned_at": "2026-12-01T22:45:22.905Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

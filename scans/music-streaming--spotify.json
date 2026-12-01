@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 78,
-      "report": "https://batch.internet.nl/site/open.spotify.com/23093760/",
-      "tested_at": "2026-11-24T15:33:17.285Z"
+      "report": "https://batch.internet.nl/site/open.spotify.com/23246997/",
+      "tested_at": "2026-12-01T23:50:50.576Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=open.spotify.com",
     "tested_at": "2026-11-28T13:07:30.484Z"
   },
-  "scanned_at": "2026-11-28T13:07:30.891Z",
+  "scanned_at": "2026-12-01T22:55:25.126Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=open.spotify.com&hideResults=on",
-    "tested_at": "2026-11-16T13:02:15.042Z"
+    "tested_at": "2026-12-01T22:55:25.126Z"
   },
   "trackers": {
     "url": "https://open.spotify.com",

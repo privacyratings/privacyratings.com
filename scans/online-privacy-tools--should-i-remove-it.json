@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 73,
-      "report": "https://batch.internet.nl/site/www.shouldiremoveit.com/23093820/",
-      "tested_at": "2026-11-24T15:33:17.285Z"
+      "report": "https://batch.internet.nl/site/www.shouldiremoveit.com/23246418/",
+      "tested_at": "2026-12-01T23:50:50.576Z"
     }
   },
   "observatory": {
@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.shouldiremoveit.com",
     "tested_at": "2026-11-20T12:59:25.337Z"
   },
-  "scanned_at": "2026-11-30T15:34:35.211Z",
+  "scanned_at": "2026-12-01T22:44:35.827Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,

@@ -3,13 +3,13 @@
   "internetnl": {
     "web": {
       "score": 66,
-      "report": "https://batch.internet.nl/site/riseup.net/23093814/",
-      "tested_at": "2026-11-24T15:33:17.285Z"
+      "report": "https://batch.internet.nl/site/riseup.net/23246812/",
+      "tested_at": "2026-12-01T23:50:50.576Z"
     },
     "mail": {
-      "score": 53,
-      "report": "https://batch.internet.nl/mail/riseup.net/23151639/",
-      "tested_at": "2026-11-24T15:33:17.678Z"
+      "score": 61,
+      "report": "https://batch.internet.nl/mail/riseup.net/23256322/",
+      "tested_at": "2026-12-01T23:50:50.996Z"
     }
   },
   "mail": {
@@ -48,7 +48,7 @@
         }
       }
     },
-    "tested_at": "2026-11-29T13:28:37.774Z",
+    "tested_at": "2026-12-01T22:45:27.025Z",
     "imap": {
       "host": "mail.riseup.net",
       "port": 993,
@@ -106,7 +106,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=riseup.net",
     "tested_at": "2026-11-30T15:34:37.036Z"
   },
-  "scanned_at": "2026-11-30T15:34:37.477Z",
+  "scanned_at": "2026-12-01T22:45:28.003Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

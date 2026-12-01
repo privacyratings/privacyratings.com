@@ -9,8 +9,8 @@
   "internetnl": {
     "web": {
       "score": 95,
-      "report": "https://batch.internet.nl/site/www.goatcounter.com/23093774/",
-      "tested_at": "2026-11-24T15:33:17.285Z"
+      "report": "https://batch.internet.nl/site/www.goatcounter.com/23246724/",
+      "tested_at": "2026-12-01T23:50:50.576Z"
     }
   },
   "observatory": {
@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.goatcounter.com",
     "tested_at": "2026-11-27T13:56:38.995Z"
   },
-  "scanned_at": "2026-11-27T13:56:40.521Z",
+  "scanned_at": "2026-12-01T22:52:58.771Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.goatcounter.com&hideResults=on",
-    "tested_at": "2026-11-16T12:57:41.521Z"
+    "tested_at": "2026-12-01T22:52:58.771Z"
   },
   "trackers": {
     "url": "https://www.goatcounter.com",

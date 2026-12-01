@@ -3,11 +3,11 @@
   "internetnl": {
     "web": {
       "score": 71,
-      "report": "https://batch.internet.nl/site/gemini.google.com/23093717/",
-      "tested_at": "2026-11-24T15:33:17.285Z"
+      "report": "https://batch.internet.nl/site/gemini.google.com/23247210/",
+      "tested_at": "2026-12-01T23:50:50.576Z"
     }
   },
-  "scanned_at": "2026-11-30T15:40:47.608Z",
+  "scanned_at": "2026-12-01T22:45:25.625Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 16,

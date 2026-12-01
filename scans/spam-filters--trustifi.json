@@ -2,9 +2,9 @@
   "domain": "app.trustifi.com",
   "internetnl": {
     "web": {
-      "score": 72,
-      "report": "https://batch.internet.nl/site/app.trustifi.com/23093780/",
-      "tested_at": "2026-11-24T15:33:17.285Z"
+      "score": 92,
+      "report": "https://batch.internet.nl/site/app.trustifi.com/23247011/",
+      "tested_at": "2026-12-01T23:50:50.576Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.trustifi.com",
-    "tested_at": "2026-11-18T13:08:25.480Z"
+    "tested_at": "2026-12-01T22:44:39.169Z"
   },
-  "scanned_at": "2026-11-30T15:34:34.842Z",
+  "scanned_at": "2026-12-01T22:44:39.930Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 6,
