@@ -48,7 +48,7 @@
         }
       }
     },
-    "tested_at": "2026-12-01T22:45:09.220Z",
+    "tested_at": "2026-12-03T03:54:38.739Z",
     "imap": {
       "host": "imap.mail.ru",
       "port": 993,
@@ -103,7 +103,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mail.ru",
     "tested_at": "2026-11-29T13:27:51.960Z"
   },
-  "scanned_at": "2026-12-01T22:45:12.958Z",
+  "scanned_at": "2026-12-03T03:54:43.285Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 6,

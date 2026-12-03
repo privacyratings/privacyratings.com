@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=kutt.to",
     "tested_at": "2026-11-28T13:07:21.309Z"
   },
-  "scanned_at": "2026-12-01T22:55:59.074Z",
+  "scanned_at": "2026-12-03T04:10:07.148Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=kutt.to&hideResults=on",
-    "tested_at": "2026-11-16T13:02:15.171Z"
+    "tested_at": "2026-12-03T04:10:07.148Z"
   },
   "trackers": {
     "url": "https://kutt.to",

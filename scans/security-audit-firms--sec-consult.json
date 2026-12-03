@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=sec-consult.com",
     "tested_at": "2026-11-20T12:59:38.581Z"
   },
-  "scanned_at": "2026-11-20T12:59:40.500Z",
+  "scanned_at": "2026-12-03T04:00:40.583Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=sec-consult.com&hideResults=on",
-    "tested_at": "2026-11-17T13:39:31.740Z"
+    "tested_at": "2026-12-03T04:00:40.583Z"
   },
   "trackers": {
     "url": "https://sec-consult.com",

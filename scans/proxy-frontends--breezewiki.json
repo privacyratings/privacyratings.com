@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=breezewiki.com",
-    "tested_at": "2026-11-19T13:18:26.014Z"
+    "tested_at": "2026-12-03T03:54:06.243Z"
   },
-  "scanned_at": "2026-11-23T14:47:39.640Z",
+  "scanned_at": "2026-12-03T03:54:07.765Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,

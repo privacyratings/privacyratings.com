@@ -3,9 +3,9 @@
     "repo": "cloudwego/hertz",
     "license": "Apache-2.0",
     "archived": false,
-    "checked_at": "2026-11-03T01:39:38.273Z"
+    "checked_at": "2026-12-03T03:54:04.752Z"
   },
-  "scanned_at": "2026-11-03T01:40:39.993Z",
+  "scanned_at": "2026-12-03T03:54:04.752Z",
   "trackers": {
     "url": "https://www.cloudwego.io/docs/hertz/",
     "found": [

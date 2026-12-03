@@ -40,7 +40,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-11-30T15:35:24.396Z",
+    "tested_at": "2026-12-03T03:54:58.090Z",
     "imap": {
       "offered": false
     },
@@ -60,7 +60,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=addy.io",
     "tested_at": "2026-11-30T15:34:41.311Z"
   },
-  "scanned_at": "2026-11-30T15:35:24.396Z",
+  "scanned_at": "2026-12-03T03:54:58.090Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

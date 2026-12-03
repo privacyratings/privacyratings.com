@@ -3,9 +3,9 @@
     "repo": "gorilla/mux",
     "license": "BSD-3-Clause",
     "archived": false,
-    "checked_at": "2026-11-03T01:39:38.203Z"
+    "checked_at": "2026-12-03T03:54:04.818Z"
   },
-  "scanned_at": "2026-11-03T01:40:39.788Z",
+  "scanned_at": "2026-12-03T03:54:04.818Z",
   "trackers": {
     "url": "https://gorilla.github.io",
     "found": [],

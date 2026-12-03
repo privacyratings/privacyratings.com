@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.sketchup.com",
     "tested_at": "2026-11-28T13:07:25.817Z"
   },
-  "scanned_at": "2026-11-28T13:07:26.717Z",
+  "scanned_at": "2026-12-03T04:06:30.480Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=app.sketchup.com&hideResults=on",
-    "tested_at": "2026-11-17T13:48:30.970Z"
+    "tested_at": "2026-12-03T04:06:30.480Z"
   },
   "trackers": {
     "url": "https://sketchup.trimble.com/en",

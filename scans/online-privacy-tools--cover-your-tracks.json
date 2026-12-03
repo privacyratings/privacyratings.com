@@ -19,9 +19,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=coveryourtracks.eff.org",
-    "tested_at": "2026-11-19T13:18:47.499Z"
+    "tested_at": "2026-12-03T03:54:27.022Z"
   },
-  "scanned_at": "2026-11-24T14:59:22.047Z",
+  "scanned_at": "2026-12-03T03:54:27.391Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 1,

@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.scrut.io",
     "tested_at": "2026-11-20T12:59:43.672Z"
   },
-  "scanned_at": "2026-11-20T12:59:53.602Z",
+  "scanned_at": "2026-12-03T03:59:35.481Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=app.scrut.io&hideResults=on",
-    "tested_at": "2026-11-18T13:14:18.661Z"
+    "tested_at": "2026-12-03T03:59:35.481Z"
   },
   "trackers": {
     "url": "https://www.scrut.io",

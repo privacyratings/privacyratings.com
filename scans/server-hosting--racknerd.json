@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.racknerd.com",
     "tested_at": "2026-11-24T14:55:54.552Z"
   },
-  "scanned_at": "2026-11-24T14:55:54.838Z",
+  "scanned_at": "2026-12-03T04:08:07.277Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.racknerd.com&hideResults=on",
-    "tested_at": "2026-11-17T13:39:33.983Z"
+    "tested_at": "2026-12-03T04:08:07.276Z"
   },
   "trackers": {
     "url": "https://www.racknerd.com",

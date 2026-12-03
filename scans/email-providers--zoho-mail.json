@@ -35,7 +35,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-11-30T15:35:22.094Z",
+    "tested_at": "2026-12-03T03:54:55.920Z",
     "imap": {
       "host": "imap.zoho.com",
       "port": 993,
@@ -93,7 +93,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mail.zoho.com",
     "tested_at": "2026-11-30T15:34:40.310Z"
   },
-  "scanned_at": "2026-11-30T15:35:23.256Z",
+  "scanned_at": "2026-12-03T03:57:03.767Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

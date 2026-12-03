@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=tidal.com",
     "tested_at": "2026-11-28T13:07:31.031Z"
   },
-  "scanned_at": "2026-11-28T13:07:31.687Z",
+  "scanned_at": "2026-12-03T04:10:07.203Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,
