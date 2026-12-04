@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=bishopfox.com",
-    "tested_at": "2026-11-20T12:59:31.115Z"
+    "tested_at": "2026-12-04T05:17:31.250Z"
   },
-  "scanned_at": "2026-11-24T15:15:40.378Z",
+  "scanned_at": "2026-12-04T05:17:31.904Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 6,

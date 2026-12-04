@@ -19,9 +19,9 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=forwardemail.net",
-    "tested_at": "2026-11-20T12:59:12.346Z"
+    "tested_at": "2026-12-04T05:17:46.337Z"
   },
-  "scanned_at": "2026-11-25T14:35:05.536Z",
+  "scanned_at": "2026-12-04T05:17:46.797Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

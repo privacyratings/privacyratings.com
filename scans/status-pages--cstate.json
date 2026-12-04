@@ -5,11 +5,17 @@
     "archived": false,
     "checked_at": "2026-11-13T12:16:55.232Z"
   },
-  "scanned_at": "2026-12-03T03:54:04.884Z",
+  "scanned_at": "2026-12-04T05:17:24.675Z",
   "trackers": {
-    "url": "https://cstate.uncascade.com",
-    "found": [],
-    "tested_at": "2026-09-30T20:38:58.564Z",
-    "last_error": "HTTP 403"
+    "url": "https://cstate.app/",
+    "found": [
+      {
+        "name": "Cloudflare Web Analytics",
+        "host": "static.cloudflareinsights.com",
+        "soft": true,
+        "analytics": true
+      }
+    ],
+    "tested_at": "2026-12-04T05:17:24.675Z"
   }
 }

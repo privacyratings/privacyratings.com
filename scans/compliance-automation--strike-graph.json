@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=grc.strikegraph.com",
-    "tested_at": "2026-11-20T12:59:45.400Z"
+    "tested_at": "2026-12-04T05:17:44.956Z"
   },
-  "scanned_at": "2026-11-25T14:34:15.402Z",
+  "scanned_at": "2026-12-04T05:17:45.645Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

@@ -13,9 +13,9 @@
     "tests_passed": 7,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.quarkslab.com",
-    "tested_at": "2026-11-20T12:59:37.523Z"
+    "tested_at": "2026-12-04T05:17:36.815Z"
   },
-  "scanned_at": "2026-11-24T15:10:48.880Z",
+  "scanned_at": "2026-12-04T05:17:37.391Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 1,

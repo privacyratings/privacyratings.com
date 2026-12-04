@@ -3,9 +3,9 @@
     "repo": "apache/grails-core",
     "license": "Apache-2.0",
     "archived": false,
-    "checked_at": "2026-11-03T01:39:39.244Z"
+    "checked_at": "2026-12-04T05:17:24.228Z"
   },
-  "scanned_at": "2026-11-03T01:40:40.946Z",
+  "scanned_at": "2026-12-04T05:17:24.228Z",
   "trackers": {
     "url": "https://grails.apache.org",
     "found": [],

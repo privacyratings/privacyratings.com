@@ -3,9 +3,9 @@
     "repo": "dotnet/aspnetcore",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-11-03T01:39:39.844Z"
+    "checked_at": "2026-12-04T05:17:25.033Z"
   },
-  "scanned_at": "2026-11-03T01:39:39.844Z",
+  "scanned_at": "2026-12-04T05:17:25.033Z",
   "trackers": {
     "url": "https://dotnet.microsoft.com/en-us/apps/aspnet/web-apps/blazor",
     "found": [],

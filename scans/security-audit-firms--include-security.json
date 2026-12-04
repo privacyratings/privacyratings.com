@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=includesecurity.com",
-    "tested_at": "2026-11-20T12:59:33.248Z"
+    "tested_at": "2026-12-04T05:17:32.515Z"
   },
-  "scanned_at": "2026-11-25T14:33:50.134Z",
+  "scanned_at": "2026-12-04T05:17:33.425Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

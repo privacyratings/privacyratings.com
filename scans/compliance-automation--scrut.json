@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.scrut.io",
-    "tested_at": "2026-11-20T12:59:43.672Z"
+    "tested_at": "2026-12-04T05:17:43.385Z"
   },
-  "scanned_at": "2026-12-03T03:59:35.481Z",
+  "scanned_at": "2026-12-04T05:17:53.317Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=phish.ly",
-    "tested_at": "2026-11-20T12:59:22.416Z"
+    "tested_at": "2026-12-04T05:17:25.993Z"
   },
-  "scanned_at": "2026-11-24T15:05:38.354Z",
+  "scanned_at": "2026-12-04T05:17:27.065Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

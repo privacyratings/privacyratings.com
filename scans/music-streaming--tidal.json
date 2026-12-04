@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=tidal.com",
     "tested_at": "2026-11-28T13:07:31.031Z"
   },
-  "scanned_at": "2026-12-03T04:10:07.203Z",
+  "scanned_at": "2026-12-04T05:30:05.508Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=tidal.com&hideResults=on",
-    "tested_at": "2026-11-17T13:49:57.332Z"
+    "tested_at": "2026-12-04T05:30:05.508Z"
   },
   "trackers": {
     "error": "HTTP 403",

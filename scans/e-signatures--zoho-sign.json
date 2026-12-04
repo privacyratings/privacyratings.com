@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=sign.zoho.com",
     "tested_at": "2026-11-25T14:29:45.438Z"
   },
-  "scanned_at": "2026-11-25T14:29:45.616Z",
+  "scanned_at": "2026-12-04T05:30:03.723Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=sign.zoho.com&hideResults=on",
-    "tested_at": "2026-11-18T13:22:46.542Z"
+    "tested_at": "2026-12-04T05:30:03.723Z"
   },
   "trackers": {
     "url": "https://www.zoho.com/sign/",

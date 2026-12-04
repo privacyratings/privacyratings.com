@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=planner5d.com",
     "tested_at": "2026-11-28T13:07:24.561Z"
   },
-  "scanned_at": "2026-12-03T04:09:12.371Z",
+  "scanned_at": "2026-12-04T05:32:12.399Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 2,

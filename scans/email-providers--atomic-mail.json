@@ -33,7 +33,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-03T03:54:06.007Z",
+    "tested_at": "2026-12-04T05:17:25.895Z",
     "imap": {
       "offered": false
     },
@@ -53,7 +53,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=atomicmail.io",
     "tested_at": "2026-11-29T13:27:46.601Z"
   },
-  "scanned_at": "2026-12-03T03:59:14.846Z",
+  "scanned_at": "2026-12-04T05:17:25.895Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 4,

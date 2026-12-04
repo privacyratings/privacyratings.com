@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=doyensec.com",
-    "tested_at": "2026-11-20T12:59:32.854Z"
+    "tested_at": "2026-12-04T05:17:32.113Z"
   },
-  "scanned_at": "2026-11-25T14:32:20.042Z",
+  "scanned_at": "2026-12-04T05:17:32.374Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

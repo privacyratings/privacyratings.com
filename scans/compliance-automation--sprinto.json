@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.sprinto.com",
-    "tested_at": "2026-11-20T12:59:44.698Z"
+    "tested_at": "2026-12-04T05:17:44.356Z"
   },
-  "scanned_at": "2026-11-24T15:18:13.071Z",
+  "scanned_at": "2026-12-04T05:17:44.799Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

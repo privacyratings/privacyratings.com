@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=cleanbrowsing.org",
     "tested_at": "2026-11-22T12:39:35.317Z"
   },
-  "scanned_at": "2026-11-22T12:39:35.860Z",
+  "scanned_at": "2026-12-04T05:25:56.975Z",
   "ssllabs": {
     "grade": "A+",
-    "endpoints": 1,
+    "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=cleanbrowsing.org&hideResults=on",
-    "tested_at": "2026-11-18T13:19:25.003Z"
+    "tested_at": "2026-12-04T05:25:56.975Z"
   },
   "trackers": {
     "url": "https://cleanbrowsing.org",

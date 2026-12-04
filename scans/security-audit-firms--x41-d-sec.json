@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=x41-dsec.de",
-    "tested_at": "2026-11-20T12:59:41.573Z"
+    "tested_at": "2026-12-04T05:17:41.310Z"
   },
-  "scanned_at": "2026-11-24T15:12:18.004Z",
+  "scanned_at": "2026-12-04T05:17:42.711Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
