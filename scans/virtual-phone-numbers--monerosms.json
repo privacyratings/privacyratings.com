@@ -14,14 +14,14 @@
     }
   },
   "observatory": {
-    "grade": "F",
-    "score": 0,
-    "tests_passed": 5,
+    "grade": "D",
+    "score": 30,
+    "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=monerosms.com",
-    "tested_at": "2026-11-21T12:43:31.158Z"
+    "tested_at": "2026-12-05T13:26:04.164Z"
   },
-  "scanned_at": "2026-11-25T14:41:15.798Z",
+  "scanned_at": "2026-12-05T13:26:04.620Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,

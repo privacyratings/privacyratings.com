@@ -46,7 +46,7 @@
         }
       }
     },
-    "tested_at": "2026-12-04T05:17:34.112Z",
+    "tested_at": "2026-12-05T13:26:02.748Z",
     "imap": {
       "host": "imap.hushmail.com",
       "port": 993,
@@ -88,12 +88,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.hushmail.com",
     "tested_at": "2026-11-29T13:27:49.767Z"
   },
-  "scanned_at": "2026-12-04T05:17:35.376Z",
+  "scanned_at": "2026-12-05T13:26:03.381Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.hushmail.com&hideResults=on",
-    "tested_at": "2026-11-20T13:01:01.684Z"
+    "tested_at": "2026-12-05T13:25:50.076Z"
   },
   "trackers": {
     "url": "https://www.hushmail.com",

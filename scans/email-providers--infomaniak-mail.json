@@ -54,7 +54,7 @@
         }
       }
     },
-    "tested_at": "2026-12-04T05:17:39.104Z",
+    "tested_at": "2026-12-05T13:26:20.150Z",
     "imap": {
       "host": "mail.infomaniak.com",
       "port": 993,
@@ -108,12 +108,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=ksuite.infomaniak.com",
     "tested_at": "2026-11-29T13:27:50.489Z"
   },
-  "scanned_at": "2026-12-04T05:17:41.859Z",
+  "scanned_at": "2026-12-05T13:28:15.812Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=ksuite.infomaniak.com&hideResults=on",
-    "tested_at": "2026-11-20T13:03:44.399Z"
+    "tested_at": "2026-12-05T13:28:15.812Z"
   },
   "trackers": {
     "url": "https://www.infomaniak.com/en/ksuite/service-mail",

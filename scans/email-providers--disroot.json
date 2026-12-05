@@ -42,38 +42,14 @@
         }
       }
     },
-    "tested_at": "2026-12-04T05:17:30.466Z",
+    "tested_at": "2026-12-05T13:25:57.826Z",
     "imap": {
       "host": "disroot.org",
-      "port": 993,
-      "tls": "implicit",
-      "capabilities": [
-        "IMAP4REV1",
-        "LOGIN-REFERRALS",
-        "ID",
-        "ENABLE",
-        "IDLE",
-        "SASL-IR",
-        "LITERAL+",
-        "AUTH=PLAIN",
-        "AUTH=LOGIN"
-      ]
+      "error": "timeout"
     },
     "pop3": {
       "host": "disroot.org",
-      "port": 995,
-      "tls": "implicit",
-      "capa": true,
-      "capabilities": [
-        "CAPA",
-        "TOP",
-        "UIDL",
-        "RESP-CODES",
-        "PIPELINING",
-        "AUTH-RESP-CODE",
-        "USER",
-        "SASL"
-      ]
+      "error": "timeout"
     },
     "smtp": {
       "host": "disroot.org",
@@ -100,12 +76,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=disroot.org",
     "tested_at": "2026-11-29T13:27:47.365Z"
   },
-  "scanned_at": "2026-12-04T05:17:33.048Z",
+  "scanned_at": "2026-12-05T13:27:30.172Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=disroot.org&hideResults=on",
-    "tested_at": "2026-11-20T13:02:16.056Z"
+    "tested_at": "2026-12-05T13:27:30.172Z"
   },
   "trackers": {
     "url": "https://disroot.org",

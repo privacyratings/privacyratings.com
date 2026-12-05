@@ -19,9 +19,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.keila.io",
-    "tested_at": "2026-11-21T12:43:22.473Z"
+    "tested_at": "2026-12-05T13:25:56.630Z"
   },
-  "scanned_at": "2026-11-25T14:40:51.056Z",
+  "scanned_at": "2026-12-05T13:25:58.435Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

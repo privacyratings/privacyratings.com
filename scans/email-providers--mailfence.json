@@ -34,7 +34,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-04T05:17:54.331Z",
+    "tested_at": "2026-12-05T13:26:42.643Z",
     "imap": {
       "host": "imap.mailfence.com",
       "port": 993,
@@ -88,12 +88,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mailfence.com",
     "tested_at": "2026-11-29T13:27:51.995Z"
   },
-  "scanned_at": "2026-12-04T05:17:56.232Z",
+  "scanned_at": "2026-12-05T13:26:45.436Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=mailfence.com&hideResults=on",
-    "tested_at": "2026-11-20T13:03:01.284Z"
+    "tested_at": "2026-12-05T13:25:50.841Z"
   },
   "trackers": {
     "url": "https://mailfence.com",

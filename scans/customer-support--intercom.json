@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.intercom.com",
-    "tested_at": "2026-11-21T12:43:25.764Z"
+    "tested_at": "2026-12-05T13:26:00.438Z"
   },
-  "scanned_at": "2026-11-26T14:05:30.410Z",
+  "scanned_at": "2026-12-05T13:26:01.934Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=buttondown.com",
-    "tested_at": "2026-11-21T12:43:20.758Z"
+    "tested_at": "2026-12-05T13:25:54.556Z"
   },
-  "scanned_at": "2026-11-26T14:03:07.945Z",
+  "scanned_at": "2026-12-05T13:25:54.987Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,

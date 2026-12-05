@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=pikasim.com",
-    "tested_at": "2026-11-21T12:43:33.391Z"
+    "tested_at": "2026-12-05T13:26:06.397Z"
   },
-  "scanned_at": "2026-11-26T14:05:48.048Z",
+  "scanned_at": "2026-12-05T13:26:08.106Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

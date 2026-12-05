@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=jmp.chat",
-    "tested_at": "2026-11-21T12:43:30.667Z"
+    "tested_at": "2026-12-05T13:26:03.395Z"
   },
-  "scanned_at": "2026-11-26T14:03:31.221Z",
+  "scanned_at": "2026-12-05T13:26:04.085Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

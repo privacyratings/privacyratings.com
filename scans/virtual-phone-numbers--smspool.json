@@ -13,14 +13,14 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.smspool.net",
-    "tested_at": "2026-11-21T12:43:35.126Z"
+    "tested_at": "2026-12-05T13:26:08.812Z"
   },
-  "scanned_at": "2026-12-04T05:23:24.714Z",
+  "scanned_at": "2026-12-05T13:28:31.413Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.smspool.net&hideResults=on",
-    "tested_at": "2026-11-18T13:17:59.524Z"
+    "tested_at": "2026-12-05T13:28:31.413Z"
   },
   "trackers": {
     "error": "HTTP 403",

@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=crypton.sh",
-    "tested_at": "2026-11-21T12:43:27.182Z"
+    "tested_at": "2026-12-05T13:26:01.703Z"
   },
-  "scanned_at": "2026-11-25T14:44:16.009Z",
+  "scanned_at": "2026-12-05T13:26:03.301Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

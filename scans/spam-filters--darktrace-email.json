@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=customerportal.darktrace.com",
     "tested_at": "2026-11-30T15:34:44.495Z"
   },
-  "scanned_at": "2026-12-04T05:20:24.083Z",
+  "scanned_at": "2026-12-05T13:30:45.799Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=customerportal.darktrace.com&hideResults=on",
-    "tested_at": "2026-11-19T13:22:07.967Z"
+    "tested_at": "2026-12-05T13:30:45.799Z"
   },
   "trackers": {
     "url": "https://www.darktrace.com/products/email",
