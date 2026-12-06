@@ -33,7 +33,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-05T13:25:51.599Z",
+    "tested_at": "2026-12-06T13:36:32.610Z",
     "imap": {
       "host": "imap.mail.att.net",
       "port": 993,
@@ -103,12 +103,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=more.att.com",
     "tested_at": "2026-11-29T13:27:46.447Z"
   },
-  "scanned_at": "2026-12-05T13:25:52.470Z",
+  "scanned_at": "2026-12-06T13:41:54.795Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 6,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=more.att.com&hideResults=on",
-    "tested_at": "2026-11-21T12:48:36.994Z"
+    "tested_at": "2026-12-06T13:41:54.795Z"
   },
   "trackers": {
     "url": "https://more.att.com/email/",

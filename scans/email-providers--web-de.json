@@ -95,12 +95,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=web.de",
     "tested_at": "2026-11-28T13:06:50.787Z"
   },
-  "scanned_at": "2026-12-05T13:27:03.957Z",
+  "scanned_at": "2026-12-06T13:39:30.189Z",
   "ssllabs": {
     "grade": "A+",
-    "endpoints": 2,
+    "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=web.de&hideResults=on",
-    "tested_at": "2026-11-21T12:48:38.578Z"
+    "tested_at": "2026-12-06T13:39:30.189Z"
   },
   "trackers": {
     "url": "https://web.de",

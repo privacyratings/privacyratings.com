@@ -19,9 +19,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=controld.com",
-    "tested_at": "2026-11-23T14:45:42.582Z"
+    "tested_at": "2026-12-06T13:36:53.263Z"
   },
-  "scanned_at": "2026-11-26T14:14:29.306Z",
+  "scanned_at": "2026-12-06T13:36:53.463Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

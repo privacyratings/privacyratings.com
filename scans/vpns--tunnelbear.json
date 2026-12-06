@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.tunnelbear.com",
-    "tested_at": "2026-11-22T12:39:18.738Z"
+    "tested_at": "2026-12-06T13:36:49.625Z"
   },
-  "scanned_at": "2026-12-04T05:29:02.254Z",
+  "scanned_at": "2026-12-06T13:36:50.006Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

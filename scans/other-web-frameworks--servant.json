@@ -3,9 +3,9 @@
     "repo": "haskell-servant/servant",
     "license": null,
     "archived": false,
-    "checked_at": "2026-11-03T01:39:41.291Z"
+    "checked_at": "2026-12-06T13:36:29.786Z"
   },
-  "scanned_at": "2026-11-03T01:39:41.291Z",
+  "scanned_at": "2026-12-06T13:36:29.786Z",
   "trackers": {
     "url": "https://www.servant.dev",
     "found": [

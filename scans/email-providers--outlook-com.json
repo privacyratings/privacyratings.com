@@ -33,7 +33,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-05T13:26:49.599Z",
+    "tested_at": "2026-12-06T13:37:11.431Z",
     "imap": {
       "host": "outlook.office365.com",
       "port": 993,
@@ -91,12 +91,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=outlook.live.com",
     "tested_at": "2026-11-30T15:34:34.614Z"
   },
-  "scanned_at": "2026-12-05T13:27:04.848Z",
+  "scanned_at": "2026-12-06T13:38:55.831Z",
   "ssllabs": {
     "grade": "A+",
-    "endpoints": 8,
+    "endpoints": 16,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=outlook.live.com&hideResults=on",
-    "tested_at": "2026-11-20T13:03:46.706Z"
+    "tested_at": "2026-12-06T13:38:55.831Z"
   },
   "trackers": {
     "url": "https://outlook.live.com/mail/",

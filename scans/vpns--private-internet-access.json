@@ -15,18 +15,18 @@
   },
   "observatory": {
     "grade": "F",
-    "score": 15,
-    "tests_passed": 8,
+    "score": 20,
+    "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.privateinternetaccess.com",
-    "tested_at": "2026-11-22T12:39:16.032Z"
+    "tested_at": "2026-12-06T13:36:46.412Z"
   },
-  "scanned_at": "2026-11-22T12:39:17.301Z",
+  "scanned_at": "2026-12-06T13:40:51.030Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.privateinternetaccess.com&hideResults=on",
-    "tested_at": "2026-11-20T13:05:42.484Z"
+    "tested_at": "2026-12-06T13:40:51.030Z"
   },
   "trackers": {
     "url": "https://www.privateinternetaccess.com",

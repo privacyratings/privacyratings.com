@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.deezer.com",
     "tested_at": "2026-11-28T13:07:28.954Z"
   },
-  "scanned_at": "2026-11-28T13:07:30.421Z",
+  "scanned_at": "2026-12-06T13:52:21.792Z",
   "ssllabs": {
     "grade": "A+",
-    "endpoints": 2,
+    "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.deezer.com&hideResults=on",
-    "tested_at": "2026-11-20T13:10:49.491Z"
+    "tested_at": "2026-12-06T13:52:21.792Z"
   },
   "trackers": {
     "url": "https://www.deezer.com/en/",

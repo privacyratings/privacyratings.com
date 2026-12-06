@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=twilio.com",
-    "tested_at": "2026-11-22T12:39:02.596Z"
+    "tested_at": "2026-12-06T13:36:37.144Z"
   },
-  "scanned_at": "2026-12-04T05:27:51.380Z",
+  "scanned_at": "2026-12-06T13:36:38.302Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 3,

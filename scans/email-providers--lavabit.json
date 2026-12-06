@@ -51,7 +51,7 @@
         }
       }
     },
-    "tested_at": "2026-12-05T13:26:27.064Z",
+    "tested_at": "2026-12-06T13:36:55.431Z",
     "imap": {
       "host": "lavabit.com",
       "port": 993,
@@ -102,7 +102,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=lavabit.com",
     "tested_at": "2026-11-29T13:27:50.347Z"
   },
-  "scanned_at": "2026-12-05T13:26:30.297Z",
+  "scanned_at": "2026-12-06T13:39:29.909Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

@@ -43,7 +43,7 @@
         }
       }
     },
-    "tested_at": "2026-12-05T13:25:54.290Z",
+    "tested_at": "2026-12-06T13:36:35.721Z",
     "imap": {
       "host": "imap.fastmail.com",
       "port": 993,
@@ -110,7 +110,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.fastmail.com",
     "tested_at": "2026-11-29T13:27:48.394Z"
   },
-  "scanned_at": "2026-12-05T13:25:55.959Z",
+  "scanned_at": "2026-12-06T13:36:37.373Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

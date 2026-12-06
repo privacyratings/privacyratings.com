@@ -4,7 +4,7 @@
     "repo": "plausible/analytics",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-11-03T01:39:41.655Z"
+    "checked_at": "2026-12-06T13:36:30.220Z"
   },
   "internetnl": {
     "web": {
@@ -21,7 +21,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=plausible.io",
     "tested_at": "2026-11-27T13:56:41.088Z"
   },
-  "scanned_at": "2026-12-03T04:07:06.894Z",
+  "scanned_at": "2026-12-06T13:36:30.220Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=infobip.com",
-    "tested_at": "2026-11-22T12:38:56.608Z"
+    "tested_at": "2026-12-06T13:36:31.097Z"
   },
-  "scanned_at": "2026-11-26T14:05:48.095Z",
+  "scanned_at": "2026-12-06T13:36:35.589Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 2,

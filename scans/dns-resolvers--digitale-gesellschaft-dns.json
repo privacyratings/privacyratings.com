@@ -19,9 +19,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.digitale-gesellschaft.ch",
-    "tested_at": "2026-11-23T14:45:43.346Z"
+    "tested_at": "2026-12-06T13:36:54.002Z"
   },
-  "scanned_at": "2026-11-27T14:00:37.879Z",
+  "scanned_at": "2026-12-06T13:36:58.712Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 1,

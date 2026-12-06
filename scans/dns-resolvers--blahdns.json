@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=blahdns.com",
-    "tested_at": "2026-11-22T12:39:20.955Z"
+    "tested_at": "2026-12-06T13:36:52.247Z"
   },
-  "scanned_at": "2026-12-05T13:25:50.862Z",
+  "scanned_at": "2026-12-06T13:36:53.140Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

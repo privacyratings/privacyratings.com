@@ -4,7 +4,7 @@
     "repo": "arp242/goatcounter",
     "license": null,
     "archived": false,
-    "checked_at": "2026-11-03T01:39:41.494Z"
+    "checked_at": "2026-12-06T13:36:30.072Z"
   },
   "internetnl": {
     "web": {
@@ -21,7 +21,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.goatcounter.com",
     "tested_at": "2026-11-27T13:56:38.995Z"
   },
-  "scanned_at": "2026-12-01T22:52:58.771Z",
+  "scanned_at": "2026-12-06T13:36:30.073Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

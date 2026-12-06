@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=secure.adobesign.com",
     "tested_at": "2026-11-25T14:29:35.428Z"
   },
-  "scanned_at": "2026-11-25T14:29:37.359Z",
+  "scanned_at": "2026-12-06T13:46:11.399Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 3,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=secure.adobesign.com&hideResults=on",
-    "tested_at": "2026-11-20T13:11:25.013Z"
+    "tested_at": "2026-12-06T13:46:11.399Z"
   },
   "trackers": {
     "error": "HTTP 403",

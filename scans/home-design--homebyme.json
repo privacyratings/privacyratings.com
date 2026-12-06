@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=home.by.me",
     "tested_at": "2026-11-28T13:07:22.882Z"
   },
-  "scanned_at": "2026-12-05T13:39:31.679Z",
+  "scanned_at": "2026-12-06T13:45:31.370Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 3,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=home.by.me&hideResults=on",
-    "tested_at": "2026-11-19T13:32:04.178Z"
+    "tested_at": "2026-12-06T13:45:31.370Z"
   },
   "trackers": {
     "url": "https://home.by.me/en/",

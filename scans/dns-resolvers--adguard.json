@@ -19,14 +19,14 @@
     "tests_passed": 6,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=adguard-dns.io",
-    "tested_at": "2026-11-22T12:39:19.378Z"
+    "tested_at": "2026-12-06T13:36:50.658Z"
   },
-  "scanned_at": "2026-11-22T12:39:20.905Z",
+  "scanned_at": "2026-12-06T13:43:16.175Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=adguard-dns.io&hideResults=on",
-    "tested_at": "2026-11-20T13:07:38.339Z"
+    "tested_at": "2026-12-06T13:43:16.175Z"
   },
   "trackers": {
     "url": "https://adguard-dns.io/en/welcome.html",

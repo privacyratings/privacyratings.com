@@ -49,7 +49,7 @@
         }
       }
     },
-    "tested_at": "2026-12-05T13:26:49.468Z",
+    "tested_at": "2026-12-06T13:37:10.623Z",
     "imap": {
       "host": "mail.privateemail.com",
       "port": 993,
@@ -107,7 +107,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=privateemail.com",
     "tested_at": "2026-11-30T15:34:34.949Z"
   },
-  "scanned_at": "2026-12-05T13:26:49.973Z",
+  "scanned_at": "2026-12-06T13:37:11.033Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
