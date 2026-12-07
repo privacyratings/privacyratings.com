@@ -33,7 +33,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-06T13:36:33.010Z",
+    "tested_at": "2026-12-07T15:30:44.800Z",
     "imap": {
       "host": "imap1.countermail.com",
       "port": 993,
@@ -79,7 +79,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=countermail.com",
     "tested_at": "2026-11-29T13:27:46.881Z"
   },
-  "scanned_at": "2026-12-06T13:36:34.711Z",
+  "scanned_at": "2026-12-07T15:33:42.523Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 6,

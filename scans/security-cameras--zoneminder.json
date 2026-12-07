@@ -3,9 +3,9 @@
     "repo": "ZoneMinder/zoneminder",
     "license": "GPL-2.0",
     "archived": false,
-    "checked_at": "2026-11-03T01:39:42.808Z"
+    "checked_at": "2026-12-07T15:30:41.262Z"
   },
-  "scanned_at": "2026-11-03T01:40:43.675Z",
+  "scanned_at": "2026-12-07T15:30:41.262Z",
   "trackers": {
     "error": "HTTP 403",
     "tested_at": "2026-11-03T01:40:43.675Z"

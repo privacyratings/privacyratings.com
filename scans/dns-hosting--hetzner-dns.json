@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=console.hetzner.com",
-    "tested_at": "2026-11-23T14:46:01.716Z"
+    "tested_at": "2026-12-07T15:30:54.871Z"
   },
-  "scanned_at": "2026-11-28T13:10:50.524Z",
+  "scanned_at": "2026-12-07T15:30:56.339Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=securemail.management",
     "tested_at": "2026-12-01T22:44:35.049Z"
   },
-  "scanned_at": "2026-12-06T13:36:29.712Z",
+  "scanned_at": "2026-12-07T15:40:35.090Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=securemail.management&hideResults=on",
-    "tested_at": "2026-11-21T12:50:30.955Z"
+    "tested_at": "2026-12-07T15:40:35.090Z"
   },
   "trackers": {
     "url": "https://www.n-able.com/products/mail-assure",

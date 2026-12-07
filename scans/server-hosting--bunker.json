@@ -19,14 +19,14 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=getbunker.net",
-    "tested_at": "2026-11-24T14:55:32.706Z"
+    "tested_at": "2026-12-07T15:31:06.037Z"
   },
-  "scanned_at": "2026-11-24T14:55:34.574Z",
+  "scanned_at": "2026-12-07T15:44:33.647Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 3,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=getbunker.net&hideResults=on",
-    "tested_at": "2026-11-21T12:56:59.431Z"
+    "tested_at": "2026-12-07T15:44:33.647Z"
   },
   "trackers": {
     "url": "https://getbunker.net",

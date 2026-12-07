@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=dns.google",
-    "tested_at": "2026-11-23T14:45:46.465Z"
+    "tested_at": "2026-12-07T15:30:42.276Z"
   },
-  "scanned_at": "2026-12-05T13:30:10.177Z",
+  "scanned_at": "2026-12-07T15:30:51.661Z",
   "ssllabs": {
     "error": "No endpoint could be graded",
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=dns.google&hideResults=on",

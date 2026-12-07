@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.namecheap.com",
-    "tested_at": "2026-11-23T14:46:08.524Z"
+    "tested_at": "2026-12-07T15:31:02.099Z"
   },
-  "scanned_at": "2026-11-27T14:06:55.265Z",
+  "scanned_at": "2026-12-07T15:31:02.293Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

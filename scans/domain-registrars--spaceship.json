@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.spaceship.com",
-    "tested_at": "2026-11-23T14:46:11.343Z"
+    "tested_at": "2026-12-07T15:31:05.048Z"
   },
-  "scanned_at": "2026-11-28T13:13:45.195Z",
+  "scanned_at": "2026-12-07T15:31:05.313Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

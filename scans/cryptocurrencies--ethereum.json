@@ -3,9 +3,9 @@
     "repo": "ethereum/go-ethereum",
     "license": "LGPL-3.0",
     "archived": false,
-    "checked_at": "2026-11-03T01:39:43.276Z"
+    "checked_at": "2026-12-07T15:30:42.244Z"
   },
-  "scanned_at": "2026-11-03T01:40:46.832Z",
+  "scanned_at": "2026-12-07T15:30:42.244Z",
   "trackers": {
     "url": "https://ethereum.org",
     "found": [

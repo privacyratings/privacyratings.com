@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=njal.la",
-    "tested_at": "2026-11-23T14:46:09.200Z"
+    "tested_at": "2026-12-07T15:31:02.919Z"
   },
-  "scanned_at": "2026-12-06T13:41:55.067Z",
+  "scanned_at": "2026-12-07T15:31:04.456Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

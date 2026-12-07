@@ -8,14 +8,14 @@
     }
   },
   "observatory": {
-    "grade": "F",
-    "score": 0,
-    "tests_passed": 6,
+    "grade": "C+",
+    "score": 60,
+    "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.orangewebsite.com",
-    "tested_at": "2026-11-23T14:46:10.159Z"
+    "tested_at": "2026-12-07T15:31:03.393Z"
   },
-  "scanned_at": "2026-11-27T14:09:45.187Z",
+  "scanned_at": "2026-12-07T15:31:05.771Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,

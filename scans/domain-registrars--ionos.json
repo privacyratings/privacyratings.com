@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.ionos.com",
-    "tested_at": "2026-11-23T14:46:06.324Z"
+    "tested_at": "2026-12-07T15:30:59.416Z"
   },
-  "scanned_at": "2026-11-27T14:06:04.854Z",
+  "scanned_at": "2026-12-07T15:31:00.346Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 2,

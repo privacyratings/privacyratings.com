@@ -40,7 +40,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-05T13:27:07.519Z",
+    "tested_at": "2026-12-07T15:31:39.119Z",
     "imap": {
       "offered": false
     },
@@ -60,7 +60,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=simplelogin.io",
     "tested_at": "2026-11-30T15:34:42.989Z"
   },
-  "scanned_at": "2026-12-05T13:27:07.519Z",
+  "scanned_at": "2026-12-07T15:31:39.119Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.cloudns.net",
-    "tested_at": "2026-11-23T14:45:59.205Z"
+    "tested_at": "2026-12-07T15:30:52.041Z"
   },
-  "scanned_at": "2026-11-28T13:25:17.255Z",
+  "scanned_at": "2026-12-07T15:30:53.633Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 8,

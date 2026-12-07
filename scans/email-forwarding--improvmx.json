@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.improvmx.com",
     "tested_at": "2026-11-30T15:34:42.756Z"
   },
-  "scanned_at": "2026-11-30T15:34:43.037Z",
+  "scanned_at": "2026-12-07T15:35:53.423Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=app.improvmx.com&hideResults=on",
-    "tested_at": "2026-11-21T12:51:11.052Z"
+    "tested_at": "2026-12-07T15:35:53.423Z"
   },
   "trackers": {
     "url": "https://improvmx.com",

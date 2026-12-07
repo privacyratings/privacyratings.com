@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.gandi.net",
-    "tested_at": "2026-11-23T14:46:03.632Z"
+    "tested_at": "2026-12-07T15:30:56.919Z"
   },
-  "scanned_at": "2026-11-28T13:12:30.712Z",
+  "scanned_at": "2026-12-07T15:30:59.144Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 2,

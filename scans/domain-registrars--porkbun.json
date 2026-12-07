@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=porkbun.com",
-    "tested_at": "2026-11-23T14:46:10.819Z"
+    "tested_at": "2026-12-07T15:31:04.583Z"
   },
-  "scanned_at": "2026-11-27T14:08:19.968Z",
+  "scanned_at": "2026-12-07T15:31:04.935Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 6,

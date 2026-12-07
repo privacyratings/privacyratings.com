@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.namesilo.com",
-    "tested_at": "2026-11-23T14:46:08.774Z"
+    "tested_at": "2026-12-07T15:31:02.372Z"
   },
-  "scanned_at": "2026-11-27T14:10:21.070Z",
+  "scanned_at": "2026-12-07T15:31:02.565Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

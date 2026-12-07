@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=libredns.gr",
-    "tested_at": "2026-11-23T14:45:52.584Z"
+    "tested_at": "2026-12-07T15:30:42.627Z"
   },
-  "scanned_at": "2026-11-27T14:02:08.647Z",
+  "scanned_at": "2026-12-07T15:30:44.011Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

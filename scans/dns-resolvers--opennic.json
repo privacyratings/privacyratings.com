@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=opennic.org",
-    "tested_at": "2026-11-23T14:45:55.960Z"
+    "tested_at": "2026-12-07T15:30:45.644Z"
   },
-  "scanned_at": "2026-12-06T13:41:50.194Z",
+  "scanned_at": "2026-12-07T15:30:45.966Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 8,

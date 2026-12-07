@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=portal.checkpoint.com",
     "tested_at": "2026-11-30T15:34:44.137Z"
   },
-  "scanned_at": "2026-11-30T15:34:44.666Z",
+  "scanned_at": "2026-12-07T15:34:49.538Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 12,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=portal.checkpoint.com&hideResults=on",
-    "tested_at": "2026-11-21T12:49:46.696Z"
+    "tested_at": "2026-12-07T15:34:49.538Z"
   },
   "trackers": {
     "url": "https://www.checkpoint.com/harmony/email-security/",

@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.getoutline.com",
     "tested_at": "2026-11-24T14:56:04.579Z"
   },
-  "scanned_at": "2026-11-24T14:56:05.311Z",
+  "scanned_at": "2026-12-07T15:49:28.150Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=app.getoutline.com&hideResults=on",
-    "tested_at": "2026-11-21T13:00:27.157Z"
+    "tested_at": "2026-12-07T15:49:28.150Z"
   },
   "trackers": {
     "url": "https://www.getoutline.com",

@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mail.forwardemail.net",
     "tested_at": "2026-11-30T15:34:42.944Z"
   },
-  "scanned_at": "2026-11-30T15:34:43.358Z",
+  "scanned_at": "2026-12-07T15:44:10.425Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 6,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=mail.forwardemail.net&hideResults=on",
-    "tested_at": "2026-11-21T12:49:45.771Z"
+    "tested_at": "2026-12-07T15:44:10.425Z"
   },
   "trackers": {
     "url": "https://mail.forwardemail.net",
