@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=account.limesurvey.org",
     "tested_at": "2026-11-26T13:57:21.841Z"
   },
-  "scanned_at": "2026-11-26T13:57:23.857Z",
+  "scanned_at": "2026-12-08T15:44:36.236Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=account.limesurvey.org&hideResults=on",
-    "tested_at": "2026-11-22T12:50:19.014Z"
+    "tested_at": "2026-12-08T15:44:36.236Z"
   },
   "trackers": {
     "url": "https://www.limesurvey.org",

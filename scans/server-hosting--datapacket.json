@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.datapacket.com",
-    "tested_at": "2026-11-24T14:55:36.391Z"
+    "tested_at": "2026-12-08T15:33:56.563Z"
   },
-  "scanned_at": "2026-11-27T14:11:11.110Z",
+  "scanned_at": "2026-12-08T15:33:58.531Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

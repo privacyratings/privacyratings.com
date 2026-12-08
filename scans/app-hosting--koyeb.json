@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.koyeb.com",
-    "tested_at": "2026-11-24T14:55:58.857Z"
+    "tested_at": "2026-12-08T15:34:08.363Z"
   },
-  "scanned_at": "2026-11-28T13:18:36.118Z",
+  "scanned_at": "2026-12-08T15:34:09.674Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

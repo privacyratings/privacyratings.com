@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.linode.com",
-    "tested_at": "2026-11-24T14:55:47.713Z"
+    "tested_at": "2026-12-08T15:34:01.696Z"
   },
-  "scanned_at": "2026-11-27T14:15:03.009Z",
+  "scanned_at": "2026-12-08T15:34:02.003Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=lucid.app",
-    "tested_at": "2026-11-24T14:56:04.817Z"
+    "tested_at": "2026-12-08T15:34:13.293Z"
   },
-  "scanned_at": "2026-11-28T13:18:37.049Z",
+  "scanned_at": "2026-12-08T15:34:14.316Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

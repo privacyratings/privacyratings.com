@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.mural.co",
-    "tested_at": "2026-11-24T14:56:05.998Z"
+    "tested_at": "2026-12-08T15:34:14.453Z"
   },
-  "scanned_at": "2026-11-28T13:18:37.693Z",
+  "scanned_at": "2026-12-08T15:34:15.205Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.northflank.com",
-    "tested_at": "2026-11-24T14:56:01.009Z"
+    "tested_at": "2026-12-08T15:34:10.343Z"
   },
-  "scanned_at": "2026-12-05T13:34:00.883Z",
+  "scanned_at": "2026-12-08T15:34:11.994Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

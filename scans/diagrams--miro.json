@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=miro.com",
-    "tested_at": "2026-11-24T14:56:05.664Z"
+    "tested_at": "2026-12-08T15:34:13.889Z"
   },
-  "scanned_at": "2026-12-04T05:26:32.343Z",
+  "scanned_at": "2026-12-08T15:34:14.672Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

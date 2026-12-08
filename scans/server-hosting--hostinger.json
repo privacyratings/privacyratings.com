@@ -13,9 +13,9 @@
     "tests_passed": 6,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.hostinger.com",
-    "tested_at": "2026-11-24T14:55:43.727Z"
+    "tested_at": "2026-12-08T15:34:00.291Z"
   },
-  "scanned_at": "2026-11-27T14:17:19.357Z",
+  "scanned_at": "2026-12-08T15:34:00.683Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,

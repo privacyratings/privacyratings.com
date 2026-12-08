@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=duckduckgo.com",
     "tested_at": "2026-11-30T15:34:41.946Z"
   },
-  "scanned_at": "2026-12-07T15:30:40.287Z",
+  "scanned_at": "2026-12-08T15:39:09.850Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=duckduckgo.com&hideResults=on",
-    "tested_at": "2026-11-22T12:43:21.850Z"
+    "tested_at": "2026-12-08T15:39:09.850Z"
   },
   "trackers": {
     "url": "https://duckduckgo.com",

@@ -19,9 +19,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.getoutline.com",
-    "tested_at": "2026-11-24T14:56:04.579Z"
+    "tested_at": "2026-12-08T15:34:12.517Z"
   },
-  "scanned_at": "2026-12-07T15:49:28.150Z",
+  "scanned_at": "2026-12-08T15:34:13.209Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,

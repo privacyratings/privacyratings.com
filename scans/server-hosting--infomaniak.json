@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.infomaniak.com",
-    "tested_at": "2026-11-24T14:55:44.744Z"
+    "tested_at": "2026-12-08T15:34:01.009Z"
   },
-  "scanned_at": "2026-11-28T13:15:08.101Z",
+  "scanned_at": "2026-12-08T15:34:03.985Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

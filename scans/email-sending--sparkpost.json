@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=sparkpost.com",
     "tested_at": "2026-12-01T22:44:47.571Z"
   },
-  "scanned_at": "2026-12-01T22:44:48.716Z",
+  "scanned_at": "2026-12-08T15:45:09.270Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=sparkpost.com&hideResults=on",
-    "tested_at": "2026-11-22T12:47:52.986Z"
+    "tested_at": "2026-12-08T15:45:09.270Z"
   },
   "trackers": {
     "url": "https://bird.com/email-api",

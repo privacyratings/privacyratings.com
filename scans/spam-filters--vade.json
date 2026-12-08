@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=cloud.vadesecure.com",
     "tested_at": "2026-12-01T22:44:39.828Z"
   },
-  "scanned_at": "2026-12-01T22:44:41.352Z",
+  "scanned_at": "2026-12-08T15:38:23.525Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=cloud.vadesecure.com&hideResults=on",
-    "tested_at": "2026-11-22T12:43:21.294Z"
+    "tested_at": "2026-12-08T15:38:23.525Z"
   },
   "trackers": {
     "url": "https://www.vadesecure.com/en/",

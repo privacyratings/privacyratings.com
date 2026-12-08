@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=pirsch.io",
     "tested_at": "2026-11-27T13:56:41.157Z"
   },
-  "scanned_at": "2026-12-07T15:51:17.768Z",
+  "scanned_at": "2026-12-08T15:51:06.400Z",
   "ssllabs": {
     "grade": "A",
-    "endpoints": 2,
+    "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=pirsch.io&hideResults=on",
-    "tested_at": "2026-11-18T13:25:11.113Z"
+    "tested_at": "2026-12-08T15:51:06.400Z"
   },
   "trackers": {
     "url": "https://pirsch.io",

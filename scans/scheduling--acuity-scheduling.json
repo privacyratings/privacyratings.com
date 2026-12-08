@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=secure.acuityscheduling.com",
-    "tested_at": "2026-11-25T14:29:14.588Z"
+    "tested_at": "2026-12-08T15:34:15.348Z"
   },
-  "scanned_at": "2026-11-28T13:20:27.872Z",
+  "scanned_at": "2026-12-08T15:34:15.832Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

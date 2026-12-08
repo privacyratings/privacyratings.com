@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.ovhcloud.com",
-    "tested_at": "2026-11-24T14:55:53.659Z"
+    "tested_at": "2026-12-08T15:34:05.302Z"
   },
-  "scanned_at": "2026-11-28T13:14:28.504Z",
+  "scanned_at": "2026-12-08T15:34:05.873Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 1,

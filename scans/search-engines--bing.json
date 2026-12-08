@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.bing.com",
     "tested_at": "2026-12-01T22:44:48.188Z"
   },
-  "scanned_at": "2026-12-01T22:44:48.562Z",
+  "scanned_at": "2026-12-08T15:39:09.342Z",
   "ssllabs": {
     "grade": "A+",
-    "endpoints": 12,
+    "endpoints": 14,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.bing.com&hideResults=on",
-    "tested_at": "2026-11-22T12:43:21.441Z"
+    "tested_at": "2026-12-08T15:39:09.341Z"
   },
   "trackers": {
     "url": "https://www.bing.com",

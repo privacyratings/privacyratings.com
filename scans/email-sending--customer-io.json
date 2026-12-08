@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=customer.io",
     "tested_at": "2026-11-29T13:27:53.960Z"
   },
-  "scanned_at": "2026-11-29T13:27:54.275Z",
+  "scanned_at": "2026-12-08T15:38:04.752Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=customer.io&hideResults=on",
-    "tested_at": "2026-11-22T12:41:55.972Z"
+    "tested_at": "2026-12-08T15:38:04.752Z"
   },
   "trackers": {
     "url": "https://customer.io",

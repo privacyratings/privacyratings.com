@@ -19,9 +19,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=crab.fit",
-    "tested_at": "2026-11-25T14:29:18.108Z"
+    "tested_at": "2026-12-08T15:34:18.206Z"
   },
-  "scanned_at": "2026-11-29T13:30:06.430Z",
+  "scanned_at": "2026-12-08T15:34:19.195Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mandrillapp.com",
     "tested_at": "2026-12-01T22:44:42.598Z"
   },
-  "scanned_at": "2026-12-01T22:44:42.865Z",
+  "scanned_at": "2026-12-08T15:41:05.194Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=mandrillapp.com&hideResults=on",
-    "tested_at": "2026-11-22T12:41:56.278Z"
+    "tested_at": "2026-12-08T15:41:05.194Z"
   },
   "trackers": {
     "url": "https://mailchimp.com/features/transactional-email/",

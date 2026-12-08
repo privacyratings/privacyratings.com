@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=login.mimecast.com",
     "tested_at": "2026-12-01T22:44:34.969Z"
   },
-  "scanned_at": "2026-12-01T22:44:44.509Z",
+  "scanned_at": "2026-12-08T15:36:57.862Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 12,

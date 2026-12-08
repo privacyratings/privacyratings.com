@@ -33,7 +33,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-07T15:31:23.355Z",
+    "tested_at": "2026-12-08T15:34:33.323Z",
     "imap": {
       "host": "mail.mailo.com",
       "port": 993,
@@ -82,7 +82,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.mailo.com",
     "tested_at": "2026-11-30T15:34:35.257Z"
   },
-  "scanned_at": "2026-12-07T15:31:26.115Z",
+  "scanned_at": "2026-12-08T15:34:35.333Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

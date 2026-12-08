@@ -8,14 +8,14 @@
     }
   },
   "observatory": {
-    "grade": "B-",
-    "score": 65,
-    "tests_passed": 9,
+    "grade": "B",
+    "score": 70,
+    "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=whimsical.com",
-    "tested_at": "2026-11-24T14:56:06.877Z"
+    "tested_at": "2026-12-08T15:34:15.270Z"
   },
-  "scanned_at": "2026-11-29T13:34:18.562Z",
+  "scanned_at": "2026-12-08T15:34:15.751Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

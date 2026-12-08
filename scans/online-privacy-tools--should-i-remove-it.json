@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.shouldiremoveit.com",
     "tested_at": "2026-12-04T05:17:27.145Z"
   },
-  "scanned_at": "2026-12-07T15:30:42.551Z",
+  "scanned_at": "2026-12-08T15:33:57.921Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,
