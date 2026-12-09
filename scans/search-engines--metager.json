@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 96,
-      "report": "https://batch.internet.nl/site/metager.org/23245806/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/metager.org/23435480/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=metager.org",
     "tested_at": "2026-12-01T22:44:50.096Z"
   },
-  "scanned_at": "2026-12-01T22:44:51.562Z",
+  "scanned_at": "2026-12-09T18:01:00.286Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=metager.org&hideResults=on",
-    "tested_at": "2026-11-23T14:45:44.951Z"
+    "tested_at": "2026-12-09T18:01:00.286Z"
   },
   "trackers": {
     "url": "https://metager.org",

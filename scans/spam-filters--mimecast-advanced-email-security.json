@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 40,
-      "report": "https://batch.internet.nl/site/login.mimecast.com/23247044/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/login.mimecast.com/23435543/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     }
   },
   "observatory": {
@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=login.mimecast.com",
     "tested_at": "2026-12-01T22:44:34.969Z"
   },
-  "scanned_at": "2026-12-08T15:36:57.862Z",
+  "scanned_at": "2026-12-09T18:00:59.861Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 12,

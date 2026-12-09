@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 64,
-      "report": "https://batch.internet.nl/site/workplace.zoho.com/23245693/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/workplace.zoho.com/23435517/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=workplace.zoho.com",
-    "tested_at": "2026-11-25T14:29:35.150Z"
+    "tested_at": "2026-12-09T17:58:06.090Z"
   },
-  "scanned_at": "2026-11-29T13:34:57.890Z",
+  "scanned_at": "2026-12-09T17:58:06.261Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

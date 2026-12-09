@@ -2,9 +2,9 @@
   "domain": "m365.cloud.microsoft",
   "internetnl": {
     "web": {
-      "score": 76,
-      "report": "https://batch.internet.nl/site/m365.cloud.microsoft/23245877/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "score": 50,
+      "report": "https://batch.internet.nl/site/m365.cloud.microsoft/23435208/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=m365.cloud.microsoft",
-    "tested_at": "2026-11-25T14:29:32.899Z"
+    "tested_at": "2026-12-09T17:58:04.648Z"
   },
-  "scanned_at": "2026-11-30T15:34:35.264Z",
+  "scanned_at": "2026-12-09T17:58:05.080Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,

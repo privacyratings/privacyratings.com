@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 76,
-      "report": "https://batch.internet.nl/site/apps.docusign.com/23247060/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/apps.docusign.com/23435266/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=apps.docusign.com",
-    "tested_at": "2026-11-25T14:29:39.239Z"
+    "tested_at": "2026-12-09T17:58:08.607Z"
   },
-  "scanned_at": "2026-11-29T13:36:43.787Z",
+  "scanned_at": "2026-12-09T17:58:09.322Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 3,

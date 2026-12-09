@@ -4,13 +4,13 @@
     "repo": "HermanMartinus/bearblog",
     "license": null,
     "archived": false,
-    "checked_at": "2026-11-03T01:39:46.041Z"
+    "checked_at": "2026-12-09T17:57:59.655Z"
   },
   "internetnl": {
     "web": {
       "score": 71,
-      "report": "https://batch.internet.nl/site/bearblog.dev/23246980/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/bearblog.dev/23435625/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     }
   },
   "observatory": {
@@ -21,7 +21,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=bearblog.dev",
     "tested_at": "2026-11-28T13:07:31.070Z"
   },
-  "scanned_at": "2026-12-04T05:40:43.957Z",
+  "scanned_at": "2026-12-09T17:57:59.656Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 6,

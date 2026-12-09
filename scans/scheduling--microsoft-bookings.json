@@ -2,9 +2,9 @@
   "domain": "bookings.cloud.microsoft",
   "internetnl": {
     "web": {
-      "score": 76,
-      "report": "https://batch.internet.nl/site/bookings.cloud.microsoft/23246026/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "score": 50,
+      "report": "https://batch.internet.nl/site/bookings.cloud.microsoft/23435385/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=bookings.cloud.microsoft",
-    "tested_at": "2026-11-25T14:29:24.037Z"
+    "tested_at": "2026-12-09T17:58:00.134Z"
   },
-  "scanned_at": "2026-11-29T13:29:26.269Z",
+  "scanned_at": "2026-12-09T17:58:00.594Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 16,

@@ -3,13 +3,13 @@
   "internetnl": {
     "web": {
       "score": 64,
-      "report": "https://batch.internet.nl/site/www.icloud.com/23245667/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/www.icloud.com/23435400/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     },
     "mail": {
       "score": 49,
-      "report": "https://batch.internet.nl/mail/icloud.com/23256238/",
-      "tested_at": "2026-12-01T23:50:50.996Z"
+      "report": "https://batch.internet.nl/mail/icloud.com/23377730/",
+      "tested_at": "2026-12-09T18:39:28.242Z"
     }
   },
   "mail": {
@@ -40,7 +40,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-07T15:31:38.404Z",
+    "tested_at": "2026-12-09T17:58:53.565Z",
     "imap": {
       "host": "imap.mail.me.com",
       "port": 993,
@@ -85,7 +85,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.icloud.com",
     "tested_at": "2026-11-29T13:27:49.927Z"
   },
-  "scanned_at": "2026-12-07T15:33:42.853Z",
+  "scanned_at": "2026-12-09T17:59:09.067Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

@@ -9,8 +9,8 @@
   "internetnl": {
     "web": {
       "score": 73,
-      "report": "https://batch.internet.nl/site/useplunk.com/23246468/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/useplunk.com/23435676/",
+      "tested_at": "2026-12-09T18:39:27.734Z"
     }
   },
   "observatory": {
@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=useplunk.com",
     "tested_at": "2026-12-01T22:44:44.837Z"
   },
-  "scanned_at": "2026-12-08T15:41:24.190Z",
+  "scanned_at": "2026-12-09T18:03:12.903Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=useplunk.com&hideResults=on",
-    "tested_at": "2026-11-22T12:47:03.180Z"
+    "tested_at": "2026-12-09T18:03:12.902Z"
   },
   "trackers": {
     "url": "https://www.useplunk.com",

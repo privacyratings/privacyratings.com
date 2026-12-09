@@ -9,13 +9,13 @@
   "internetnl": {
     "web": {
       "score": 56,
-      "report": "https://batch.internet.nl/site/runbox.com/23245665/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/runbox.com/23435690/",
+      "tested_at": "2026-12-09T18:39:27.732Z"
     },
     "mail": {
-      "score": 64,
-      "report": "https://batch.internet.nl/mail/runbox.com/23256270/",
-      "tested_at": "2026-12-01T23:50:50.996Z"
+      "score": 62,
+      "report": "https://batch.internet.nl/mail/runbox.com/23377734/",
+      "tested_at": "2026-12-09T18:39:28.242Z"
     }
   },
   "mail": {
@@ -93,11 +93,11 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=runbox.com",
     "tested_at": "2026-11-30T15:34:37.626Z"
   },
-  "scanned_at": "2026-12-08T15:34:49.085Z",
+  "scanned_at": "2026-12-09T17:57:59.085Z",
   "ssllabs": {
     "error": "No endpoint could be graded",
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=runbox.com&hideResults=on",
-    "tested_at": "2026-11-23T14:45:43.481Z"
+    "tested_at": "2026-12-09T17:57:59.085Z"
   },
   "trackers": {
     "url": "https://runbox.com",

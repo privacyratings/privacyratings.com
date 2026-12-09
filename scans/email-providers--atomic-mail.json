@@ -3,13 +3,13 @@
   "internetnl": {
     "mail": {
       "score": 64,
-      "report": "https://batch.internet.nl/mail/atomicmail.io/23256324/",
-      "tested_at": "2026-12-01T23:50:50.996Z"
+      "report": "https://batch.internet.nl/mail/atomicmail.io/23377736/",
+      "tested_at": "2026-12-09T18:39:28.242Z"
     },
     "web": {
       "score": 75,
-      "report": "https://batch.internet.nl/site/atomicmail.io/23247185/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/atomicmail.io/23435662/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     }
   },
   "mail": {
@@ -33,7 +33,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-08T15:33:59.849Z",
+    "tested_at": "2026-12-09T17:58:01.426Z",
     "imap": {
       "offered": false
     },
@@ -53,7 +53,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=atomicmail.io",
     "tested_at": "2026-11-29T13:27:46.601Z"
   },
-  "scanned_at": "2026-12-08T15:33:59.849Z",
+  "scanned_at": "2026-12-09T17:58:01.426Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 4,

@@ -3,13 +3,13 @@
   "internetnl": {
     "web": {
       "score": 64,
-      "report": "https://batch.internet.nl/site/mail.aol.com/23245797/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/mail.aol.com/23435536/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     },
     "mail": {
       "score": 33,
-      "report": "https://batch.internet.nl/mail/aol.com/23256348/",
-      "tested_at": "2026-12-01T23:50:50.996Z"
+      "report": "https://batch.internet.nl/mail/aol.com/23377701/",
+      "tested_at": "2026-12-09T18:39:28.242Z"
     }
   },
   "mail": {
@@ -33,7 +33,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-08T15:33:58.282Z",
+    "tested_at": "2026-12-09T17:58:00.574Z",
     "imap": {
       "host": "imap.aol.com",
       "port": 993,
@@ -99,7 +99,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mail.aol.com",
     "tested_at": "2026-11-29T13:27:45.236Z"
   },
-  "scanned_at": "2026-12-08T15:33:59.576Z",
+  "scanned_at": "2026-12-09T17:58:01.249Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,

@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 77,
-      "report": "https://batch.internet.nl/site/swisscows.com/23246667/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/swisscows.com/23435564/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=swisscows.com",
     "tested_at": "2026-12-03T03:54:03.357Z"
   },
-  "scanned_at": "2026-12-03T03:54:05.902Z",
+  "scanned_at": "2026-12-09T18:03:13.130Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=swisscows.com&hideResults=on",
-    "tested_at": "2026-11-23T14:47:11.391Z"
+    "tested_at": "2026-12-09T18:03:13.129Z"
   },
   "trackers": {
     "url": "https://swisscows.com/en",

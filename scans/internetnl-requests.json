@@ -114,6 +114,22 @@
       "request_id": "4cc7b4cf338f4c36a1682babb98ca61e",
       "status": "done",
       "finished_at": "2026-12-01T23:50:51.009Z"
+    },
+    {
+      "kind": "web",
+      "submitted_at": "2026-12-09T18:14:20.328Z",
+      "domains": 444,
+      "request_id": "0396823a7f7f458e8dcf230ffa18195f",
+      "status": "done",
+      "finished_at": "2026-12-09T18:39:27.876Z"
+    },
+    {
+      "kind": "mail",
+      "submitted_at": "2026-12-09T18:14:21.260Z",
+      "domains": 48,
+      "request_id": "0ada7a1444384acabd597e4a61b32036",
+      "status": "done",
+      "finished_at": "2026-12-09T18:39:28.258Z"
     }
   ]
 }

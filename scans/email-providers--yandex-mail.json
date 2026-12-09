@@ -2,14 +2,14 @@
   "domain": "mail.yandex.com",
   "internetnl": {
     "web": {
-      "score": 60,
-      "report": "https://batch.internet.nl/site/mail.yandex.com/23246379/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "score": 75,
+      "report": "https://batch.internet.nl/site/mail.yandex.com/23435567/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     },
     "mail": {
       "score": 74,
-      "report": "https://batch.internet.nl/mail/yandex.com/23256288/",
-      "tested_at": "2026-12-01T23:50:50.996Z"
+      "report": "https://batch.internet.nl/mail/yandex.com/23377719/",
+      "tested_at": "2026-12-09T18:39:28.242Z"
     }
   },
   "mail": {
@@ -39,7 +39,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-07T15:31:34.019Z",
+    "tested_at": "2026-12-09T17:58:51.752Z",
     "imap": {
       "host": "imap.yandex.com",
       "port": 993,
@@ -102,7 +102,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mail.yandex.com",
     "tested_at": "2026-11-30T15:34:40.667Z"
   },
-  "scanned_at": "2026-12-07T15:32:08.349Z",
+  "scanned_at": "2026-12-09T17:58:54.919Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 2,

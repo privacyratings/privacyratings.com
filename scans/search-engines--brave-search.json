@@ -8,12 +8,12 @@
   },
   "internetnl": {
     "web": {
-      "score": 98,
-      "report": "https://batch.internet.nl/site/search.brave.com/23247176/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "score": 95,
+      "report": "https://batch.internet.nl/site/search.brave.com/23435311/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     }
   },
-  "scanned_at": "2026-12-08T15:39:09.774Z",
+  "scanned_at": "2026-12-09T17:58:29.697Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 12,

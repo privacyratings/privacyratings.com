@@ -2,14 +2,14 @@
   "domain": "mail.ru",
   "internetnl": {
     "mail": {
-      "score": 66,
-      "report": "https://batch.internet.nl/mail/mail.ru/23256349/",
-      "tested_at": "2026-12-01T23:50:50.996Z"
+      "score": 58,
+      "report": "https://batch.internet.nl/mail/mail.ru/23377714/",
+      "tested_at": "2026-12-09T18:39:28.242Z"
     },
     "web": {
       "score": 70,
-      "report": "https://batch.internet.nl/site/mail.ru/23247229/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/mail.ru/23435650/",
+      "tested_at": "2026-12-09T18:39:27.734Z"
     }
   },
   "mail": {
@@ -32,7 +32,7 @@
         },
         "submission": {
           "host": "smtp.mail.ru",
-          "port": 2525
+          "port": 587
         },
         "imaps": {
           "host": "imap.mail.ru",
@@ -48,7 +48,7 @@
         }
       }
     },
-    "tested_at": "2026-12-08T15:34:27.658Z",
+    "tested_at": "2026-12-09T17:58:33.424Z",
     "imap": {
       "host": "imap.mail.ru",
       "port": 993,
@@ -103,7 +103,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mail.ru",
     "tested_at": "2026-11-29T13:27:51.960Z"
   },
-  "scanned_at": "2026-12-08T15:34:30.834Z",
+  "scanned_at": "2026-12-09T17:58:37.033Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 6,

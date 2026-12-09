@@ -8,14 +8,14 @@
   },
   "internetnl": {
     "mail": {
-      "score": 54,
-      "report": "https://batch.internet.nl/mail/thundermail.com/23256354/",
-      "tested_at": "2026-12-01T23:50:50.996Z"
+      "score": 72,
+      "report": "https://batch.internet.nl/mail/thundermail.com/23377713/",
+      "tested_at": "2026-12-09T18:39:28.242Z"
     },
     "web": {
       "score": 75,
-      "report": "https://batch.internet.nl/site/tb.pro/23247097/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/tb.pro/23435272/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     }
   },
   "mail": {

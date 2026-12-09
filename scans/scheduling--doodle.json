@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 76,
-      "report": "https://batch.internet.nl/site/doodle.com/23246734/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/doodle.com/23435392/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=doodle.com",
-    "tested_at": "2026-11-25T14:29:19.294Z"
+    "tested_at": "2026-12-09T17:57:58.775Z"
   },
-  "scanned_at": "2026-12-07T15:47:21.535Z",
+  "scanned_at": "2026-12-09T17:57:59.785Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

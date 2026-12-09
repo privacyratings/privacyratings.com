@@ -4,13 +4,13 @@
     "repo": "Automattic/wp-calypso",
     "license": "GPL-2.0",
     "archived": false,
-    "checked_at": "2026-11-03T01:39:46.308Z"
+    "checked_at": "2026-12-09T17:58:00.024Z"
   },
   "internetnl": {
     "web": {
       "score": 64,
-      "report": "https://batch.internet.nl/site/wordpress.com/23246448/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/wordpress.com/23435465/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     }
   },
   "observatory": {
@@ -21,7 +21,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=wordpress.com",
     "tested_at": "2026-11-28T13:07:35.635Z"
   },
-  "scanned_at": "2026-12-03T04:08:08.212Z",
+  "scanned_at": "2026-12-09T17:58:00.025Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

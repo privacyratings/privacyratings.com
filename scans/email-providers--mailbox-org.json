@@ -3,13 +3,13 @@
   "internetnl": {
     "web": {
       "score": 95,
-      "report": "https://batch.internet.nl/site/mailbox.org/23246739/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/mailbox.org/23435656/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     },
     "mail": {
-      "score": 78,
-      "report": "https://batch.internet.nl/mail/mailbox.org/23256394/",
-      "tested_at": "2026-12-01T23:50:50.996Z"
+      "score": 70,
+      "report": "https://batch.internet.nl/mail/mailbox.org/23377704/",
+      "tested_at": "2026-12-09T18:39:28.242Z"
     }
   },
   "mail": {
@@ -37,7 +37,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-08T15:34:27.243Z",
+    "tested_at": "2026-12-09T17:58:26.803Z",
     "imap": {
       "host": "imap.mailbox.org",
       "port": 993,
@@ -98,7 +98,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mailbox.org",
     "tested_at": "2026-11-29T13:27:51.651Z"
   },
-  "scanned_at": "2026-12-08T15:34:29.046Z",
+  "scanned_at": "2026-12-09T17:58:28.762Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

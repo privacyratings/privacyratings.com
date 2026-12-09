@@ -2,9 +2,9 @@
   "domain": "savvycal.com",
   "internetnl": {
     "web": {
-      "score": 62,
-      "report": "https://batch.internet.nl/site/savvycal.com/23246599/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "score": 64,
+      "report": "https://batch.internet.nl/site/savvycal.com/23435579/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=savvycal.com",
-    "tested_at": "2026-11-25T14:29:25.290Z"
+    "tested_at": "2026-12-09T17:58:01.288Z"
   },
-  "scanned_at": "2026-11-29T13:31:22.140Z",
+  "scanned_at": "2026-12-09T17:58:02.221Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

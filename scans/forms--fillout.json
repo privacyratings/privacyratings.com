@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 76,
-      "report": "https://batch.internet.nl/site/build.fillout.com/23245740/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/build.fillout.com/23435493/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=build.fillout.com",
-    "tested_at": "2026-11-25T14:29:45.674Z"
+    "tested_at": "2026-12-09T17:58:12.282Z"
   },
-  "scanned_at": "2026-11-29T13:36:43.937Z",
+  "scanned_at": "2026-12-09T17:58:13.150Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 6,

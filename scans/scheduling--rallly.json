@@ -9,8 +9,8 @@
   "internetnl": {
     "web": {
       "score": 66,
-      "report": "https://batch.internet.nl/site/rallly.co/23246625/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/rallly.co/23435682/",
+      "tested_at": "2026-12-09T18:39:27.732Z"
     }
   },
   "observatory": {
@@ -19,9 +19,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=rallly.co",
-    "tested_at": "2026-11-25T14:29:24.606Z"
+    "tested_at": "2026-12-09T17:58:00.741Z"
   },
-  "scanned_at": "2026-11-28T13:19:43.960Z",
+  "scanned_at": "2026-12-09T17:58:01.162Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

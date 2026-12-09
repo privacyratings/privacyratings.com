@@ -9,8 +9,8 @@
   "internetnl": {
     "web": {
       "score": 85,
-      "report": "https://batch.internet.nl/site/marginalia-search.com/23246339/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/marginalia-search.com/23435496/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     }
   },
   "observatory": {
@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=marginalia-search.com",
     "tested_at": "2026-12-01T22:44:49.188Z"
   },
-  "scanned_at": "2026-12-01T22:44:50.702Z",
+  "scanned_at": "2026-12-09T18:03:40.775Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=marginalia-search.com&hideResults=on",
-    "tested_at": "2026-11-23T14:48:55.079Z"
+    "tested_at": "2026-12-09T18:03:40.775Z"
   },
   "trackers": {
     "url": "https://marginalia-search.com",

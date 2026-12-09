@@ -9,8 +9,8 @@
   "internetnl": {
     "web": {
       "score": 55,
-      "report": "https://batch.internet.nl/site/account.limesurvey.org/23246821/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/account.limesurvey.org/23435710/",
+      "tested_at": "2026-12-09T18:39:27.732Z"
     }
   },
   "observatory": {
@@ -19,9 +19,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=account.limesurvey.org",
-    "tested_at": "2026-11-26T13:57:21.841Z"
+    "tested_at": "2026-12-09T17:58:16.875Z"
   },
-  "scanned_at": "2026-12-08T15:44:36.236Z",
+  "scanned_at": "2026-12-09T17:58:18.888Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

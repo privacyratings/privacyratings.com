@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 100,
-      "report": "https://batch.internet.nl/site/uruky.com/23246107/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/uruky.com/23435262/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=uruky.com",
     "tested_at": "2026-12-03T03:54:04.171Z"
   },
-  "scanned_at": "2026-12-03T03:54:05.546Z",
+  "scanned_at": "2026-12-09T18:05:54.161Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=uruky.com&hideResults=on",
-    "tested_at": "2026-11-23T14:49:53.063Z"
+    "tested_at": "2026-12-09T18:05:54.160Z"
   },
   "trackers": {
     "url": "https://uruky.com",

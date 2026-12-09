@@ -9,8 +9,8 @@
   "internetnl": {
     "web": {
       "score": 62,
-      "report": "https://batch.internet.nl/site/opnform.com/23246285/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/opnform.com/23435140/",
+      "tested_at": "2026-12-09T18:39:27.732Z"
     }
   },
   "observatory": {
@@ -19,9 +19,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=opnform.com",
-    "tested_at": "2026-11-26T13:57:24.973Z"
+    "tested_at": "2026-12-09T17:58:17.190Z"
   },
-  "scanned_at": "2026-11-30T15:38:41.287Z",
+  "scanned_at": "2026-12-09T17:58:18.931Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,

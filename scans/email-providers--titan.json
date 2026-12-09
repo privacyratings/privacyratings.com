@@ -3,13 +3,13 @@
   "internetnl": {
     "web": {
       "score": 66,
-      "report": "https://batch.internet.nl/site/app.titan.email/23245670/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/app.titan.email/23435529/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     },
     "mail": {
-      "score": 63,
-      "report": "https://batch.internet.nl/mail/titan.email/23256446/",
-      "tested_at": "2026-12-01T23:50:50.996Z"
+      "score": 55,
+      "report": "https://batch.internet.nl/mail/titan.email/23377737/",
+      "tested_at": "2026-12-09T18:39:28.242Z"
     }
   },
   "mail": {

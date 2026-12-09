@@ -9,8 +9,8 @@
   "internetnl": {
     "web": {
       "score": 80,
-      "report": "https://batch.internet.nl/site/tymeslot.app/23245716/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/tymeslot.app/23435285/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     }
   },
   "observatory": {
@@ -19,9 +19,9 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=tymeslot.app",
-    "tested_at": "2026-11-25T14:29:26.898Z"
+    "tested_at": "2026-12-09T17:58:02.212Z"
   },
-  "scanned_at": "2026-11-29T13:32:47.251Z",
+  "scanned_at": "2026-12-09T17:58:03.971Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

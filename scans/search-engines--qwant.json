@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 84,
-      "report": "https://batch.internet.nl/site/www.qwant.com/23247264/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/www.qwant.com/23435170/",
+      "tested_at": "2026-12-09T18:39:27.732Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.qwant.com",
     "tested_at": "2026-12-01T22:44:53.472Z"
   },
-  "scanned_at": "2026-12-01T22:44:55.510Z",
+  "scanned_at": "2026-12-09T18:04:11.599Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.qwant.com&hideResults=on",
-    "tested_at": "2026-11-23T14:45:45.683Z"
+    "tested_at": "2026-12-09T18:04:11.599Z"
   },
   "trackers": {
     "url": "https://www.qwant.com",

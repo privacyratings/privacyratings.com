@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 50,
-      "report": "https://batch.internet.nl/site/app.hellosign.com/23247109/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/app.hellosign.com/23435259/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.hellosign.com",
-    "tested_at": "2026-11-25T14:29:40.045Z"
+    "tested_at": "2026-12-09T17:58:09.083Z"
   },
-  "scanned_at": "2026-11-29T13:36:17.617Z",
+  "scanned_at": "2026-12-09T17:58:09.651Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

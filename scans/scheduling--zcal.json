@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 71,
-      "report": "https://batch.internet.nl/site/zcal.co/23246315/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/zcal.co/23435637/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=zcal.co",
-    "tested_at": "2026-11-25T14:29:29.207Z"
+    "tested_at": "2026-12-09T17:58:02.811Z"
   },
-  "scanned_at": "2026-11-29T13:35:27.477Z",
+  "scanned_at": "2026-12-09T17:58:03.495Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,

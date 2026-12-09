@@ -3,9 +3,9 @@
     "repo": "diaspora/diaspora",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-11-03T01:39:45.485Z"
+    "checked_at": "2026-12-09T17:57:58.973Z"
   },
-  "scanned_at": "2026-11-03T01:41:14.496Z",
+  "scanned_at": "2026-12-09T17:57:58.973Z",
   "trackers": {
     "error": "socket hang up",
     "tested_at": "2026-11-03T01:41:14.495Z"

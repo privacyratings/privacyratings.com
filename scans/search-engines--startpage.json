@@ -2,9 +2,9 @@
   "domain": "www.startpage.com",
   "internetnl": {
     "web": {
-      "score": 82,
-      "report": "https://batch.internet.nl/site/www.startpage.com/23246453/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "score": 86,
+      "report": "https://batch.internet.nl/site/www.startpage.com/23435686/",
+      "tested_at": "2026-12-09T18:39:27.732Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.startpage.com",
     "tested_at": "2026-12-03T03:54:03.323Z"
   },
-  "scanned_at": "2026-12-03T03:54:03.505Z",
+  "scanned_at": "2026-12-09T18:03:12.987Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.startpage.com&hideResults=on",
-    "tested_at": "2026-11-23T14:45:45.850Z"
+    "tested_at": "2026-12-09T18:03:12.987Z"
   },
   "trackers": {
     "url": "https://www.startpage.com",

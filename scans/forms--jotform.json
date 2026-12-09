@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 84,
-      "report": "https://batch.internet.nl/site/www.jotform.com/23245905/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/www.jotform.com/23435753/",
+      "tested_at": "2026-12-09T18:39:27.734Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.jotform.com",
-    "tested_at": "2026-11-26T13:57:21.100Z"
+    "tested_at": "2026-12-09T17:58:15.777Z"
   },
-  "scanned_at": "2026-11-29T13:37:48.909Z",
+  "scanned_at": "2026-12-09T17:58:16.648Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

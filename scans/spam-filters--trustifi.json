@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 92,
-      "report": "https://batch.internet.nl/site/app.trustifi.com/23247011/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/app.trustifi.com/23435190/",
+      "tested_at": "2026-12-09T18:39:27.732Z"
     }
   },
   "observatory": {
@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.trustifi.com",
     "tested_at": "2026-12-01T22:44:39.169Z"
   },
-  "scanned_at": "2026-12-08T15:45:39.122Z",
+  "scanned_at": "2026-12-09T17:57:59.175Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 6,

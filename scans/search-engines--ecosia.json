@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 93,
-      "report": "https://batch.internet.nl/site/www.ecosia.org/23245751/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/www.ecosia.org/23435404/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     }
   },
   "observatory": {
@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.ecosia.org",
     "tested_at": "2026-12-01T22:44:48.718Z"
   },
-  "scanned_at": "2026-12-08T15:33:55.270Z",
+  "scanned_at": "2026-12-09T17:57:58.283Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

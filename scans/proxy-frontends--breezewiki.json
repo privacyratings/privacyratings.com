@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 61,
-      "report": "https://batch.internet.nl/site/breezewiki.com/23245932/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/breezewiki.com/23435677/",
+      "tested_at": "2026-12-09T18:39:27.734Z"
     }
   },
   "observatory": {
@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=breezewiki.com",
     "tested_at": "2026-12-03T03:54:06.243Z"
   },
-  "scanned_at": "2026-12-03T03:54:07.765Z",
+  "scanned_at": "2026-12-09T18:06:21.973Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,

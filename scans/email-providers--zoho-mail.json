@@ -3,13 +3,13 @@
   "internetnl": {
     "web": {
       "score": 64,
-      "report": "https://batch.internet.nl/site/mail.zoho.com/23247057/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/mail.zoho.com/23435329/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     },
     "mail": {
       "score": 67,
-      "report": "https://batch.internet.nl/mail/zohomail.com/23256325/",
-      "tested_at": "2026-12-01T23:50:50.996Z"
+      "report": "https://batch.internet.nl/mail/zohomail.com/23377717/",
+      "tested_at": "2026-12-09T18:39:28.242Z"
     }
   },
   "mail": {
@@ -35,7 +35,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-07T15:31:34.188Z",
+    "tested_at": "2026-12-09T17:58:48.761Z",
     "imap": {
       "host": "imap.zoho.com",
       "port": 993,
@@ -93,7 +93,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mail.zoho.com",
     "tested_at": "2026-11-30T15:34:40.310Z"
   },
-  "scanned_at": "2026-12-07T15:31:35.065Z",
+  "scanned_at": "2026-12-09T17:58:49.713Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

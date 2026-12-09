@@ -9,8 +9,8 @@
   "internetnl": {
     "web": {
       "score": 72,
-      "report": "https://batch.internet.nl/site/my.heyform.net/23246702/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/my.heyform.net/23435635/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     }
   },
   "observatory": {
@@ -19,9 +19,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=my.heyform.net",
-    "tested_at": "2026-11-26T13:57:19.578Z"
+    "tested_at": "2026-12-09T17:58:15.546Z"
   },
-  "scanned_at": "2026-12-03T04:06:12.139Z",
+  "scanned_at": "2026-12-09T17:58:16.595Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,

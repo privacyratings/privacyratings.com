@@ -2,14 +2,14 @@
   "domain": "mail.google.com",
   "internetnl": {
     "web": {
-      "score": 70,
-      "report": "https://batch.internet.nl/site/mail.google.com/23246452/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "score": 66,
+      "report": "https://batch.internet.nl/site/mail.google.com/23435441/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     },
     "mail": {
       "score": 74,
-      "report": "https://batch.internet.nl/mail/gmail.com/23256427/",
-      "tested_at": "2026-12-01T23:50:50.996Z"
+      "report": "https://batch.internet.nl/mail/gmail.com/23377718/",
+      "tested_at": "2026-12-09T18:39:28.242Z"
     }
   },
   "mail": {
@@ -17,10 +17,10 @@
       "domain": "gmail.com",
       "dnssec": false,
       "mx": [
-        "gmail-smtp-in.l.google.com",
         "alt4.gmail-smtp-in.l.google.com",
-        "alt2.gmail-smtp-in.l.google.com",
         "alt3.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "gmail-smtp-in.l.google.com",
         "alt1.gmail-smtp-in.l.google.com"
       ],
       "spf": true,
@@ -46,7 +46,7 @@
         }
       }
     },
-    "tested_at": "2026-12-08T15:34:03.594Z",
+    "tested_at": "2026-12-09T17:58:05.496Z",
     "imap": {
       "host": "imap.gmail.com",
       "port": 993,
@@ -110,7 +110,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mail.google.com",
     "tested_at": "2026-11-29T13:27:48.790Z"
   },
-  "scanned_at": "2026-12-08T15:34:03.707Z",
+  "scanned_at": "2026-12-09T17:58:05.876Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 8,

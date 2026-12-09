@@ -9,8 +9,8 @@
   "internetnl": {
     "web": {
       "score": 80,
-      "report": "https://batch.internet.nl/site/www.docuseal.com/23246877/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/www.docuseal.com/23435647/",
+      "tested_at": "2026-12-09T18:39:27.734Z"
     }
   },
   "observatory": {
@@ -19,9 +19,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.docuseal.com",
-    "tested_at": "2026-11-25T14:29:38.728Z"
+    "tested_at": "2026-12-09T17:58:08.521Z"
   },
-  "scanned_at": "2026-11-30T15:49:18.751Z",
+  "scanned_at": "2026-12-09T17:58:08.890Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 12,

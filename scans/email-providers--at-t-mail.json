@@ -3,13 +3,13 @@
   "internetnl": {
     "web": {
       "score": 75,
-      "report": "https://batch.internet.nl/site/more.att.com/23245711/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/more.att.com/23435498/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     },
     "mail": {
       "score": 49,
-      "report": "https://batch.internet.nl/mail/att.net/23256326/",
-      "tested_at": "2026-12-01T23:50:50.996Z"
+      "report": "https://batch.internet.nl/mail/att.net/23377712/",
+      "tested_at": "2026-12-09T18:39:28.242Z"
     }
   },
   "mail": {
@@ -33,7 +33,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-08T15:34:00.211Z",
+    "tested_at": "2026-12-09T17:58:01.218Z",
     "imap": {
       "host": "imap.mail.att.net",
       "port": 993,
@@ -103,7 +103,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=more.att.com",
     "tested_at": "2026-11-29T13:27:46.447Z"
   },
-  "scanned_at": "2026-12-08T15:34:01.200Z",
+  "scanned_at": "2026-12-09T17:58:01.923Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 6,

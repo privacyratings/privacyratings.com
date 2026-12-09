@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 75,
-      "report": "https://batch.internet.nl/site/yandex.com/23246796/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/yandex.com/23435483/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=yandex.com",
     "tested_at": "2026-12-03T03:54:06.277Z"
   },
-  "scanned_at": "2026-12-03T03:54:09.318Z",
+  "scanned_at": "2026-12-09T18:03:21.703Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=yandex.com&hideResults=on",
-    "tested_at": "2026-11-23T14:47:39.531Z"
+    "tested_at": "2026-12-09T18:03:21.703Z"
   },
   "trackers": {
     "url": "https://yandex.com",

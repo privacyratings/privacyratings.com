@@ -3,13 +3,13 @@
   "internetnl": {
     "web": {
       "score": 100,
-      "report": "https://batch.internet.nl/site/www.startmail.com/23246429/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/www.startmail.com/23435632/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     },
     "mail": {
-      "score": 94,
-      "report": "https://batch.internet.nl/mail/startmail.com/23256231/",
-      "tested_at": "2026-12-01T23:50:50.996Z"
+      "score": 91,
+      "report": "https://batch.internet.nl/mail/startmail.com/23377727/",
+      "tested_at": "2026-12-09T18:39:28.242Z"
     }
   },
   "mail": {
@@ -89,12 +89,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.startmail.com",
     "tested_at": "2026-11-30T15:34:37.894Z"
   },
-  "scanned_at": "2026-12-08T15:36:57.846Z",
+  "scanned_at": "2026-12-09T18:04:26.272Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.startmail.com&hideResults=on",
-    "tested_at": "2026-11-21T12:49:44.645Z"
+    "tested_at": "2026-12-09T18:04:26.272Z"
   },
   "trackers": {
     "url": "https://www.startmail.com",

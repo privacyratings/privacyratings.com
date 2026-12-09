@@ -3,19 +3,19 @@
   "internetnl": {
     "web": {
       "score": 73,
-      "report": "https://batch.internet.nl/site/docs.google.com/23245679/",
-      "tested_at": "2026-12-01T23:50:50.576Z"
+      "report": "https://batch.internet.nl/site/docs.google.com/23435639/",
+      "tested_at": "2026-12-09T18:39:27.733Z"
     }
   },
   "observatory": {
-    "grade": "A+",
-    "score": 110,
-    "tests_passed": 10,
+    "grade": "B",
+    "score": 70,
+    "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=docs.google.com",
-    "tested_at": "2026-11-25T14:29:32.414Z"
+    "tested_at": "2026-12-09T17:58:04.040Z"
   },
-  "scanned_at": "2026-11-29T13:31:22.317Z",
+  "scanned_at": "2026-12-09T17:58:04.582Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 10,
