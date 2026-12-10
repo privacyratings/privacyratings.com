@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.ioactive.com",
     "tested_at": "2026-12-04T05:17:33.579Z"
   },
-  "scanned_at": "2026-12-04T05:17:34.047Z",
+  "scanned_at": "2026-12-10T19:58:36.744Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 3,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.ioactive.com&hideResults=on",
-    "tested_at": "2026-11-24T15:11:06.177Z"
+    "tested_at": "2026-12-10T19:58:36.744Z"
   },
   "trackers": {
     "url": "https://www.ioactive.com",

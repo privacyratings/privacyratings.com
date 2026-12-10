@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.surveymonkey.com",
-    "tested_at": "2026-11-26T13:57:28.703Z"
+    "tested_at": "2026-12-10T19:46:32.888Z"
   },
-  "scanned_at": "2026-11-29T13:44:47.919Z",
+  "scanned_at": "2026-12-10T19:46:33.316Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

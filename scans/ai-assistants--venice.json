@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=venice.ai",
-    "tested_at": "2026-11-26T13:57:53.149Z"
+    "tested_at": "2026-12-10T19:46:46.377Z"
   },
-  "scanned_at": "2026-12-07T15:47:21.689Z",
+  "scanned_at": "2026-12-10T19:46:46.967Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

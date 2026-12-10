@@ -19,9 +19,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=koofr.eu",
-    "tested_at": "2026-11-27T13:56:29.503Z"
+    "tested_at": "2026-12-10T19:47:04.165Z"
   },
-  "scanned_at": "2026-11-30T15:44:54.555Z",
+  "scanned_at": "2026-12-10T19:47:05.582Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

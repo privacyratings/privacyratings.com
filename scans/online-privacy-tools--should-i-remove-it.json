@@ -15,41 +15,30 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.shouldiremoveit.com",
     "tested_at": "2026-12-04T05:17:27.145Z"
   },
-  "scanned_at": "2026-12-09T17:58:00.321Z",
+  "scanned_at": "2026-12-10T19:57:12.785Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.shouldiremoveit.com&hideResults=on",
-    "tested_at": "2026-11-24T15:08:53.630Z"
+    "tested_at": "2026-12-10T19:57:12.785Z"
   },
   "trackers": {
-    "url": "https://www.shouldiremoveit.com",
+    "url": "https://reasonlabs.com/",
     "found": [
-      {
-        "name": "Cloudflare Web Analytics",
-        "host": "static.cloudflareinsights.com",
-        "soft": true,
-        "analytics": true
-      },
-      {
-        "name": "Facebook SDK",
-        "host": "connect.facebook.net"
-      },
-      {
-        "name": "Google AdSense",
-        "host": "pagead2.googlesyndication.com"
-      },
-      {
-        "name": "Google Fonts",
-        "host": "fonts.googleapis.com",
-        "soft": true
-      },
       {
         "name": "Google Tag Manager",
         "host": "www.googletagmanager.com"
+      },
+      {
+        "name": "Hotjar",
+        "host": "inline code"
+      },
+      {
+        "name": "Trustpilot",
+        "host": "widget.trustpilot.com",
+        "soft": true
       }
     ],
-    "tested_at": "2026-09-30T20:40:33.441Z",
-    "last_error": "HTTP 403"
+    "tested_at": "2026-12-10T19:46:34.120Z"
   }
 }

@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=chatgpt.com",
-    "tested_at": "2026-11-26T13:57:40.731Z"
+    "tested_at": "2026-12-10T19:46:39.192Z"
   },
-  "scanned_at": "2026-11-30T15:40:46.846Z",
+  "scanned_at": "2026-12-10T19:46:39.744Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

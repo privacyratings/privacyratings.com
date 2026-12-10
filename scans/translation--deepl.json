@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.deepl.com",
-    "tested_at": "2026-11-26T13:57:32.037Z"
+    "tested_at": "2026-12-10T19:46:34.560Z"
   },
-  "scanned_at": "2026-11-29T13:37:58.911Z",
+  "scanned_at": "2026-12-10T19:46:35.018Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

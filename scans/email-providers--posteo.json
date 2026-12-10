@@ -45,7 +45,7 @@
         }
       }
     },
-    "tested_at": "2026-12-09T17:58:42.147Z",
+    "tested_at": "2026-12-10T19:47:22.313Z",
     "imap": {
       "host": "posteo.de",
       "port": 993,
@@ -103,7 +103,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=posteo.de",
     "tested_at": "2026-11-30T15:34:34.678Z"
   },
-  "scanned_at": "2026-12-09T17:58:44.561Z",
+  "scanned_at": "2026-12-10T19:47:24.692Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

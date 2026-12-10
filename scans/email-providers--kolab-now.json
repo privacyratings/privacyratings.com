@@ -47,7 +47,7 @@
         }
       }
     },
-    "tested_at": "2026-12-09T17:58:16.565Z",
+    "tested_at": "2026-12-10T19:46:54.085Z",
     "imap": {
       "host": "imap.kolabnow.com",
       "port": 993,
@@ -160,7 +160,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=kolabnow.com",
     "tested_at": "2026-11-29T13:27:50.218Z"
   },
-  "scanned_at": "2026-12-09T17:58:18.874Z",
+  "scanned_at": "2026-12-10T19:46:56.989Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

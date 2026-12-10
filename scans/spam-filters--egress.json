@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=switch.egress.com",
     "tested_at": "2026-11-30T15:34:44.829Z"
   },
-  "scanned_at": "2026-12-09T18:00:59.972Z",
+  "scanned_at": "2026-12-10T19:49:59.391Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=switch.egress.com&hideResults=on",
-    "tested_at": "2026-11-23T14:49:09.108Z"
+    "tested_at": "2026-12-10T19:49:59.391Z"
   },
   "trackers": {
     "url": "https://www.egress.com",

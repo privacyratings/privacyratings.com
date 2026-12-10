@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=login.thoropass.com",
     "tested_at": "2026-12-04T05:17:45.931Z"
   },
-  "scanned_at": "2026-12-04T05:17:46.083Z",
+  "scanned_at": "2026-12-10T19:58:54.369Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 12,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=login.thoropass.com&hideResults=on",
-    "tested_at": "2026-11-25T14:32:55.008Z"
+    "tested_at": "2026-12-10T19:58:54.369Z"
   },
   "trackers": {
     "url": "https://www.thoropass.com",

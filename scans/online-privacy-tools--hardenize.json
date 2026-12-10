@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.hardenize.com",
     "tested_at": "2026-12-04T05:17:23.102Z"
   },
-  "scanned_at": "2026-12-04T05:17:24.134Z",
+  "scanned_at": "2026-12-10T19:56:10.990Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.hardenize.com&hideResults=on",
-    "tested_at": "2026-11-24T15:05:07.854Z"
+    "tested_at": "2026-12-10T19:56:10.990Z"
   },
   "trackers": {
     "url": "https://www.hardenize.com",

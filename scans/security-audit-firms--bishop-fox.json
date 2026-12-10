@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=bishopfox.com",
     "tested_at": "2026-12-04T05:17:31.250Z"
   },
-  "scanned_at": "2026-12-04T05:17:31.904Z",
+  "scanned_at": "2026-12-10T19:58:54.161Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 6,

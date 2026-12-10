@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.burnerapp.com",
     "tested_at": "2026-12-05T13:26:00.899Z"
   },
-  "scanned_at": "2026-12-05T13:26:01.541Z",
+  "scanned_at": "2026-12-10T20:00:47.801Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.burnerapp.com&hideResults=on",
-    "tested_at": "2026-11-24T15:14:37.411Z"
+    "tested_at": "2026-12-10T20:00:47.801Z"
   },
   "trackers": {
     "url": "https://www.burnerapp.com",

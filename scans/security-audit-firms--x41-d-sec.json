@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=x41-dsec.de",
     "tested_at": "2026-12-04T05:17:41.310Z"
   },
-  "scanned_at": "2026-12-04T05:17:42.711Z",
+  "scanned_at": "2026-12-10T19:58:38.527Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=x41-dsec.de&hideResults=on",
-    "tested_at": "2026-11-24T15:12:18.004Z"
+    "tested_at": "2026-12-10T19:58:38.527Z"
   },
   "trackers": {
     "url": "https://x41-dsec.de",

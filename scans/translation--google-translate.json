@@ -8,14 +8,14 @@
     }
   },
   "observatory": {
-    "grade": "C",
-    "score": 50,
-    "tests_passed": 8,
+    "grade": "B",
+    "score": 70,
+    "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=translate.google.com",
-    "tested_at": "2026-11-26T13:57:32.489Z"
+    "tested_at": "2026-12-10T19:46:34.829Z"
   },
-  "scanned_at": "2026-12-05T13:34:32.362Z",
+  "scanned_at": "2026-12-10T19:46:35.517Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 12,

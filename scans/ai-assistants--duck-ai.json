@@ -19,9 +19,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=duck.ai",
-    "tested_at": "2026-11-26T13:57:41.684Z"
+    "tested_at": "2026-12-10T19:46:39.801Z"
   },
-  "scanned_at": "2026-11-30T15:40:47.082Z",
+  "scanned_at": "2026-12-10T19:46:39.967Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 1,

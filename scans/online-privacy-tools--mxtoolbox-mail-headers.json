@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mxtoolbox.com",
     "tested_at": "2026-12-04T05:17:25.262Z"
   },
-  "scanned_at": "2026-12-04T05:17:25.944Z",
+  "scanned_at": "2026-12-10T19:51:11.179Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=mxtoolbox.com&hideResults=on",
-    "tested_at": "2026-11-24T15:04:04.533Z"
+    "tested_at": "2026-12-10T19:51:11.179Z"
   },
   "trackers": {
     "url": "https://mxtoolbox.com/Public/Tools/EmailHeaders.aspx",

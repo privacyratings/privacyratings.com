@@ -42,7 +42,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-08T15:34:47.310Z",
+    "tested_at": "2026-12-10T19:47:28.764Z",
     "imap": {
       "host": "imap.soverin.net",
       "port": 993,
@@ -89,7 +89,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=soverin.com",
     "tested_at": "2026-11-30T15:34:38.118Z"
   },
-  "scanned_at": "2026-12-08T15:36:23.271Z",
+  "scanned_at": "2026-12-10T19:47:30.239Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

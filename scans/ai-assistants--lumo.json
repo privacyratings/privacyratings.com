@@ -19,9 +19,9 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=lumo.proton.me",
-    "tested_at": "2026-11-26T13:57:51.253Z"
+    "tested_at": "2026-12-10T19:46:40.527Z"
   },
-  "scanned_at": "2026-11-30T15:42:13.473Z",
+  "scanned_at": "2026-12-10T19:46:42.051Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.drata.com",
     "tested_at": "2026-12-04T05:17:42.523Z"
   },
-  "scanned_at": "2026-12-09T17:58:00.559Z",
+  "scanned_at": "2026-12-10T19:58:11.295Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=app.drata.com&hideResults=on",
-    "tested_at": "2026-11-24T15:11:07.638Z"
+    "tested_at": "2026-12-10T19:58:11.294Z"
   },
   "trackers": {
     "url": "https://drata.com",
