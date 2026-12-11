@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=codeberg.org",
-    "tested_at": "2026-11-27T13:56:36.690Z"
+    "tested_at": "2026-12-11T20:58:31.773Z"
   },
-  "scanned_at": "2026-12-10T19:46:34.350Z",
+  "scanned_at": "2026-12-11T20:58:33.541Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

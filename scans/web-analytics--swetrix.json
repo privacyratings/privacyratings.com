@@ -19,9 +19,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=swetrix.com",
-    "tested_at": "2026-11-27T13:56:43.138Z"
+    "tested_at": "2026-12-11T20:58:48.107Z"
   },
-  "scanned_at": "2026-12-07T15:51:53.608Z",
+  "scanned_at": "2026-12-11T20:58:49.885Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

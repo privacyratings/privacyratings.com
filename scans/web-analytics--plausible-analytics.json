@@ -19,9 +19,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=plausible.io",
-    "tested_at": "2026-11-27T13:56:41.088Z"
+    "tested_at": "2026-12-11T20:58:44.693Z"
   },
-  "scanned_at": "2026-12-06T13:36:30.220Z",
+  "scanned_at": "2026-12-11T20:58:45.011Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

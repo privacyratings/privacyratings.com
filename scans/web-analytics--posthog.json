@@ -19,9 +19,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=posthog.com",
-    "tested_at": "2026-11-27T13:56:41.416Z"
+    "tested_at": "2026-12-11T20:58:45.099Z"
   },
-  "scanned_at": "2026-12-06T13:36:30.415Z",
+  "scanned_at": "2026-12-11T20:58:45.559Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

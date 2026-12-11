@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.quarkslab.com",
     "tested_at": "2026-12-04T05:17:36.815Z"
   },
-  "scanned_at": "2026-12-10T19:59:59.462Z",
+  "scanned_at": "2026-12-11T21:02:36.513Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.quarkslab.com&hideResults=on",
-    "tested_at": "2026-11-24T15:10:48.880Z"
+    "tested_at": "2026-12-11T21:02:36.513Z"
   },
   "trackers": {
     "url": "https://www.quarkslab.com",

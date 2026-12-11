@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=my.pcloud.com",
-    "tested_at": "2026-11-27T13:56:32.972Z"
+    "tested_at": "2026-12-11T20:58:20.554Z"
   },
-  "scanned_at": "2026-11-30T16:00:52.866Z",
+  "scanned_at": "2026-12-11T20:58:21.970Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 12,

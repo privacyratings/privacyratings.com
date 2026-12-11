@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=getresponse.com",
     "tested_at": "2026-12-05T13:25:55.070Z"
   },
-  "scanned_at": "2026-12-05T13:25:56.333Z",
+  "scanned_at": "2026-12-11T21:07:28.740Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=getresponse.com&hideResults=on",
-    "tested_at": "2026-11-25T14:36:15.698Z"
+    "tested_at": "2026-12-11T21:07:28.740Z"
   },
   "trackers": {
     "url": "https://www.getresponse.com",

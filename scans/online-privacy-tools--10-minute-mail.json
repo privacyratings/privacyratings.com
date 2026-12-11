@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=10minutemail.com",
     "tested_at": "2026-12-03T03:54:22.723Z"
   },
-  "scanned_at": "2026-12-10T19:46:33.519Z",
+  "scanned_at": "2026-12-11T20:58:17.914Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,

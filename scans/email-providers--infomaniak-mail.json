@@ -54,7 +54,7 @@
         }
       }
     },
-    "tested_at": "2026-12-10T19:46:49.433Z",
+    "tested_at": "2026-12-11T20:58:34.437Z",
     "imap": {
       "host": "mail.infomaniak.com",
       "port": 993,
@@ -108,7 +108,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=ksuite.infomaniak.com",
     "tested_at": "2026-11-29T13:27:50.489Z"
   },
-  "scanned_at": "2026-12-10T19:46:52.862Z",
+  "scanned_at": "2026-12-11T20:58:37.190Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=easyoptouts.com",
     "tested_at": "2026-12-05T13:25:50.134Z"
   },
-  "scanned_at": "2026-12-05T13:25:50.438Z",
+  "scanned_at": "2026-12-11T21:04:03.670Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 8,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=easyoptouts.com&hideResults=on",
-    "tested_at": "2026-11-25T14:32:55.100Z"
+    "tested_at": "2026-12-11T21:04:03.670Z"
   },
   "trackers": {
     "url": "https://easyoptouts.com",

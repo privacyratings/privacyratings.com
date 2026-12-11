@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.trycomp.ai",
     "tested_at": "2026-12-04T05:17:41.301Z"
   },
-  "scanned_at": "2026-12-04T05:17:42.326Z",
+  "scanned_at": "2026-12-11T21:04:01.096Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=app.trycomp.ai&hideResults=on",
-    "tested_at": "2026-11-26T13:59:33.215Z"
+    "tested_at": "2026-12-11T21:04:01.096Z"
   },
   "trackers": {
     "url": "https://www.trycomp.ai",

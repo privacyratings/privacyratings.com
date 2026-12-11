@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.roomsketcher.com",
-    "tested_at": "2026-11-28T13:07:25.279Z"
+    "tested_at": "2026-12-11T20:58:52.132Z"
   },
-  "scanned_at": "2026-12-06T14:00:48.556Z",
+  "scanned_at": "2026-12-11T20:58:53.678Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 12,

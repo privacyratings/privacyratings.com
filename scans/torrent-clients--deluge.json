@@ -3,9 +3,9 @@
     "repo": "deluge-torrent/deluge",
     "license": null,
     "archived": false,
-    "checked_at": "2026-11-03T01:39:48.498Z"
+    "checked_at": "2026-12-11T20:58:17.586Z"
   },
-  "scanned_at": "2026-11-03T01:41:00.642Z",
+  "scanned_at": "2026-12-11T20:58:17.586Z",
   "trackers": {
     "url": "https://deluge-torrent.org",
     "found": [],

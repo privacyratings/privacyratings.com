@@ -19,9 +19,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=umami.is",
-    "tested_at": "2026-11-27T13:56:43.340Z"
+    "tested_at": "2026-12-11T20:58:48.790Z"
   },
-  "scanned_at": "2026-12-06T13:36:30.546Z",
+  "scanned_at": "2026-12-11T20:58:49.455Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 6,

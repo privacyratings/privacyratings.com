@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.freshworks.com",
     "tested_at": "2026-12-05T13:25:59.753Z"
   },
-  "scanned_at": "2026-12-05T13:25:59.907Z",
+  "scanned_at": "2026-12-11T21:10:35.700Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

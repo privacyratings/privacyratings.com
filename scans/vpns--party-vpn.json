@@ -15,14 +15,14 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=partyvpn.com",
     "tested_at": "2026-12-06T13:36:45.535Z"
   },
-  "scanned_at": "2026-12-10T20:02:09.746Z",
+  "scanned_at": "2026-12-11T21:15:37.260Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=partyvpn.com&hideResults=on",
     "tested_at": "2026-11-03T03:31:30.215Z",
     "last_error": "No endpoint could be graded",
-    "last_error_at": "2026-12-10T20:02:09.746Z"
+    "last_error_at": "2026-12-11T21:15:37.260Z"
   },
   "trackers": {
     "url": "https://partyvpn.com",

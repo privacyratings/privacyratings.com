@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.optery.com",
     "tested_at": "2026-12-05T13:25:51.633Z"
   },
-  "scanned_at": "2026-12-05T13:25:52.097Z",
+  "scanned_at": "2026-12-11T21:04:57.317Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.optery.com&hideResults=on",
-    "tested_at": "2026-11-25T14:35:05.441Z"
+    "tested_at": "2026-12-11T21:04:57.316Z"
   },
   "trackers": {
     "url": "https://www.optery.com",

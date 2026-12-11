@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=wetransfer.com",
-    "tested_at": "2026-11-27T13:56:35.923Z"
+    "tested_at": "2026-12-11T20:58:29.238Z"
   },
-  "scanned_at": "2026-11-30T15:44:28.800Z",
+  "scanned_at": "2026-12-11T20:58:30.066Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

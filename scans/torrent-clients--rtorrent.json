@@ -3,9 +3,9 @@
     "repo": "rakshasa/rtorrent",
     "license": "GPL-2.0",
     "archived": false,
-    "checked_at": "2026-11-03T01:39:48.706Z"
+    "checked_at": "2026-12-11T20:58:17.932Z"
   },
-  "scanned_at": "2026-11-03T01:41:00.643Z",
+  "scanned_at": "2026-12-11T20:58:17.932Z",
   "trackers": {
     "url": "https://github.com/rakshasa/rtorrent",
     "skipped": "The website is a code host or app store page, not a site run by the project.",

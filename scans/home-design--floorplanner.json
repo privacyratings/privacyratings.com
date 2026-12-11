@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=floorplanner.com",
-    "tested_at": "2026-11-28T13:07:22.643Z"
+    "tested_at": "2026-12-11T20:58:50.063Z"
   },
-  "scanned_at": "2026-12-08T15:44:36.329Z",
+  "scanned_at": "2026-12-11T20:58:51.772Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,

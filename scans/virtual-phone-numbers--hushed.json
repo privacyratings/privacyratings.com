@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=hushed.com",
     "tested_at": "2026-12-05T13:26:02.364Z"
   },
-  "scanned_at": "2026-12-05T13:26:05.527Z",
+  "scanned_at": "2026-12-11T21:13:10.462Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=hushed.com&hideResults=on",
-    "tested_at": "2026-11-25T14:41:21.011Z"
+    "tested_at": "2026-12-11T21:13:10.462Z"
   },
   "trackers": {
     "url": "https://hushed.com",

@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=cloud.magicplan.app",
-    "tested_at": "2026-11-28T13:07:23.733Z"
+    "tested_at": "2026-12-11T20:58:50.676Z"
   },
-  "scanned_at": "2026-12-07T15:55:41.428Z",
+  "scanned_at": "2026-12-11T20:58:51.925Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 3,

@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=planner5d.com",
-    "tested_at": "2026-11-28T13:07:24.561Z"
+    "tested_at": "2026-12-11T20:58:50.620Z"
   },
-  "scanned_at": "2026-12-05T13:40:52.826Z",
+  "scanned_at": "2026-12-11T20:58:53.903Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 2,

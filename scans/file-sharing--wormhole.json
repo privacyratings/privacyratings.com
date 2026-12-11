@@ -13,9 +13,9 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=wormhole.app",
-    "tested_at": "2026-11-27T13:56:36.323Z"
+    "tested_at": "2026-12-11T20:58:30.165Z"
   },
-  "scanned_at": "2026-11-30T15:44:28.950Z",
+  "scanned_at": "2026-12-11T20:58:30.499Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 6,

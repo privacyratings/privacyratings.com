@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mailchimp.com",
     "tested_at": "2026-12-05T13:25:58.432Z"
   },
-  "scanned_at": "2026-12-05T13:25:58.840Z",
+  "scanned_at": "2026-12-11T21:07:29.701Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=mailchimp.com&hideResults=on",
-    "tested_at": "2026-11-25T14:36:15.778Z"
+    "tested_at": "2026-12-11T21:07:29.701Z"
   },
   "trackers": {
     "url": "https://mailchimp.com",

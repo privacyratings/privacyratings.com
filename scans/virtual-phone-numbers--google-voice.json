@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=voice.google.com",
     "tested_at": "2026-12-05T13:26:01.999Z"
   },
-  "scanned_at": "2026-12-05T13:26:02.240Z",
+  "scanned_at": "2026-12-11T21:12:40.823Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=voice.google.com&hideResults=on",
-    "tested_at": "2026-11-25T14:42:36.470Z"
+    "tested_at": "2026-12-11T21:12:40.823Z"
   },
   "trackers": {
     "url": "https://workspace.google.com/products/voice/",
