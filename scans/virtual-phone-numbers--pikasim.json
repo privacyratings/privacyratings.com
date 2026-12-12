@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=pikasim.com",
     "tested_at": "2026-12-05T13:26:06.397Z"
   },
-  "scanned_at": "2026-12-05T13:26:08.106Z",
+  "scanned_at": "2026-12-12T19:51:28.387Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

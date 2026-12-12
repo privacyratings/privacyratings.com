@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=nextdns.io",
     "tested_at": "2026-12-07T15:30:44.139Z"
   },
-  "scanned_at": "2026-12-07T15:30:44.600Z",
+  "scanned_at": "2026-12-12T19:57:37.629Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 6,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=nextdns.io&hideResults=on",
-    "tested_at": "2026-11-27T14:00:37.701Z"
+    "tested_at": "2026-12-12T19:57:37.629Z"
   },
   "trackers": {
     "url": "https://nextdns.io",

@@ -19,9 +19,9 @@
     "tests_passed": 7,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=write.as",
-    "tested_at": "2026-11-28T13:07:36.386Z"
+    "tested_at": "2026-12-12T19:44:44.236Z"
   },
-  "scanned_at": "2026-12-09T17:58:00.121Z",
+  "scanned_at": "2026-12-12T19:44:44.653Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

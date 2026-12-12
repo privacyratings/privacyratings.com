@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=music.amazon.com",
-    "tested_at": "2026-11-28T13:07:28.317Z"
+    "tested_at": "2026-12-12T19:44:27.330Z"
   },
-  "scanned_at": "2026-12-01T22:55:24.625Z",
+  "scanned_at": "2026-12-12T19:44:27.811Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 9,

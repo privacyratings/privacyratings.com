@@ -19,9 +19,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=bearblog.dev",
-    "tested_at": "2026-11-28T13:07:31.070Z"
+    "tested_at": "2026-12-12T19:44:33.918Z"
   },
-  "scanned_at": "2026-12-09T17:57:59.656Z",
+  "scanned_at": "2026-12-12T19:44:34.987Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 6,

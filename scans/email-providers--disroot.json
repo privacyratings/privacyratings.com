@@ -42,7 +42,7 @@
         }
       }
     },
-    "tested_at": "2026-12-11T20:58:25.770Z",
+    "tested_at": "2026-12-12T19:44:21.756Z",
     "imap": {
       "host": "disroot.org",
       "port": 993,
@@ -98,9 +98,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=disroot.org",
-    "tested_at": "2026-11-29T13:27:47.365Z"
+    "tested_at": "2026-12-12T19:44:16.196Z"
   },
-  "scanned_at": "2026-12-11T20:58:28.194Z",
+  "scanned_at": "2026-12-12T19:44:23.552Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

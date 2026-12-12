@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=codeberg.org",
     "tested_at": "2026-12-11T20:58:31.773Z"
   },
-  "scanned_at": "2026-12-11T20:58:33.541Z",
+  "scanned_at": "2026-12-12T19:44:17.927Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

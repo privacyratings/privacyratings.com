@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.nccgroup.com",
     "tested_at": "2026-12-04T05:17:34.606Z"
   },
-  "scanned_at": "2026-12-11T21:04:09.816Z",
+  "scanned_at": "2026-12-12T19:45:54.942Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.nccgroup.com&hideResults=on",
-    "tested_at": "2026-11-25T14:33:40.290Z"
+    "tested_at": "2026-12-12T19:45:54.942Z"
   },
   "trackers": {
     "url": "https://www.nccgroup.com",

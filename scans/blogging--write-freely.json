@@ -19,9 +19,9 @@
     "tests_passed": 7,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=writefreely.org",
-    "tested_at": "2026-11-28T13:07:37.309Z"
+    "tested_at": "2026-12-12T19:44:45.349Z"
   },
-  "scanned_at": "2026-12-09T17:58:00.255Z",
+  "scanned_at": "2026-12-12T19:44:47.171Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 1,

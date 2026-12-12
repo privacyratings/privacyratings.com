@@ -18,10 +18,10 @@
       "dnssec": false,
       "mx": [
         "gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
         "alt1.gmail-smtp-in.l.google.com",
         "alt4.gmail-smtp-in.l.google.com",
-        "alt3.gmail-smtp-in.l.google.com",
-        "alt2.gmail-smtp-in.l.google.com"
+        "alt3.gmail-smtp-in.l.google.com"
       ],
       "spf": true,
       "dmarc": "none",
@@ -46,7 +46,7 @@
         }
       }
     },
-    "tested_at": "2026-12-11T20:58:25.623Z",
+    "tested_at": "2026-12-12T19:44:22.006Z",
     "imap": {
       "host": "imap.gmail.com",
       "port": 993,
@@ -108,9 +108,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mail.google.com",
-    "tested_at": "2026-11-29T13:27:48.790Z"
+    "tested_at": "2026-12-12T19:44:17.632Z"
   },
-  "scanned_at": "2026-12-11T20:58:26.071Z",
+  "scanned_at": "2026-12-12T19:44:22.252Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 8,

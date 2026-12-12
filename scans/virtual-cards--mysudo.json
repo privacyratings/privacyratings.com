@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mysudo.com",
-    "tested_at": "2026-11-28T13:07:26.892Z"
+    "tested_at": "2026-12-12T19:44:23.767Z"
   },
-  "scanned_at": "2026-12-03T04:10:11.369Z",
+  "scanned_at": "2026-12-12T19:44:24.917Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

@@ -19,9 +19,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=wordpress.com",
-    "tested_at": "2026-11-28T13:07:35.635Z"
+    "tested_at": "2026-12-12T19:44:43.632Z"
   },
-  "scanned_at": "2026-12-09T17:58:00.025Z",
+  "scanned_at": "2026-12-12T19:44:44.033Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

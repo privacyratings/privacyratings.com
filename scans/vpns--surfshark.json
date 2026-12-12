@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=surfshark.com",
     "tested_at": "2026-12-06T13:36:49.134Z"
   },
-  "scanned_at": "2026-12-06T13:36:50.627Z",
+  "scanned_at": "2026-12-12T20:04:58.933Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=surfshark.com&hideResults=on",
-    "tested_at": "2026-11-26T14:09:28.318Z"
+    "tested_at": "2026-12-12T20:04:58.933Z"
   },
   "trackers": {
     "url": "https://surfshark.com",

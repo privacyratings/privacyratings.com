@@ -37,7 +37,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-11T20:58:48.208Z",
+    "tested_at": "2026-12-12T19:44:45.036Z",
     "imap": {
       "host": "imap.mailbox.org",
       "port": 993,
@@ -98,7 +98,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mailbox.org",
     "tested_at": "2026-11-29T13:27:51.651Z"
   },
-  "scanned_at": "2026-12-11T20:58:50.616Z",
+  "scanned_at": "2026-12-12T19:44:46.668Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

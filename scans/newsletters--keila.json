@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.keila.io",
     "tested_at": "2026-12-05T13:25:56.630Z"
   },
-  "scanned_at": "2026-12-11T21:10:08.029Z",
+  "scanned_at": "2026-12-12T19:48:28.088Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=app.keila.io&hideResults=on",
-    "tested_at": "2026-11-25T14:40:51.056Z"
+    "tested_at": "2026-12-12T19:48:28.088Z"
   },
   "trackers": {
     "url": "https://www.keila.io",

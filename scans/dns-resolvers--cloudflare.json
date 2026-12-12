@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=one.one.one.one",
     "tested_at": "2026-12-06T13:36:53.137Z"
   },
-  "scanned_at": "2026-12-06T13:36:53.331Z",
+  "scanned_at": "2026-12-12T19:57:37.309Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=one.one.one.one&hideResults=on",
-    "tested_at": "2026-11-26T14:09:35.746Z"
+    "tested_at": "2026-12-12T19:57:37.309Z"
   },
   "trackers": {
     "url": "https://one.one.one.one",

@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=bandcamp.com",
-    "tested_at": "2026-11-28T13:07:28.845Z"
+    "tested_at": "2026-12-12T19:44:28.731Z"
   },
-  "scanned_at": "2026-12-01T22:55:24.878Z",
+  "scanned_at": "2026-12-12T19:44:29.053Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

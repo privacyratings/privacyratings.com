@@ -19,9 +19,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=account.ghost.org",
-    "tested_at": "2026-11-28T13:07:31.955Z"
+    "tested_at": "2026-12-12T19:44:35.370Z"
   },
-  "scanned_at": "2026-12-09T17:57:59.705Z",
+  "scanned_at": "2026-12-12T19:44:35.614Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,

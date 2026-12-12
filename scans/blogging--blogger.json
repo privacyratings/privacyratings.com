@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.blogger.com",
-    "tested_at": "2026-11-28T13:07:31.828Z"
+    "tested_at": "2026-12-12T19:44:35.074Z"
   },
-  "scanned_at": "2026-12-01T23:00:39.126Z",
+  "scanned_at": "2026-12-12T19:44:35.271Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 2,

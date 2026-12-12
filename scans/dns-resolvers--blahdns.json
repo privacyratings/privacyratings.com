@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=blahdns.com",
     "tested_at": "2026-12-06T13:36:52.247Z"
   },
-  "scanned_at": "2026-12-11T20:58:18.229Z",
+  "scanned_at": "2026-12-12T20:02:11.885Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=blahdns.com&hideResults=on",
-    "tested_at": "2026-11-26T14:09:32.923Z"
+    "tested_at": "2026-12-12T20:02:11.885Z"
   },
   "trackers": {
     "url": "https://blahdns.com",

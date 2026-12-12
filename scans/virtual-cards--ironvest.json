@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=ironvest.com",
-    "tested_at": "2026-11-28T13:07:26.759Z"
+    "tested_at": "2026-12-12T19:44:21.578Z"
   },
-  "scanned_at": "2026-12-05T13:42:18.164Z",
+  "scanned_at": "2026-12-12T19:44:23.660Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
