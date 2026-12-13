@@ -52,7 +52,7 @@
         }
       }
     },
-    "tested_at": "2026-12-12T19:44:20.558Z",
+    "tested_at": "2026-12-13T19:10:17.416Z",
     "imap": {
       "host": "imap.forwardemail.net",
       "port": 993,
@@ -118,7 +118,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=forwardemail.net",
     "tested_at": "2026-12-10T19:46:32.926Z"
   },
-  "scanned_at": "2026-12-12T19:44:21.727Z",
+  "scanned_at": "2026-12-13T19:10:18.300Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

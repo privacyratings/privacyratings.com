@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=domains.squarespace.com",
     "tested_at": "2026-12-07T15:31:05.413Z"
   },
-  "scanned_at": "2026-12-07T15:31:06.368Z",
+  "scanned_at": "2026-12-13T19:21:40.921Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=domains.squarespace.com&hideResults=on",
-    "tested_at": "2026-11-28T13:10:52.805Z"
+    "tested_at": "2026-12-13T19:21:40.921Z"
   },
   "trackers": {
     "url": "https://domains.squarespace.com",

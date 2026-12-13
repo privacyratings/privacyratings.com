@@ -4,7 +4,7 @@
     "repo": "anonaddy/anonaddy",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-11-03T11:58:48.787Z"
+    "checked_at": "2026-12-13T19:10:13.025Z"
   },
   "internetnl": {
     "web": {
@@ -40,7 +40,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-11T20:59:09.310Z",
+    "tested_at": "2026-12-13T19:11:00.091Z",
     "imap": {
       "offered": false
     },
@@ -60,7 +60,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=addy.io",
     "tested_at": "2026-11-30T15:34:41.311Z"
   },
-  "scanned_at": "2026-12-11T20:59:09.311Z",
+  "scanned_at": "2026-12-13T19:11:00.091Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

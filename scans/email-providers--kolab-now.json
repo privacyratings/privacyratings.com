@@ -47,7 +47,7 @@
         }
       }
     },
-    "tested_at": "2026-12-12T19:44:35.034Z",
+    "tested_at": "2026-12-13T19:10:35.339Z",
     "imap": {
       "host": "imap.kolabnow.com",
       "port": 993,
@@ -153,14 +153,14 @@
   },
   "mail_domain": "kolabnow.com",
   "observatory": {
-    "grade": "D",
-    "score": 35,
-    "tests_passed": 8,
+    "grade": "B-",
+    "score": 65,
+    "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=kolabnow.com",
-    "tested_at": "2026-11-29T13:27:50.218Z"
+    "tested_at": "2026-12-13T19:10:14.026Z"
   },
-  "scanned_at": "2026-12-12T19:44:36.861Z",
+  "scanned_at": "2026-12-13T19:10:38.203Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

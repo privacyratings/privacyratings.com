@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.dynadot.com",
     "tested_at": "2026-12-07T15:30:56.438Z"
   },
-  "scanned_at": "2026-12-07T15:30:56.875Z",
+  "scanned_at": "2026-12-13T19:19:14.907Z",
   "ssllabs": {
-    "grade": "A-",
+    "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.dynadot.com&hideResults=on",
-    "tested_at": "2026-11-27T14:06:55.153Z"
+    "tested_at": "2026-12-13T19:19:14.907Z"
   },
   "trackers": {
     "url": "https://www.dynadot.com",

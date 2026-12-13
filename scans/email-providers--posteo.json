@@ -101,9 +101,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=posteo.de",
-    "tested_at": "2026-11-30T15:34:34.678Z"
+    "tested_at": "2026-12-13T19:10:18.850Z"
   },
-  "scanned_at": "2026-12-12T19:44:57.390Z",
+  "scanned_at": "2026-12-13T19:10:20.990Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

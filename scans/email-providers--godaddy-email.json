@@ -33,7 +33,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-12T19:44:23.872Z",
+    "tested_at": "2026-12-13T19:10:22.020Z",
     "imap": {
       "host": "outlook.office365.com",
       "port": 993,
@@ -89,9 +89,9 @@
     "tests_passed": 7,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.godaddy.com",
-    "tested_at": "2026-11-29T13:27:49.126Z"
+    "tested_at": "2026-12-13T19:10:12.728Z"
   },
-  "scanned_at": "2026-12-12T19:44:39.052Z",
+  "scanned_at": "2026-12-13T19:10:37.370Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 3,

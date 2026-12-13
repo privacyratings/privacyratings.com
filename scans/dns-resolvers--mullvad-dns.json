@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mullvad.net",
     "tested_at": "2026-12-06T13:36:42.404Z"
   },
-  "scanned_at": "2026-12-06T13:36:53.577Z",
+  "scanned_at": "2026-12-13T19:13:13.858Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=mullvad.net&hideResults=on",
-    "tested_at": "2026-11-27T14:01:53.694Z"
+    "tested_at": "2026-12-13T19:13:13.858Z"
   },
   "trackers": {
     "url": "https://mullvad.net/en/help/dns-over-https-and-dns-over-tls",

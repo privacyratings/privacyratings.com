@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.ionos.com",
     "tested_at": "2026-12-07T15:30:59.416Z"
   },
-  "scanned_at": "2026-12-07T15:31:00.346Z",
+  "scanned_at": "2026-12-13T19:21:55.116Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 2,

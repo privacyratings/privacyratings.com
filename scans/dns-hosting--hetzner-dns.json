@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=console.hetzner.com",
     "tested_at": "2026-12-07T15:30:54.871Z"
   },
-  "scanned_at": "2026-12-07T15:30:56.339Z",
+  "scanned_at": "2026-12-13T19:18:54.759Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

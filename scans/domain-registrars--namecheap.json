@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.namecheap.com",
     "tested_at": "2026-12-07T15:31:02.099Z"
   },
-  "scanned_at": "2026-12-07T15:31:02.293Z",
+  "scanned_at": "2026-12-13T19:21:50.565Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.namecheap.com&hideResults=on",
-    "tested_at": "2026-11-27T14:06:55.265Z"
+    "tested_at": "2026-12-13T19:21:50.564Z"
   },
   "trackers": {
     "error": "HTTP 403",

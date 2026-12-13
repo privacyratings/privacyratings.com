@@ -40,7 +40,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-11T20:59:12.082Z",
+    "tested_at": "2026-12-13T19:11:01.928Z",
     "imap": {
       "host": "imap.mail.me.com",
       "port": 993,
@@ -83,9 +83,9 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.icloud.com",
-    "tested_at": "2026-11-29T13:27:49.927Z"
+    "tested_at": "2026-12-13T19:10:13.568Z"
   },
-  "scanned_at": "2026-12-11T20:59:27.544Z",
+  "scanned_at": "2026-12-13T19:11:17.382Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

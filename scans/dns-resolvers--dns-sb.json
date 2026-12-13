@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=dns.sb",
     "tested_at": "2026-12-07T15:30:41.856Z"
   },
-  "scanned_at": "2026-12-07T15:30:42.128Z",
+  "scanned_at": "2026-12-13T19:15:54.383Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=dns.sb&hideResults=on",
-    "tested_at": "2026-11-27T14:01:09.012Z"
+    "tested_at": "2026-12-13T19:15:54.383Z"
   },
   "trackers": {
     "url": "https://dns.sb",

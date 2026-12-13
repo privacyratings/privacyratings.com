@@ -5,10 +5,10 @@
     "archived": false,
     "checked_at": "2026-12-05T13:25:49.907Z"
   },
-  "scanned_at": "2026-12-05T13:25:49.907Z",
+  "scanned_at": "2026-12-13T19:10:13.360Z",
   "trackers": {
     "url": "https://github.com/elixir-plug/plug",
     "skipped": "The website is a code host or app store page, not a site run by the project.",
-    "tested_at": "2026-10-01T07:02:19.261Z"
+    "tested_at": "2026-12-13T19:10:13.360Z"
   }
 }

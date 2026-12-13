@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=joindeleteme.com",
     "tested_at": "2026-12-05T13:25:49.377Z"
   },
-  "scanned_at": "2026-12-12T19:47:15.218Z",
+  "scanned_at": "2026-12-13T19:10:13.157Z",
   "ssllabs": {
-    "grade": "A",
+    "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=joindeleteme.com&hideResults=on",
-    "tested_at": "2026-11-24T15:12:19.816Z"
+    "tested_at": "2026-12-13T19:10:13.156Z"
   },
   "trackers": {
     "url": "https://joindeleteme.com",

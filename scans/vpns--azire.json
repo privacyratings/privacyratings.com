@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.azirevpn.com",
     "tested_at": "2026-12-06T13:36:38.729Z"
   },
-  "scanned_at": "2026-12-12T19:56:23.302Z",
+  "scanned_at": "2026-12-13T19:10:13.335Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.azirevpn.com&hideResults=on",
-    "tested_at": "2026-11-26T14:09:45.111Z"
+    "tested_at": "2026-12-13T19:10:13.335Z"
   },
   "trackers": {
     "url": "https://www.azirevpn.com",
