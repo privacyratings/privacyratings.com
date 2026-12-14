@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=rarecloud.io",
     "tested_at": "2026-12-08T15:34:09.146Z"
   },
-  "scanned_at": "2026-12-08T15:34:11.142Z",
+  "scanned_at": "2026-12-14T21:11:24.499Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=rarecloud.io&hideResults=on",
-    "tested_at": "2026-11-28T13:17:15.087Z"
+    "tested_at": "2026-12-14T21:11:24.499Z"
   },
   "trackers": {
     "url": "https://rarecloud.io",

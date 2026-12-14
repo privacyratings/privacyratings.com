@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=security.microsoft.com",
-    "tested_at": "2026-12-01T22:44:35.009Z"
+    "tested_at": "2026-12-14T20:59:25.211Z"
   },
-  "scanned_at": "2026-12-01T22:44:35.998Z",
+  "scanned_at": "2026-12-14T20:59:26.300Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

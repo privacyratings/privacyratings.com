@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=calendly.com",
     "tested_at": "2026-12-08T15:34:17.427Z"
   },
-  "scanned_at": "2026-12-08T15:34:18.115Z",
+  "scanned_at": "2026-12-14T21:14:27.321Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=calendly.com&hideResults=on",
-    "tested_at": "2026-11-28T13:18:41.670Z"
+    "tested_at": "2026-12-14T21:14:27.320Z"
   },
   "trackers": {
     "url": "https://calendly.com",

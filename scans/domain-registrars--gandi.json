@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.gandi.net",
     "tested_at": "2026-12-07T15:30:56.919Z"
   },
-  "scanned_at": "2026-12-07T15:30:59.144Z",
+  "scanned_at": "2026-12-14T21:04:57.334Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.gandi.net&hideResults=on",
-    "tested_at": "2026-11-28T13:12:30.712Z"
+    "tested_at": "2026-12-14T21:04:57.334Z"
   },
   "trackers": {
     "url": "https://www.gandi.net/en",

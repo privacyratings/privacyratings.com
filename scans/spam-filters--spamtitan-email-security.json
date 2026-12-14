@@ -13,9 +13,9 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=eu1-smtp-ui.titanhq.com",
-    "tested_at": "2026-12-01T22:44:37.515Z"
+    "tested_at": "2026-12-14T20:59:29.261Z"
   },
-  "scanned_at": "2026-12-10T19:58:11.208Z",
+  "scanned_at": "2026-12-14T20:59:31.701Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

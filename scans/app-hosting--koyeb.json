@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.koyeb.com",
     "tested_at": "2026-12-08T15:34:08.363Z"
   },
-  "scanned_at": "2026-12-08T15:34:09.674Z",
+  "scanned_at": "2026-12-14T21:10:53.740Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=app.koyeb.com&hideResults=on",
-    "tested_at": "2026-11-28T13:18:36.117Z"
+    "tested_at": "2026-12-14T21:10:53.740Z"
   },
   "trackers": {
     "url": "https://www.koyeb.com",

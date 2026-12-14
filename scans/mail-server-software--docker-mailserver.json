@@ -3,9 +3,9 @@
     "repo": "docker-mailserver/docker-mailserver",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-11-04T12:13:10.106Z"
+    "checked_at": "2026-12-14T20:59:15.789Z"
   },
-  "scanned_at": "2026-11-04T12:13:10.106Z",
+  "scanned_at": "2026-12-14T20:59:15.789Z",
   "trackers": {
     "url": "https://docker-mailserver.github.io/docker-mailserver/latest/",
     "found": [

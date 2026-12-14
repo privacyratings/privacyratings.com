@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=login.mimecast.com",
-    "tested_at": "2026-12-01T22:44:34.969Z"
+    "tested_at": "2026-12-14T20:59:26.130Z"
   },
-  "scanned_at": "2026-12-10T19:46:34.045Z",
+  "scanned_at": "2026-12-14T20:59:35.759Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 12,

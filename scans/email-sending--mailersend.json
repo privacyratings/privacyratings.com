@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mailersend.com",
-    "tested_at": "2026-12-01T22:44:43.003Z"
+    "tested_at": "2026-12-14T20:59:33.367Z"
   },
-  "scanned_at": "2026-12-09T17:59:11.081Z",
+  "scanned_at": "2026-12-14T20:59:34.911Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,

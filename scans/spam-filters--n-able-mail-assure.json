@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=securemail.management",
-    "tested_at": "2026-12-01T22:44:35.049Z"
+    "tested_at": "2026-12-14T20:59:26.397Z"
   },
-  "scanned_at": "2026-12-13T19:10:12.559Z",
+  "scanned_at": "2026-12-14T20:59:26.973Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

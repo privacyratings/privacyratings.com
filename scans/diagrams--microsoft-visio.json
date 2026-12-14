@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=m365.cloud.microsoft",
     "tested_at": "2026-12-08T15:34:13.370Z"
   },
-  "scanned_at": "2026-12-08T15:34:13.776Z",
+  "scanned_at": "2026-12-14T21:11:27.171Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 8,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=m365.cloud.microsoft&hideResults=on",
-    "tested_at": "2026-11-28T13:18:37.197Z"
+    "tested_at": "2026-12-14T21:11:27.171Z"
   },
   "trackers": {
     "url": "https://www.microsoft.com/en-us/microsoft-365/visio",

@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.vultr.com",
     "tested_at": "2026-12-13T19:10:31.421Z"
   },
-  "scanned_at": "2026-12-13T19:10:31.575Z",
+  "scanned_at": "2026-12-14T21:08:59.795Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.vultr.com&hideResults=on",
-    "tested_at": "2026-11-28T13:18:40.530Z"
+    "tested_at": "2026-12-14T21:08:59.795Z"
   },
   "trackers": {
     "error": "HTTP 403",

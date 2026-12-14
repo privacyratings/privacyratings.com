@@ -39,7 +39,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-13T19:10:51.855Z",
+    "tested_at": "2026-12-14T20:59:59.529Z",
     "imap": {
       "host": "imap.migadu.com",
       "port": 993,
@@ -92,14 +92,14 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=migadu.com",
     "tested_at": "2026-12-12T19:44:19.052Z"
   },
-  "scanned_at": "2026-12-13T19:11:23.208Z",
+  "scanned_at": "2026-12-14T21:00:18.972Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=migadu.com&hideResults=on",
     "tested_at": "2026-10-23T09:25:58.926Z",
     "last_error": "No endpoint could be graded",
-    "last_error_at": "2026-12-13T19:11:23.208Z"
+    "last_error_at": "2026-12-14T21:00:18.972Z"
   },
   "trackers": {
     "url": "https://www.migadu.com/",

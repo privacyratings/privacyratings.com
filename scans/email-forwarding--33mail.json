@@ -57,9 +57,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.33mail.com",
-    "tested_at": "2026-11-30T15:34:40.668Z"
+    "tested_at": "2026-12-14T20:59:16.432Z"
   },
-  "scanned_at": "2026-12-13T19:10:58.255Z",
+  "scanned_at": "2026-12-14T20:59:17.192Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 2,

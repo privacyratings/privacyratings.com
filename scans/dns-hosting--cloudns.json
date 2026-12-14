@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.cloudns.net",
     "tested_at": "2026-12-07T15:30:52.041Z"
   },
-  "scanned_at": "2026-12-07T15:30:53.633Z",
+  "scanned_at": "2026-12-14T21:19:10.485Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 8,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.cloudns.net&hideResults=on",
-    "tested_at": "2026-11-28T13:25:17.255Z"
+    "tested_at": "2026-12-14T21:19:10.484Z"
   },
   "trackers": {
     "url": "https://www.cloudns.net",

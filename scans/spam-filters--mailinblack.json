@@ -13,9 +13,9 @@
     "tests_passed": 7,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.mailinblack.com",
-    "tested_at": "2026-12-01T22:44:34.875Z"
+    "tested_at": "2026-12-14T20:59:23.357Z"
   },
-  "scanned_at": "2026-12-09T17:59:39.641Z",
+  "scanned_at": "2026-12-14T20:59:32.993Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,

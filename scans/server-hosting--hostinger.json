@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.hostinger.com",
     "tested_at": "2026-12-08T15:34:00.291Z"
   },
-  "scanned_at": "2026-12-13T19:26:22.193Z",
+  "scanned_at": "2026-12-14T21:11:24.584Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.hostinger.com&hideResults=on",
-    "tested_at": "2026-11-27T14:17:19.357Z"
+    "tested_at": "2026-12-14T21:11:24.584Z"
   },
   "trackers": {
     "url": "https://www.hostinger.com",

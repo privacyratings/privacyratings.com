@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.infomaniak.com",
     "tested_at": "2026-12-08T15:34:01.009Z"
   },
-  "scanned_at": "2026-12-08T15:34:03.985Z",
+  "scanned_at": "2026-12-14T21:05:57.701Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.infomaniak.com&hideResults=on",
-    "tested_at": "2026-11-28T13:15:08.101Z"
+    "tested_at": "2026-12-14T21:05:57.701Z"
   },
   "trackers": {
     "url": "https://www.infomaniak.com/en",

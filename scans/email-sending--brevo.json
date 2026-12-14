@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=brevo.com",
-    "tested_at": "2026-12-01T22:44:40.013Z"
+    "tested_at": "2026-12-14T20:59:17.601Z"
   },
-  "scanned_at": "2026-12-08T15:53:30.948Z",
+  "scanned_at": "2026-12-14T20:59:31.790Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 8,

@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=invidious.io",
     "tested_at": "2026-12-03T03:54:08.286Z"
   },
-  "scanned_at": "2026-12-13T19:13:13.365Z",
+  "scanned_at": "2026-12-14T21:00:49.471Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=invidious.io&hideResults=on",
-    "tested_at": "2026-11-28T13:09:09.105Z"
+    "tested_at": "2026-12-14T21:00:49.471Z"
   },
   "trackers": {
     "url": "https://invidious.io",

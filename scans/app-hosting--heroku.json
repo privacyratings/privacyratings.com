@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=dashboard.heroku.com",
     "tested_at": "2026-12-08T15:34:07.467Z"
   },
-  "scanned_at": "2026-12-08T15:34:08.099Z",
+  "scanned_at": "2026-12-14T21:24:56.382Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 12,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=dashboard.heroku.com&hideResults=on",
-    "tested_at": "2026-11-28T13:17:18.342Z"
+    "tested_at": "2026-12-14T21:24:56.382Z"
   },
   "trackers": {
     "url": "https://www.heroku.com",

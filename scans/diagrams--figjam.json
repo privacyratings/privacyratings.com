@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.figma.com",
     "tested_at": "2026-12-08T15:34:12.602Z"
   },
-  "scanned_at": "2026-12-08T15:34:13.260Z",
+  "scanned_at": "2026-12-14T21:14:25.509Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

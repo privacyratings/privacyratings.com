@@ -5,7 +5,7 @@
     "archived": false,
     "checked_at": "2026-12-05T13:25:49.921Z"
   },
-  "scanned_at": "2026-12-05T13:25:49.921Z",
+  "scanned_at": "2026-12-14T20:59:18.359Z",
   "trackers": {
     "url": "https://www.phoenixframework.org",
     "found": [
@@ -15,6 +15,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-10-01T07:02:19.718Z"
+    "tested_at": "2026-12-14T20:59:18.359Z"
   }
 }

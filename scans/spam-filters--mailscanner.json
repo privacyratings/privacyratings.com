@@ -3,9 +3,9 @@
     "repo": "MailScanner/v5",
     "license": "GPL-2.0",
     "archived": false,
-    "checked_at": "2026-11-04T12:13:09.479Z"
+    "checked_at": "2026-12-14T20:59:15.045Z"
   },
-  "scanned_at": "2026-11-04T12:13:09.479Z",
+  "scanned_at": "2026-12-14T20:59:15.045Z",
   "trackers": {
     "url": "https://github.com/MailScanner/v5",
     "skipped": "The website is a code host or app store page, not a site run by the project.",
