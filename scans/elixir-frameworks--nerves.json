@@ -5,10 +5,10 @@
     "archived": false,
     "checked_at": "2026-12-05T13:25:49.876Z"
   },
-  "scanned_at": "2026-12-05T13:25:49.876Z",
+  "scanned_at": "2026-12-16T00:27:17.323Z",
   "trackers": {
     "url": "https://nerves-project.org",
     "found": [],
-    "tested_at": "2026-10-01T07:02:19.928Z"
+    "tested_at": "2026-12-16T00:27:17.323Z"
   }
 }

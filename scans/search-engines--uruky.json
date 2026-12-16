@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=uruky.com",
-    "tested_at": "2026-12-03T03:54:04.171Z"
+    "tested_at": "2026-12-16T00:27:28.096Z"
   },
-  "scanned_at": "2026-12-09T18:05:54.161Z",
+  "scanned_at": "2026-12-16T00:27:29.895Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

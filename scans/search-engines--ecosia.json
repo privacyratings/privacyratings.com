@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.ecosia.org",
-    "tested_at": "2026-12-01T22:44:48.718Z"
+    "tested_at": "2026-12-16T00:27:21.178Z"
   },
-  "scanned_at": "2026-12-14T20:59:16.401Z",
+  "scanned_at": "2026-12-16T00:27:21.331Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

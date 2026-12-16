@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.datapacket.com",
     "tested_at": "2026-12-08T15:33:56.563Z"
   },
-  "scanned_at": "2026-12-14T21:08:04.850Z",
+  "scanned_at": "2026-12-16T00:29:42.321Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.datapacket.com&hideResults=on",
-    "tested_at": "2026-11-27T14:11:11.110Z"
+    "tested_at": "2026-12-16T00:29:42.321Z"
   },
   "trackers": {
     "url": "https://www.datapacket.com",

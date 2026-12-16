@@ -39,7 +39,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-13T19:11:05.455Z",
+    "tested_at": "2026-12-16T00:28:05.462Z",
     "imap": {
       "host": "imap.yandex.com",
       "port": 993,
@@ -102,7 +102,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mail.yandex.com",
     "tested_at": "2026-12-14T20:59:17.807Z"
   },
-  "scanned_at": "2026-12-14T20:59:23.001Z",
+  "scanned_at": "2026-12-16T00:28:09.831Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 2,

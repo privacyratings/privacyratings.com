@@ -19,9 +19,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=invidious.io",
-    "tested_at": "2026-12-03T03:54:08.286Z"
+    "tested_at": "2026-12-16T00:27:30.604Z"
   },
-  "scanned_at": "2026-12-14T21:00:49.471Z",
+  "scanned_at": "2026-12-16T00:27:32.092Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,

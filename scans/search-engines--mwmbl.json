@@ -19,9 +19,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mwmbl.org",
-    "tested_at": "2026-12-01T22:44:51.695Z"
+    "tested_at": "2026-12-16T00:27:23.688Z"
   },
-  "scanned_at": "2026-12-04T05:19:04.591Z",
+  "scanned_at": "2026-12-16T00:27:25.023Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

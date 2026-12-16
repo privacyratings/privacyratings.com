@@ -33,7 +33,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-14T20:59:18.064Z",
+    "tested_at": "2026-12-16T00:27:17.378Z",
     "imap": {
       "host": "imap.secureserver.net",
       "port": 993,
@@ -88,7 +88,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.123-reg.co.uk",
     "tested_at": "2026-12-12T19:44:13.942Z"
   },
-  "scanned_at": "2026-12-14T20:59:20.064Z",
+  "scanned_at": "2026-12-16T00:27:19.148Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

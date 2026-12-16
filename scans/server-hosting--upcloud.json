@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=hub.upcloud.com",
     "tested_at": "2026-12-13T19:10:29.796Z"
   },
-  "scanned_at": "2026-12-14T20:59:17.696Z",
+  "scanned_at": "2026-12-16T00:30:17.526Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=hub.upcloud.com&hideResults=on",
-    "tested_at": "2026-11-29T13:33:47.904Z"
+    "tested_at": "2026-12-16T00:30:17.526Z"
   },
   "trackers": {
     "url": "https://upcloud.com",

@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=smtp2go.com",
-    "tested_at": "2026-12-01T22:44:47.467Z"
+    "tested_at": "2026-12-16T00:27:20.037Z"
   },
-  "scanned_at": "2026-12-08T15:38:49.680Z",
+  "scanned_at": "2026-12-16T00:27:20.802Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,

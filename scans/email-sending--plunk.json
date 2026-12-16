@@ -4,7 +4,7 @@
     "repo": "useplunk/plunk",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-11-05T12:25:59.600Z"
+    "checked_at": "2026-12-16T00:27:16.248Z"
   },
   "internetnl": {
     "web": {
@@ -19,9 +19,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=useplunk.com",
-    "tested_at": "2026-12-01T22:44:44.837Z"
+    "tested_at": "2026-12-16T00:27:16.375Z"
   },
-  "scanned_at": "2026-12-09T18:03:12.903Z",
+  "scanned_at": "2026-12-16T00:27:26.137Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,

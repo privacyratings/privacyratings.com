@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=workplace.zoho.com",
     "tested_at": "2026-12-09T17:58:06.090Z"
   },
-  "scanned_at": "2026-12-09T17:58:06.261Z",
+  "scanned_at": "2026-12-16T00:39:28.854Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

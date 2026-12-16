@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=console.hetzner.com",
     "tested_at": "2026-12-07T15:30:54.871Z"
   },
-  "scanned_at": "2026-12-14T21:03:52.552Z",
+  "scanned_at": "2026-12-16T00:30:27.305Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=console.hetzner.com&hideResults=on",
-    "tested_at": "2026-11-28T13:10:50.524Z"
+    "tested_at": "2026-12-16T00:30:27.305Z"
   },
   "trackers": {
     "url": "https://www.hetzner.com/dns/",

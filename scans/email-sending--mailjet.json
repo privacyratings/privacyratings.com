@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mailjet.com",
-    "tested_at": "2026-12-01T22:44:44.659Z"
+    "tested_at": "2026-12-16T00:27:16.373Z"
   },
-  "scanned_at": "2026-12-08T15:38:23.931Z",
+  "scanned_at": "2026-12-16T00:27:19.010Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

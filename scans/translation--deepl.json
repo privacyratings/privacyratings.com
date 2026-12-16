@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.deepl.com",
     "tested_at": "2026-12-10T19:46:34.560Z"
   },
-  "scanned_at": "2026-12-10T19:46:35.018Z",
+  "scanned_at": "2026-12-16T00:41:25.335Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.deepl.com&hideResults=on",
-    "tested_at": "2026-11-29T13:37:58.910Z"
+    "tested_at": "2026-12-16T00:41:25.335Z"
   },
   "trackers": {
     "url": "https://www.deepl.com/en",

@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.hellosign.com",
     "tested_at": "2026-12-09T17:58:09.083Z"
   },
-  "scanned_at": "2026-12-09T17:58:09.651Z",
+  "scanned_at": "2026-12-16T00:38:24.893Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=app.hellosign.com&hideResults=on",
-    "tested_at": "2026-11-29T13:36:17.617Z"
+    "tested_at": "2026-12-16T00:38:24.893Z"
   },
   "trackers": {
     "url": "https://sign.dropbox.com",

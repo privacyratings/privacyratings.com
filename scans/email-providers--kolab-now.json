@@ -47,7 +47,7 @@
         }
       }
     },
-    "tested_at": "2026-12-14T20:59:37.945Z",
+    "tested_at": "2026-12-16T00:27:36.377Z",
     "imap": {
       "host": "imap.kolabnow.com",
       "port": 993,
@@ -73,7 +73,6 @@
         "MOVE",
         "MULTIAPPEND",
         "NAMESPACE",
-        "OBJECTID",
         "PREVIEW",
         "QRESYNC",
         "QUOTA",
@@ -160,7 +159,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=kolabnow.com",
     "tested_at": "2026-12-13T19:10:14.026Z"
   },
-  "scanned_at": "2026-12-14T20:59:41.070Z",
+  "scanned_at": "2026-12-16T00:27:39.258Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

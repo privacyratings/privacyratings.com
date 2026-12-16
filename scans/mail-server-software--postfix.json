@@ -3,9 +3,9 @@
     "repo": "vdukhovni/postfix",
     "license": null,
     "archived": false,
-    "checked_at": "2026-11-05T12:25:59.568Z"
+    "checked_at": "2026-12-16T00:27:16.255Z"
   },
-  "scanned_at": "2026-11-05T12:25:59.568Z",
+  "scanned_at": "2026-12-16T00:27:16.255Z",
   "trackers": {
     "url": "https://www.postfix.org",
     "found": [],
