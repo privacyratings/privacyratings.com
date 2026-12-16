@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=browserleaks.com",
-    "tested_at": "2026-12-03T03:54:26.274Z"
+    "tested_at": "2026-12-16T15:26:40.411Z"
   },
-  "scanned_at": "2026-12-09T18:07:26.885Z",
+  "scanned_at": "2026-12-16T15:26:41.080Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

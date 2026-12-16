@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=redirectdetective.com",
-    "tested_at": "2026-12-04T05:17:26.586Z"
+    "tested_at": "2026-12-16T15:26:45.545Z"
   },
-  "scanned_at": "2026-12-04T05:21:00.093Z",
+  "scanned_at": "2026-12-16T15:26:47.282Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,

@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.exifremove.com",
-    "tested_at": "2026-12-03T03:54:27.517Z"
+    "tested_at": "2026-12-16T15:26:42.325Z"
   },
-  "scanned_at": "2026-12-10T19:51:09.808Z",
+  "scanned_at": "2026-12-16T15:26:42.772Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,

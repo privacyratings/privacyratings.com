@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=cure53.de",
-    "tested_at": "2026-12-04T05:17:32.178Z"
+    "tested_at": "2026-12-16T15:26:51.355Z"
   },
-  "scanned_at": "2026-12-10T19:56:03.729Z",
+  "scanned_at": "2026-12-16T15:26:52.820Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

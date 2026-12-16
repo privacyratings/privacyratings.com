@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=lumo.proton.me",
     "tested_at": "2026-12-10T19:46:40.527Z"
   },
-  "scanned_at": "2026-12-10T19:46:42.051Z",
+  "scanned_at": "2026-12-16T15:33:54.740Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=lumo.proton.me&hideResults=on",
-    "tested_at": "2026-11-30T15:42:13.473Z"
+    "tested_at": "2026-12-16T15:33:54.740Z"
   },
   "trackers": {
     "url": "https://proton.me/lumo",

@@ -5,10 +5,10 @@
     "archived": false,
     "checked_at": "2026-12-04T05:17:25.033Z"
   },
-  "scanned_at": "2026-12-04T05:17:25.033Z",
+  "scanned_at": "2026-12-16T15:26:28.537Z",
   "trackers": {
     "url": "https://dotnet.microsoft.com/en-us/apps/aspnet/web-apps/blazor",
     "found": [],
-    "tested_at": "2026-10-01T07:02:19.986Z"
+    "tested_at": "2026-12-16T15:26:28.537Z"
   }
 }

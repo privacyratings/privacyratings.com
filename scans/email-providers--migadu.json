@@ -39,7 +39,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-16T00:27:55.218Z",
+    "tested_at": "2026-12-16T15:27:03.173Z",
     "imap": {
       "host": "imap.migadu.com",
       "port": 993,
@@ -92,7 +92,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=migadu.com",
     "tested_at": "2026-12-12T19:44:19.052Z"
   },
-  "scanned_at": "2026-12-16T00:30:17.136Z",
+  "scanned_at": "2026-12-16T15:29:27.408Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

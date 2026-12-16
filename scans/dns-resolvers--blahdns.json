@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=blahdns.com",
     "tested_at": "2026-12-06T13:36:52.247Z"
   },
-  "scanned_at": "2026-12-16T00:27:17.131Z",
+  "scanned_at": "2026-12-16T15:26:27.465Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

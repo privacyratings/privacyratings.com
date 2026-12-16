@@ -19,9 +19,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=amiunique.org",
-    "tested_at": "2026-12-03T03:54:23.352Z"
+    "tested_at": "2026-12-16T15:26:37.724Z"
   },
-  "scanned_at": "2026-12-03T03:59:29.415Z",
+  "scanned_at": "2026-12-16T15:26:40.068Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,

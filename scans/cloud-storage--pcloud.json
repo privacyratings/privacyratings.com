@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=my.pcloud.com",
     "tested_at": "2026-12-11T20:58:20.554Z"
   },
-  "scanned_at": "2026-12-11T20:58:21.970Z",
+  "scanned_at": "2026-12-16T15:51:14.861Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 12,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=my.pcloud.com&hideResults=on",
-    "tested_at": "2026-11-30T16:00:52.866Z"
+    "tested_at": "2026-12-16T15:51:14.861Z"
   },
   "trackers": {
     "url": "https://www.pcloud.com",
