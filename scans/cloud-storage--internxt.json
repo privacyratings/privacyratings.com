@@ -9,8 +9,8 @@
   "internetnl": {
     "web": {
       "score": 76,
-      "report": "https://batch.internet.nl/site/internxt.com/23435643/",
-      "tested_at": "2026-12-09T18:39:27.733Z"
+      "report": "https://batch.internet.nl/site/internxt.com/23619403/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     }
   },
   "observatory": {
@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=internxt.com",
     "tested_at": "2026-12-10T19:46:57.569Z"
   },
-  "scanned_at": "2026-12-10T19:47:03.737Z",
+  "scanned_at": "2026-12-17T11:07:12.682Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=internxt.com&hideResults=on",
-    "tested_at": "2026-12-01T22:47:16.344Z"
+    "tested_at": "2026-12-17T11:07:12.682Z"
   },
   "trackers": {
     "url": "https://internxt.com",

@@ -5,10 +5,10 @@
     "archived": false,
     "checked_at": "2026-12-05T13:25:50.173Z"
   },
-  "scanned_at": "2026-12-05T13:25:50.173Z",
+  "scanned_at": "2026-12-17T10:59:57.919Z",
   "trackers": {
     "url": "https://crowcpp.org",
     "found": [],
-    "tested_at": "2026-10-01T07:02:19.996Z"
+    "tested_at": "2026-12-17T10:59:57.919Z"
   }
 }

@@ -9,8 +9,8 @@
   "internetnl": {
     "web": {
       "score": 66,
-      "report": "https://batch.internet.nl/site/dub.co/23435611/",
-      "tested_at": "2026-12-09T18:39:27.733Z"
+      "report": "https://batch.internet.nl/site/dub.co/23619023/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     }
   },
   "observatory": {
@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=dub.co",
     "tested_at": "2026-12-11T20:58:49.579Z"
   },
-  "scanned_at": "2026-12-11T20:58:49.983Z",
+  "scanned_at": "2026-12-17T11:12:19.656Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=dub.co&hideResults=on",
-    "tested_at": "2026-12-01T22:53:58.459Z"
+    "tested_at": "2026-12-17T11:12:19.656Z"
   },
   "trackers": {
     "url": "https://dub.co",

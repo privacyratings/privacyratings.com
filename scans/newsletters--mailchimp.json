@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 63,
-      "report": "https://batch.internet.nl/site/mailchimp.com/23435756/",
-      "tested_at": "2026-12-09T18:39:27.734Z"
+      "report": "https://batch.internet.nl/site/mailchimp.com/23619450/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mailchimp.com",
-    "tested_at": "2026-12-05T13:25:58.432Z"
+    "tested_at": "2026-12-17T11:00:22.017Z"
   },
-  "scanned_at": "2026-12-11T21:07:29.701Z",
+  "scanned_at": "2026-12-17T11:00:22.532Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

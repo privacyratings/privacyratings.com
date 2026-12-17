@@ -130,6 +130,22 @@
       "request_id": "0ada7a1444384acabd597e4a61b32036",
       "status": "done",
       "finished_at": "2026-12-09T18:39:28.258Z"
+    },
+    {
+      "kind": "web",
+      "submitted_at": "2026-12-17T11:15:20.223Z",
+      "domains": 444,
+      "request_id": "77a6104634c348328045c1cbc6332599",
+      "status": "done",
+      "finished_at": "2026-12-17T11:35:28.109Z"
+    },
+    {
+      "kind": "mail",
+      "submitted_at": "2026-12-17T11:15:20.959Z",
+      "domains": 48,
+      "request_id": "0884ae0278e5473b880d77d4100f6c4d",
+      "status": "done",
+      "finished_at": "2026-12-17T11:40:29.908Z"
     }
   ]
 }

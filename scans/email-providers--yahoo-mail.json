@@ -2,14 +2,14 @@
   "domain": "mail.yahoo.com",
   "internetnl": {
     "web": {
-      "score": 51,
-      "report": "https://batch.internet.nl/site/mail.yahoo.com/23435350/",
-      "tested_at": "2026-12-09T18:39:27.733Z"
+      "score": 55,
+      "report": "https://batch.internet.nl/site/mail.yahoo.com/23619055/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     },
     "mail": {
-      "score": 38,
-      "report": "https://batch.internet.nl/mail/yahoo.com/23377728/",
-      "tested_at": "2026-12-09T18:39:28.242Z"
+      "score": 43,
+      "report": "https://batch.internet.nl/mail/yahoo.com/23480875/",
+      "tested_at": "2026-12-17T11:40:29.897Z"
     }
   },
   "mail": {

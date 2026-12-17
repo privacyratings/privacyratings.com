@@ -1,11 +1,11 @@
 {
   "github": {
     "repo": "accrescent/accrescent",
-    "license": "Apache-2.0",
+    "license": null,
     "archived": false,
-    "checked_at": "2026-11-07T11:07:20.529Z"
+    "checked_at": "2026-12-17T10:59:57.352Z"
   },
-  "scanned_at": "2026-11-07T11:07:20.529Z",
+  "scanned_at": "2026-12-17T10:59:57.352Z",
   "trackers": {
     "url": "https://accrescent.app",
     "found": [],

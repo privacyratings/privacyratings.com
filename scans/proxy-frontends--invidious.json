@@ -4,13 +4,13 @@
     "repo": "iv-org/invidious",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-11-07T11:07:20.731Z"
+    "checked_at": "2026-12-17T10:59:57.695Z"
   },
   "internetnl": {
     "web": {
-      "score": 70,
-      "report": "https://batch.internet.nl/site/invidious.io/23435469/",
-      "tested_at": "2026-12-09T18:39:27.733Z"
+      "score": 95,
+      "report": "https://batch.internet.nl/site/invidious.io/23618992/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     }
   },
   "observatory": {
@@ -21,7 +21,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=invidious.io",
     "tested_at": "2026-12-16T00:27:30.604Z"
   },
-  "scanned_at": "2026-12-16T00:27:32.092Z",
+  "scanned_at": "2026-12-17T10:59:57.695Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,

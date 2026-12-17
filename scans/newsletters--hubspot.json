@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 98,
-      "report": "https://batch.internet.nl/site/hubspot.com/23435760/",
-      "tested_at": "2026-12-09T18:39:27.734Z"
+      "report": "https://batch.internet.nl/site/hubspot.com/23619372/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=hubspot.com",
-    "tested_at": "2026-12-05T13:25:55.229Z"
+    "tested_at": "2026-12-17T11:00:18.809Z"
   },
-  "scanned_at": "2026-12-11T21:07:06.667Z",
+  "scanned_at": "2026-12-17T11:00:21.865Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

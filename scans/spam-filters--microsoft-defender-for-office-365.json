@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 75,
-      "report": "https://batch.internet.nl/site/security.microsoft.com/23435669/",
-      "tested_at": "2026-12-09T18:39:27.734Z"
+      "report": "https://batch.internet.nl/site/security.microsoft.com/23618886/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=security.microsoft.com",
     "tested_at": "2026-12-14T20:59:25.211Z"
   },
-  "scanned_at": "2026-12-14T20:59:26.300Z",
+  "scanned_at": "2026-12-17T10:59:56.646Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=security.microsoft.com&hideResults=on",
-    "tested_at": "2026-12-01T22:44:35.502Z"
+    "tested_at": "2026-12-17T10:59:56.646Z"
   },
   "trackers": {
     "url": "https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-defender-office-365",

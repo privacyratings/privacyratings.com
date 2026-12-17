@@ -3,13 +3,13 @@
   "internetnl": {
     "web": {
       "score": 62,
-      "report": "https://batch.internet.nl/site/purelymail.com/23435463/",
-      "tested_at": "2026-12-09T18:39:27.733Z"
+      "report": "https://batch.internet.nl/site/purelymail.com/23619370/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     },
     "mail": {
       "score": 63,
-      "report": "https://batch.internet.nl/mail/purelymail.com/23377715/",
-      "tested_at": "2026-12-09T18:39:28.242Z"
+      "report": "https://batch.internet.nl/mail/purelymail.com/23480831/",
+      "tested_at": "2026-12-17T11:40:29.897Z"
     }
   },
   "mail": {
@@ -45,7 +45,7 @@
         }
       }
     },
-    "tested_at": "2026-12-16T15:27:06.143Z",
+    "tested_at": "2026-12-17T11:00:42.560Z",
     "imap": {
       "host": "imap.purelymail.com",
       "port": 993,
@@ -108,7 +108,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=purelymail.com",
     "tested_at": "2026-12-13T19:10:19.303Z"
   },
-  "scanned_at": "2026-12-16T15:27:06.494Z",
+  "scanned_at": "2026-12-17T11:00:43.580Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,

@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 73,
-      "report": "https://batch.internet.nl/site/music.amazon.com/23435488/",
-      "tested_at": "2026-12-09T18:39:27.733Z"
+      "report": "https://batch.internet.nl/site/music.amazon.com/23619464/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=music.amazon.com",
     "tested_at": "2026-12-12T19:44:27.330Z"
   },
-  "scanned_at": "2026-12-12T19:44:27.811Z",
+  "scanned_at": "2026-12-17T11:12:19.777Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 9,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=music.amazon.com&hideResults=on",
-    "tested_at": "2026-12-01T22:55:24.625Z"
+    "tested_at": "2026-12-17T11:12:19.777Z"
   },
   "trackers": {
     "url": "https://music.amazon.com",

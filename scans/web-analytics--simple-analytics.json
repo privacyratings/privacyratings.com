@@ -9,8 +9,8 @@
   "internetnl": {
     "web": {
       "score": 64,
-      "report": "https://batch.internet.nl/site/www.simpleanalytics.com/23435134/",
-      "tested_at": "2026-12-09T18:39:27.732Z"
+      "report": "https://batch.internet.nl/site/www.simpleanalytics.com/23618985/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     }
   },
   "observatory": {
@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.simpleanalytics.com",
     "tested_at": "2026-12-11T20:58:45.820Z"
   },
-  "scanned_at": "2026-12-11T20:58:47.741Z",
+  "scanned_at": "2026-12-17T11:11:43.186Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.simpleanalytics.com&hideResults=on",
-    "tested_at": "2026-12-01T22:52:32.857Z"
+    "tested_at": "2026-12-17T11:11:43.186Z"
   },
   "trackers": {
     "url": "https://www.simpleanalytics.com",

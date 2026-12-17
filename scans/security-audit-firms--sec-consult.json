@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 50,
-      "report": "https://batch.internet.nl/site/sec-consult.com/23435708/",
-      "tested_at": "2026-12-09T18:39:27.734Z"
+      "report": "https://batch.internet.nl/site/sec-consult.com/23619454/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=sec-consult.com",
-    "tested_at": "2026-12-04T05:17:38.115Z"
+    "tested_at": "2026-12-17T11:00:01.431Z"
   },
-  "scanned_at": "2026-12-04T05:17:39.957Z",
+  "scanned_at": "2026-12-17T11:00:03.700Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 61,
-      "report": "https://batch.internet.nl/site/onedrive.live.com/23435544/",
-      "tested_at": "2026-12-09T18:39:27.733Z"
+      "report": "https://batch.internet.nl/site/onedrive.live.com/23618903/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=onedrive.live.com",
     "tested_at": "2026-12-10T19:47:04.499Z"
   },
-  "scanned_at": "2026-12-16T15:36:54.969Z",
+  "scanned_at": "2026-12-17T11:06:58.280Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=onedrive.live.com&hideResults=on",
-    "tested_at": "2026-11-30T15:44:12.805Z"
+    "tested_at": "2026-12-17T11:06:58.280Z"
   },
   "trackers": {
     "url": "https://www.microsoft.com/en-us/microsoft-365/onedrive/online-cloud-storage",

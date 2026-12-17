@@ -3,13 +3,13 @@
   "internetnl": {
     "web": {
       "score": 59,
-      "report": "https://batch.internet.nl/site/www.33mail.com/23435416/",
-      "tested_at": "2026-12-09T18:39:27.733Z"
+      "report": "https://batch.internet.nl/site/www.33mail.com/23619436/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     },
     "mail": {
       "score": 69,
-      "report": "https://batch.internet.nl/mail/33mail.com/23377711/",
-      "tested_at": "2026-12-09T18:39:28.242Z"
+      "report": "https://batch.internet.nl/mail/33mail.com/23480824/",
+      "tested_at": "2026-12-17T11:40:29.897Z"
     }
   },
   "mail": {
@@ -39,7 +39,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-16T00:28:00.904Z",
+    "tested_at": "2026-12-17T11:00:45.378Z",
     "imap": {
       "offered": false
     },
@@ -59,7 +59,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.33mail.com",
     "tested_at": "2026-12-14T20:59:16.432Z"
   },
-  "scanned_at": "2026-12-16T00:28:00.904Z",
+  "scanned_at": "2026-12-17T11:00:45.378Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 2,

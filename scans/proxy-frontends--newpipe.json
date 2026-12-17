@@ -4,13 +4,13 @@
     "repo": "TeamNewPipe/NewPipe",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-11-07T11:07:20.862Z"
+    "checked_at": "2026-12-17T10:59:57.816Z"
   },
   "internetnl": {
     "web": {
       "score": 95,
-      "report": "https://batch.internet.nl/site/newpipe.net/23435169/",
-      "tested_at": "2026-12-09T18:39:27.732Z"
+      "report": "https://batch.internet.nl/site/newpipe.net/23619382/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     }
   },
   "observatory": {
@@ -21,7 +21,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=newpipe.net",
     "tested_at": "2026-12-16T00:27:31.204Z"
   },
-  "scanned_at": "2026-12-16T00:27:32.600Z",
+  "scanned_at": "2026-12-17T10:59:57.816Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

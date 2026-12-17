@@ -8,14 +8,14 @@
   },
   "internetnl": {
     "mail": {
-      "score": 88,
-      "report": "https://batch.internet.nl/mail/astermail.org/23377723/",
-      "tested_at": "2026-12-09T18:39:28.242Z"
+      "score": 90,
+      "report": "https://batch.internet.nl/mail/astermail.org/23480818/",
+      "tested_at": "2026-12-17T11:40:29.897Z"
     },
     "web": {
       "score": 95,
-      "report": "https://batch.internet.nl/site/astermail.org/23435199/",
-      "tested_at": "2026-12-09T18:39:27.733Z"
+      "report": "https://batch.internet.nl/site/astermail.org/23619406/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     }
   },
   "mail": {
@@ -39,7 +39,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-16T15:26:27.392Z",
+    "tested_at": "2026-12-17T10:59:57.092Z",
     "imap": {
       "offered": false
     },
@@ -60,7 +60,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=astermail.org",
     "tested_at": "2026-12-12T19:44:14.016Z"
   },
-  "scanned_at": "2026-12-16T15:26:27.392Z",
+  "scanned_at": "2026-12-17T10:59:57.092Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 6,

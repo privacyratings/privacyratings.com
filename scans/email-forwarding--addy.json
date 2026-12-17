@@ -9,13 +9,13 @@
   "internetnl": {
     "web": {
       "score": 100,
-      "report": "https://batch.internet.nl/site/addy.io/23435290/",
-      "tested_at": "2026-12-09T18:39:27.733Z"
+      "report": "https://batch.internet.nl/site/addy.io/23619261/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     },
     "mail": {
       "score": 90,
-      "report": "https://batch.internet.nl/mail/addy.io/23377720/",
-      "tested_at": "2026-12-09T18:39:28.242Z"
+      "report": "https://batch.internet.nl/mail/addy.io/23480838/",
+      "tested_at": "2026-12-17T11:40:29.897Z"
     }
   },
   "mail": {
@@ -40,7 +40,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-16T00:28:02.675Z",
+    "tested_at": "2026-12-17T11:00:47.006Z",
     "imap": {
       "offered": false
     },
@@ -60,7 +60,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=addy.io",
     "tested_at": "2026-12-14T20:59:16.576Z"
   },
-  "scanned_at": "2026-12-16T00:28:02.675Z",
+  "scanned_at": "2026-12-17T11:00:47.006Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

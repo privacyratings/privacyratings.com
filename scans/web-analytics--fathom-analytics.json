@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 66,
-      "report": "https://batch.internet.nl/site/usefathom.com/23435538/",
-      "tested_at": "2026-12-09T18:39:27.733Z"
+      "report": "https://batch.internet.nl/site/usefathom.com/23618925/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     }
   },
   "observatory": {
@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=usefathom.com",
     "tested_at": "2026-12-11T20:58:37.044Z"
   },
-  "scanned_at": "2026-12-11T20:58:37.322Z",
+  "scanned_at": "2026-12-17T11:10:22.619Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

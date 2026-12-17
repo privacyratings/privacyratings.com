@@ -2,9 +2,9 @@
   "domain": "music.apple.com",
   "internetnl": {
     "web": {
-      "score": 64,
-      "report": "https://batch.internet.nl/site/music.apple.com/23435521/",
-      "tested_at": "2026-12-09T18:39:27.733Z"
+      "score": 65,
+      "report": "https://batch.internet.nl/site/music.apple.com/23619387/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=music.apple.com",
     "tested_at": "2026-12-12T19:44:27.936Z"
   },
-  "scanned_at": "2026-12-12T19:44:28.542Z",
+  "scanned_at": "2026-12-17T11:12:19.860Z",
   "ssllabs": {
     "grade": "A+",
-    "endpoints": 6,
+    "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=music.apple.com&hideResults=on",
-    "tested_at": "2026-12-01T22:55:24.760Z"
+    "tested_at": "2026-12-17T11:12:19.860Z"
   },
   "trackers": {
     "url": "https://www.apple.com/apple-music/",

@@ -4,7 +4,7 @@
     "repo": "FreeTubeApp/FreeTube",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-11-07T11:07:20.644Z"
+    "checked_at": "2026-12-17T10:59:57.545Z"
   },
   "observatory": {
     "grade": "B",
@@ -14,7 +14,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=freetubeapp.io",
     "tested_at": "2026-09-29T17:55:04.548Z"
   },
-  "scanned_at": "2026-11-07T11:07:20.644Z",
+  "scanned_at": "2026-12-17T10:59:57.545Z",
   "trackers": {
     "url": "https://freetubeapp.io",
     "found": [],

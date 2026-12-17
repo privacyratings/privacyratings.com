@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 63,
-      "report": "https://batch.internet.nl/site/www.revolut.com/23435528/",
-      "tested_at": "2026-12-09T18:39:27.733Z"
+      "report": "https://batch.internet.nl/site/www.revolut.com/23619329/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.revolut.com",
     "tested_at": "2026-12-12T19:44:26.330Z"
   },
-  "scanned_at": "2026-12-12T19:44:27.101Z",
+  "scanned_at": "2026-12-17T11:13:48.397Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.revolut.com&hideResults=on",
-    "tested_at": "2026-12-01T22:56:51.326Z"
+    "tested_at": "2026-12-17T11:13:48.397Z"
   },
   "trackers": {
     "error": "HTTP 403",

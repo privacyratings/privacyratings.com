@@ -2,9 +2,9 @@
   "domain": "app.secureframe.com",
   "internetnl": {
     "web": {
-      "score": 76,
-      "report": "https://batch.internet.nl/site/app.secureframe.com/23435200/",
-      "tested_at": "2026-12-09T18:39:27.732Z"
+      "score": 75,
+      "report": "https://batch.internet.nl/site/app.secureframe.com/23619368/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.secureframe.com",
-    "tested_at": "2026-12-04T05:17:43.524Z"
+    "tested_at": "2026-12-17T11:00:07.148Z"
   },
-  "scanned_at": "2026-12-04T05:20:24.404Z",
+  "scanned_at": "2026-12-17T11:00:08.274Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

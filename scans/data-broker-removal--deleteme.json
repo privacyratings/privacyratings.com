@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 48,
-      "report": "https://batch.internet.nl/site/joindeleteme.com/23435655/",
-      "tested_at": "2026-12-09T18:39:27.733Z"
+      "report": "https://batch.internet.nl/site/joindeleteme.com/23619137/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=joindeleteme.com",
-    "tested_at": "2026-12-05T13:25:49.377Z"
+    "tested_at": "2026-12-17T11:00:10.971Z"
   },
-  "scanned_at": "2026-12-13T19:10:13.157Z",
+  "scanned_at": "2026-12-17T11:00:11.740Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

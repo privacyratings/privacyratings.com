@@ -9,13 +9,13 @@
   "internetnl": {
     "web": {
       "score": 100,
-      "report": "https://batch.internet.nl/site/forwardemail.net/23435627/",
-      "tested_at": "2026-12-09T18:39:27.733Z"
+      "report": "https://batch.internet.nl/site/forwardemail.net/23619470/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     },
     "mail": {
-      "score": 80,
-      "report": "https://batch.internet.nl/mail/forwardemail.net/23377729/",
-      "tested_at": "2026-12-09T18:39:28.242Z"
+      "score": 92,
+      "report": "https://batch.internet.nl/mail/forwardemail.net/23480804/",
+      "tested_at": "2026-12-17T11:40:29.897Z"
     }
   },
   "mail": {
@@ -52,7 +52,7 @@
         }
       }
     },
-    "tested_at": "2026-12-16T15:26:31.110Z",
+    "tested_at": "2026-12-17T11:00:00.845Z",
     "imap": {
       "host": "imap.forwardemail.net",
       "port": 993,
@@ -118,7 +118,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=forwardemail.net",
     "tested_at": "2026-12-10T19:46:32.926Z"
   },
-  "scanned_at": "2026-12-16T15:26:32.287Z",
+  "scanned_at": "2026-12-17T11:00:01.669Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

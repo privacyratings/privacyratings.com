@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 62,
-      "report": "https://batch.internet.nl/site/bandcamp.com/23435334/",
-      "tested_at": "2026-12-09T18:39:27.733Z"
+      "report": "https://batch.internet.nl/site/bandcamp.com/23619174/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=bandcamp.com",
     "tested_at": "2026-12-12T19:44:28.731Z"
   },
-  "scanned_at": "2026-12-12T19:44:29.053Z",
+  "scanned_at": "2026-12-17T11:12:19.891Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=bandcamp.com&hideResults=on",
-    "tested_at": "2026-12-01T22:55:24.878Z"
+    "tested_at": "2026-12-17T11:12:19.891Z"
   },
   "trackers": {
     "url": "https://bandcamp.com",

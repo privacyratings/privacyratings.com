@@ -3,13 +3,13 @@
   "internetnl": {
     "web": {
       "score": 75,
-      "report": "https://batch.internet.nl/site/migadu.com/23435555/",
-      "tested_at": "2026-12-09T18:39:27.733Z"
+      "report": "https://batch.internet.nl/site/migadu.com/23619351/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     },
     "mail": {
-      "score": 92,
-      "report": "https://batch.internet.nl/mail/migadu.com/23377681/",
-      "tested_at": "2026-12-09T18:39:28.242Z"
+      "score": 96,
+      "report": "https://batch.internet.nl/mail/migadu.com/23480811/",
+      "tested_at": "2026-12-17T11:40:29.897Z"
     }
   },
   "mail": {
@@ -39,7 +39,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-16T15:27:03.173Z",
+    "tested_at": "2026-12-17T11:00:34.015Z",
     "imap": {
       "host": "imap.migadu.com",
       "port": 993,
@@ -92,14 +92,14 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=migadu.com",
     "tested_at": "2026-12-12T19:44:19.052Z"
   },
-  "scanned_at": "2026-12-16T15:29:27.408Z",
+  "scanned_at": "2026-12-17T11:00:36.214Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=migadu.com&hideResults=on",
     "tested_at": "2026-10-23T09:25:58.926Z",
     "last_error": "No endpoint could be graded",
-    "last_error_at": "2026-12-14T21:00:18.972Z"
+    "last_error_at": "2026-12-17T10:59:56.262Z"
   },
   "trackers": {
     "url": "https://www.migadu.com/",

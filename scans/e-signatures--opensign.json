@@ -9,8 +9,8 @@
   "internetnl": {
     "web": {
       "score": 76,
-      "report": "https://batch.internet.nl/site/app.opensignlabs.com/23435508/",
-      "tested_at": "2026-12-09T18:39:27.733Z"
+      "report": "https://batch.internet.nl/site/app.opensignlabs.com/23619040/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     }
   },
   "observatory": {
@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.opensignlabs.com",
     "tested_at": "2026-12-09T17:58:09.446Z"
   },
-  "scanned_at": "2026-12-09T17:58:10.045Z",
+  "scanned_at": "2026-12-17T11:04:22.041Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=app.opensignlabs.com&hideResults=on",
-    "tested_at": "2026-12-01T22:48:17.701Z"
+    "tested_at": "2026-12-17T11:04:22.041Z"
   },
   "trackers": {
     "url": "https://www.opensignlabs.com",

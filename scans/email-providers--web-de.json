@@ -2,14 +2,14 @@
   "domain": "web.de",
   "internetnl": {
     "mail": {
-      "score": 50,
-      "report": "https://batch.internet.nl/mail/web.de/23377705/",
-      "tested_at": "2026-12-09T18:39:28.242Z"
+      "score": 82,
+      "report": "https://batch.internet.nl/mail/web.de/23480832/",
+      "tested_at": "2026-12-17T11:40:29.897Z"
     },
     "web": {
       "score": 86,
-      "report": "https://batch.internet.nl/site/web.de/23435649/",
-      "tested_at": "2026-12-09T18:39:27.734Z"
+      "report": "https://batch.internet.nl/site/web.de/23619474/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     }
   },
   "mail": {

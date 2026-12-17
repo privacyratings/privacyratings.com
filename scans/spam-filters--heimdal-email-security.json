@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 84,
-      "report": "https://batch.internet.nl/site/dashboard.heimdalsecurity.com/23435194/",
-      "tested_at": "2026-12-09T18:39:27.732Z"
+      "report": "https://batch.internet.nl/site/dashboard.heimdalsecurity.com/23619396/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=dashboard.heimdalsecurity.com",
     "tested_at": "2026-12-14T20:59:23.105Z"
   },
-  "scanned_at": "2026-12-14T20:59:26.031Z",
+  "scanned_at": "2026-12-17T11:02:36.655Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=dashboard.heimdalsecurity.com&hideResults=on",
-    "tested_at": "2026-12-01T22:47:16.112Z"
+    "tested_at": "2026-12-17T11:02:36.655Z"
   },
   "trackers": {
     "url": "https://heimdalsecurity.com/enterprise-security/products/email-security",

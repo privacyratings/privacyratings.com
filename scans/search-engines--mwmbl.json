@@ -4,13 +4,13 @@
     "repo": "mwmbl/mwmbl",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-11-07T11:07:19.709Z"
+    "checked_at": "2026-12-17T10:59:56.091Z"
   },
   "internetnl": {
     "web": {
       "score": 52,
-      "report": "https://batch.internet.nl/site/mwmbl.org/23435701/",
-      "tested_at": "2026-12-09T18:39:27.734Z"
+      "report": "https://batch.internet.nl/site/mwmbl.org/23619358/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     }
   },
   "observatory": {
@@ -21,7 +21,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mwmbl.org",
     "tested_at": "2026-12-16T00:27:23.688Z"
   },
-  "scanned_at": "2026-12-16T00:27:25.023Z",
+  "scanned_at": "2026-12-17T10:59:56.091Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

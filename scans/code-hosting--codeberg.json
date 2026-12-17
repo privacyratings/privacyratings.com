@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 100,
-      "report": "https://batch.internet.nl/site/codeberg.org/23435402/",
-      "tested_at": "2026-12-09T18:39:27.733Z"
+      "report": "https://batch.internet.nl/site/codeberg.org/23619377/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=codeberg.org",
     "tested_at": "2026-12-11T20:58:31.773Z"
   },
-  "scanned_at": "2026-12-16T15:26:27.947Z",
+  "scanned_at": "2026-12-17T11:08:52.452Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=codeberg.org&hideResults=on",
-    "tested_at": "2026-12-01T22:49:42.546Z"
+    "tested_at": "2026-12-17T11:08:52.452Z"
   },
   "trackers": {
     "url": "https://codeberg.org",

@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 78,
-      "report": "https://batch.internet.nl/site/app.vanta.com/23435295/",
-      "tested_at": "2026-12-09T18:39:27.733Z"
+      "report": "https://batch.internet.nl/site/app.vanta.com/23618988/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.vanta.com",
-    "tested_at": "2026-12-05T13:25:49.361Z"
+    "tested_at": "2026-12-17T11:00:10.540Z"
   },
-  "scanned_at": "2026-12-10T19:58:54.444Z",
+  "scanned_at": "2026-12-17T11:00:10.862Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

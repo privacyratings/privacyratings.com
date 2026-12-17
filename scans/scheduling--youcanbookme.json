@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 80,
-      "report": "https://batch.internet.nl/site/app.youcanbook.me/23435527/",
-      "tested_at": "2026-12-09T18:39:27.733Z"
+      "report": "https://batch.internet.nl/site/app.youcanbook.me/23619233/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.youcanbook.me",
     "tested_at": "2026-12-09T17:58:02.360Z"
   },
-  "scanned_at": "2026-12-09T17:58:02.699Z",
+  "scanned_at": "2026-12-17T10:59:57.084Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 12,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=app.youcanbook.me&hideResults=on",
-    "tested_at": "2026-12-01T22:44:36.432Z"
+    "tested_at": "2026-12-17T10:59:57.084Z"
   },
   "trackers": {
     "url": "https://youcanbook.me",

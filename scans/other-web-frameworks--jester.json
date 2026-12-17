@@ -5,10 +5,10 @@
     "archived": false,
     "checked_at": "2026-12-05T13:25:50.648Z"
   },
-  "scanned_at": "2026-12-05T13:25:50.648Z",
+  "scanned_at": "2026-12-17T10:59:57.563Z",
   "trackers": {
     "url": "https://github.com/dom96/jester",
     "skipped": "The website is a code host or app store page, not a site run by the project.",
-    "tested_at": "2026-10-01T07:02:19.996Z"
+    "tested_at": "2026-12-17T10:59:57.563Z"
   }
 }

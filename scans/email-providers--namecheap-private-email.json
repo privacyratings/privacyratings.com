@@ -3,13 +3,13 @@
   "internetnl": {
     "web": {
       "score": 82,
-      "report": "https://batch.internet.nl/site/privateemail.com/23435328/",
-      "tested_at": "2026-12-09T18:39:27.733Z"
+      "report": "https://batch.internet.nl/site/privateemail.com/23619083/",
+      "tested_at": "2026-12-17T11:35:28.010Z"
     },
     "mail": {
       "score": 80,
-      "report": "https://batch.internet.nl/mail/privateemail.com/23377732/",
-      "tested_at": "2026-12-09T18:39:28.242Z"
+      "report": "https://batch.internet.nl/mail/privateemail.com/23480938/",
+      "tested_at": "2026-12-17T11:40:29.897Z"
     }
   },
   "mail": {
@@ -49,7 +49,7 @@
         }
       }
     },
-    "tested_at": "2026-12-16T15:27:02.838Z",
+    "tested_at": "2026-12-17T11:00:33.305Z",
     "imap": {
       "host": "mail.privateemail.com",
       "port": 993,
@@ -107,7 +107,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=privateemail.com",
     "tested_at": "2026-12-13T19:10:17.954Z"
   },
-  "scanned_at": "2026-12-16T15:27:03.904Z",
+  "scanned_at": "2026-12-17T11:00:33.673Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

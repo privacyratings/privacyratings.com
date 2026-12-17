@@ -8,14 +8,14 @@
   },
   "internetnl": {
     "web": {
-      "score": 73,
-      "report": "https://batch.internet.nl/site/ksuite.infomaniak.com/23435474/",
-      "tested_at": "2026-12-09T18:39:27.733Z"
+      "score": 98,
+      "report": "https://batch.internet.nl/site/ksuite.infomaniak.com/23619246/",
+      "tested_at": "2026-12-17T11:35:28.009Z"
     },
     "mail": {
       "score": 95,
-      "report": "https://batch.internet.nl/mail/ik.me/23377688/",
-      "tested_at": "2026-12-09T18:39:28.242Z"
+      "report": "https://batch.internet.nl/mail/ik.me/23480891/",
+      "tested_at": "2026-12-17T11:40:29.897Z"
     }
   },
   "mail": {
@@ -54,7 +54,7 @@
         }
       }
     },
-    "tested_at": "2026-12-16T15:26:40.810Z",
+    "tested_at": "2026-12-17T11:00:14.607Z",
     "imap": {
       "host": "mail.infomaniak.com",
       "port": 993,
@@ -107,7 +107,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=ksuite.infomaniak.com",
     "tested_at": "2026-12-13T19:10:14.340Z"
   },
-  "scanned_at": "2026-12-16T15:26:43.122Z",
+  "scanned_at": "2026-12-17T11:00:18.251Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
