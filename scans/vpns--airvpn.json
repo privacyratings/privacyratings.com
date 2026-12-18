@@ -19,9 +19,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=airvpn.org",
-    "tested_at": "2026-12-06T13:36:38.560Z"
+    "tested_at": "2026-12-18T10:36:59.173Z"
   },
-  "scanned_at": "2026-12-06T13:36:40.290Z",
+  "scanned_at": "2026-12-18T10:37:00.927Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

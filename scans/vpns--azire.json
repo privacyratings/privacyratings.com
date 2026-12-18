@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.azirevpn.com",
-    "tested_at": "2026-12-06T13:36:38.729Z"
+    "tested_at": "2026-12-18T10:37:01.177Z"
   },
-  "scanned_at": "2026-12-13T19:10:13.335Z",
+  "scanned_at": "2026-12-18T10:37:03.070Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 2,

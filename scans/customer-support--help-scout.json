@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.helpscout.com",
-    "tested_at": "2026-12-05T13:26:00.023Z"
+    "tested_at": "2026-12-18T10:36:37.179Z"
   },
-  "scanned_at": "2026-12-12T19:48:10.753Z",
+  "scanned_at": "2026-12-18T10:36:37.547Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

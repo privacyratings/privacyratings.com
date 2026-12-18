@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.drata.com",
     "tested_at": "2026-12-17T11:00:06.152Z"
   },
-  "scanned_at": "2026-12-17T11:00:06.404Z",
+  "scanned_at": "2026-12-18T10:36:36.680Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

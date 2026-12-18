@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=kudelskisecurity.com",
     "tested_at": "2026-12-17T10:59:56.731Z"
   },
-  "scanned_at": "2026-12-17T10:59:57.465Z",
+  "scanned_at": "2026-12-18T10:45:01.971Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=kudelskisecurity.com&hideResults=on",
-    "tested_at": "2026-12-03T04:01:45.224Z"
+    "tested_at": "2026-12-18T10:45:01.971Z"
   },
   "trackers": {
     "url": "https://kudelskisecurity.com",

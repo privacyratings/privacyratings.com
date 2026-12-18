@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=plausible.io",
     "tested_at": "2026-12-11T20:58:44.693Z"
   },
-  "scanned_at": "2026-12-11T20:58:45.011Z",
+  "scanned_at": "2026-12-18T10:49:58.170Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=plausible.io&hideResults=on",
-    "tested_at": "2026-12-03T04:07:06.894Z"
+    "tested_at": "2026-12-18T10:49:58.170Z"
   },
   "trackers": {
     "url": "https://plausible.io",

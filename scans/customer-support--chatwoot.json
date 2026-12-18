@@ -19,9 +19,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.chatwoot.com",
-    "tested_at": "2026-12-05T13:25:59.565Z"
+    "tested_at": "2026-12-18T10:36:36.638Z"
   },
-  "scanned_at": "2026-12-06T13:41:50.084Z",
+  "scanned_at": "2026-12-18T10:36:37.498Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=filen.io",
     "tested_at": "2026-12-10T19:46:48.678Z"
   },
-  "scanned_at": "2026-12-17T11:05:56.992Z",
+  "scanned_at": "2026-12-18T10:45:57.727Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 8,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=filen.io&hideResults=on",
-    "tested_at": "2026-12-01T22:56:14.995Z"
+    "tested_at": "2026-12-18T10:45:57.727Z"
   },
   "trackers": {
     "url": "https://filen.io",

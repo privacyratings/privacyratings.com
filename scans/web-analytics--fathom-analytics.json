@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=usefathom.com",
     "tested_at": "2026-12-11T20:58:37.044Z"
   },
-  "scanned_at": "2026-12-17T11:10:22.619Z",
+  "scanned_at": "2026-12-18T10:50:23.317Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=usefathom.com&hideResults=on",
-    "tested_at": "2026-12-01T22:50:22.505Z"
+    "tested_at": "2026-12-18T10:50:23.316Z"
   },
   "trackers": {
     "url": "https://usefathom.com",

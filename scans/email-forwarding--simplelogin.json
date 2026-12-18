@@ -60,12 +60,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=simplelogin.io",
     "tested_at": "2026-12-14T20:59:18.076Z"
   },
-  "scanned_at": "2026-12-17T11:02:56.662Z",
+  "scanned_at": "2026-12-18T10:38:31.225Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=simplelogin.io&hideResults=on",
-    "tested_at": "2026-12-01T22:44:35.770Z"
+    "tested_at": "2026-12-18T10:38:31.225Z"
   },
   "trackers": {
     "url": "https://simplelogin.io",

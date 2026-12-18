@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=signalwire.com",
-    "tested_at": "2026-12-06T13:36:33.176Z"
+    "tested_at": "2026-12-18T10:36:53.668Z"
   },
-  "scanned_at": "2026-12-13T19:11:38.464Z",
+  "scanned_at": "2026-12-18T10:36:54.705Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 1,

@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=peergos.org",
     "tested_at": "2026-12-11T20:58:22.244Z"
   },
-  "scanned_at": "2026-12-11T20:58:23.579Z",
+  "scanned_at": "2026-12-18T10:51:38.112Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=peergos.org&hideResults=on",
-    "tested_at": "2026-12-03T04:05:41.130Z"
+    "tested_at": "2026-12-18T10:51:38.112Z"
   },
   "trackers": {
     "url": "https://peergos.org",

@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=my.heyform.net",
     "tested_at": "2026-12-09T17:58:15.546Z"
   },
-  "scanned_at": "2026-12-09T17:58:16.595Z",
+  "scanned_at": "2026-12-18T10:50:03.647Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=my.heyform.net&hideResults=on",
-    "tested_at": "2026-12-03T04:06:12.139Z"
+    "tested_at": "2026-12-18T10:50:03.647Z"
   },
   "trackers": {
     "url": "https://heyform.net",

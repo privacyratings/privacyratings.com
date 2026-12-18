@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=sinch.com",
-    "tested_at": "2026-12-06T13:36:34.281Z"
+    "tested_at": "2026-12-18T10:36:54.822Z"
   },
-  "scanned_at": "2026-12-06T13:36:37.070Z",
+  "scanned_at": "2026-12-18T10:37:04.205Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

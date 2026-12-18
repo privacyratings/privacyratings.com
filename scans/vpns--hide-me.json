@@ -19,9 +19,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=hide.me",
-    "tested_at": "2026-12-06T13:36:41.221Z"
+    "tested_at": "2026-12-18T10:37:04.325Z"
   },
-  "scanned_at": "2026-12-12T19:57:24.511Z",
+  "scanned_at": "2026-12-18T10:37:05.658Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

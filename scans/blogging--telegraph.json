@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=telegra.ph",
     "tested_at": "2026-12-12T19:44:42.132Z"
   },
-  "scanned_at": "2026-12-12T19:44:43.565Z",
+  "scanned_at": "2026-12-18T10:55:13.829Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=telegra.ph&hideResults=on",
-    "tested_at": "2026-12-03T04:08:07.933Z"
+    "tested_at": "2026-12-18T10:55:13.829Z"
   },
   "trackers": {
     "url": "https://telegra.ph",

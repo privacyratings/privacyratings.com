@@ -19,9 +19,9 @@
     "tests_passed": 7,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=textbelt.com",
-    "tested_at": "2026-12-06T13:36:36.436Z"
+    "tested_at": "2026-12-18T10:36:55.928Z"
   },
-  "scanned_at": "2026-12-12T19:56:11.420Z",
+  "scanned_at": "2026-12-18T10:36:56.727Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,

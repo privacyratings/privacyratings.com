@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.trustifi.com",
     "tested_at": "2026-12-14T20:59:29.863Z"
   },
-  "scanned_at": "2026-12-17T10:59:56.353Z",
+  "scanned_at": "2026-12-18T10:36:36.092Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 6,

@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.freshworks.com",
-    "tested_at": "2026-12-05T13:25:59.753Z"
+    "tested_at": "2026-12-18T10:36:36.676Z"
   },
-  "scanned_at": "2026-12-12T19:50:21.838Z",
+  "scanned_at": "2026-12-18T10:36:36.868Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
