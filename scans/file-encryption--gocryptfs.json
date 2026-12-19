@@ -3,9 +3,9 @@
     "repo": "rfjakob/gocryptfs",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-11-09T12:56:52.002Z"
+    "checked_at": "2026-12-19T10:06:14.185Z"
   },
-  "scanned_at": "2026-11-09T12:56:52.002Z",
+  "scanned_at": "2026-12-19T10:06:14.185Z",
   "trackers": {
     "url": "https://nuetzlich.net/gocryptfs/",
     "found": [],

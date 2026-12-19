@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=dns.sb",
-    "tested_at": "2026-12-07T15:30:41.856Z"
+    "tested_at": "2026-12-19T10:06:26.150Z"
   },
-  "scanned_at": "2026-12-13T19:15:54.383Z",
+  "scanned_at": "2026-12-19T10:06:26.449Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,

@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=bearblog.dev",
     "tested_at": "2026-12-12T19:44:33.918Z"
   },
-  "scanned_at": "2026-12-12T19:44:34.987Z",
+  "scanned_at": "2026-12-19T10:29:36.720Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 6,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=bearblog.dev&hideResults=on",
-    "tested_at": "2026-12-04T05:40:43.957Z"
+    "tested_at": "2026-12-19T10:29:36.720Z"
   },
   "trackers": {
     "url": "https://bearblog.dev",

@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mysudo.com",
     "tested_at": "2026-12-12T19:44:23.767Z"
   },
-  "scanned_at": "2026-12-18T10:55:13.539Z",
+  "scanned_at": "2026-12-19T10:22:43.684Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=mysudo.com&hideResults=on",
-    "tested_at": "2026-12-03T04:10:11.369Z"
+    "tested_at": "2026-12-19T10:22:43.684Z"
   },
   "trackers": {
     "url": "https://mysudo.com",

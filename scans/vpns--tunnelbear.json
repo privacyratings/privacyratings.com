@@ -13,14 +13,14 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.tunnelbear.com",
-    "tested_at": "2026-12-06T13:36:49.625Z"
+    "tested_at": "2026-12-19T10:06:20.732Z"
   },
-  "scanned_at": "2026-12-06T13:36:50.006Z",
+  "scanned_at": "2026-12-19T10:18:52.182Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.tunnelbear.com&hideResults=on",
-    "tested_at": "2026-12-04T05:29:02.253Z"
+    "tested_at": "2026-12-19T10:18:52.182Z"
   },
   "trackers": {
     "url": "https://www.tunnelbear.com",

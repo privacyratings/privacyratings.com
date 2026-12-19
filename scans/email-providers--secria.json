@@ -53,12 +53,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=secria.me",
     "tested_at": "2026-12-13T19:10:21.176Z"
   },
-  "scanned_at": "2026-12-18T10:37:34.141Z",
+  "scanned_at": "2026-12-19T10:08:19.953Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=secria.me&hideResults=on",
-    "tested_at": "2026-12-04T05:20:19.654Z"
+    "tested_at": "2026-12-19T10:08:19.953Z"
   },
   "trackers": {
     "url": "https://secria.me",

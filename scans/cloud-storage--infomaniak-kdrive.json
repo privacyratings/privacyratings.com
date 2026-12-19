@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=kdrive.infomaniak.com",
     "tested_at": "2026-12-10T19:46:53.342Z"
   },
-  "scanned_at": "2026-12-18T10:48:57.978Z",
+  "scanned_at": "2026-12-19T10:17:43.641Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=kdrive.infomaniak.com&hideResults=on",
-    "tested_at": "2026-12-03T04:06:11.113Z"
+    "tested_at": "2026-12-19T10:17:43.641Z"
   },
   "trackers": {
     "url": "https://www.infomaniak.com/en/ksuite/kdrive",

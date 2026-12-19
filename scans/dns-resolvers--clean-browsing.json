@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=cleanbrowsing.org",
-    "tested_at": "2026-12-06T13:36:52.524Z"
+    "tested_at": "2026-12-19T10:06:23.762Z"
   },
-  "scanned_at": "2026-12-06T13:36:53.087Z",
+  "scanned_at": "2026-12-19T10:19:33.787Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

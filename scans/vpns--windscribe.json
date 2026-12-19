@@ -19,9 +19,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=windscribe.com",
-    "tested_at": "2026-12-06T13:36:50.220Z"
+    "tested_at": "2026-12-19T10:06:21.394Z"
   },
-  "scanned_at": "2026-12-12T19:57:29.804Z",
+  "scanned_at": "2026-12-19T10:06:21.794Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

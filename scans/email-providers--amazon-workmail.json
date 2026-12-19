@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=aws.amazon.com",
     "tested_at": "2026-12-12T19:44:13.928Z"
   },
-  "scanned_at": "2026-12-12T19:44:14.311Z",
+  "scanned_at": "2026-12-19T10:06:14.341Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 12,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=aws.amazon.com&hideResults=on",
-    "tested_at": "2026-12-05T13:25:49.980Z"
+    "tested_at": "2026-12-19T10:06:14.341Z"
   },
   "trackers": {
     "url": "https://aws.amazon.com/workmail/",

@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=plivo.com",
     "tested_at": "2026-12-18T10:36:53.116Z"
   },
-  "scanned_at": "2026-12-18T10:36:53.530Z",
+  "scanned_at": "2026-12-19T10:16:48.895Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=plivo.com&hideResults=on",
-    "tested_at": "2026-12-04T05:26:11.899Z"
+    "tested_at": "2026-12-19T10:16:48.895Z"
   },
   "trackers": {
     "url": "https://www.plivo.com",

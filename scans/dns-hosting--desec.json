@@ -19,9 +19,9 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=desec.io",
-    "tested_at": "2026-12-07T15:30:53.111Z"
+    "tested_at": "2026-12-19T10:06:41.346Z"
   },
-  "scanned_at": "2026-12-13T19:20:04.999Z",
+  "scanned_at": "2026-12-19T10:06:42.778Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

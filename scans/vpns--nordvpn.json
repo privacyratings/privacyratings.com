@@ -19,9 +19,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=nordvpn.com",
-    "tested_at": "2026-12-06T13:36:42.624Z"
+    "tested_at": "2026-12-19T10:06:14.250Z"
   },
-  "scanned_at": "2026-12-12T19:54:52.665Z",
+  "scanned_at": "2026-12-19T10:06:14.433Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

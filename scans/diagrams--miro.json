@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=miro.com",
     "tested_at": "2026-12-08T15:34:13.889Z"
   },
-  "scanned_at": "2026-12-08T15:34:14.672Z",
+  "scanned_at": "2026-12-19T10:16:50.943Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=miro.com&hideResults=on",
-    "tested_at": "2026-12-04T05:26:32.343Z"
+    "tested_at": "2026-12-19T10:16:50.943Z"
   },
   "trackers": {
     "url": "https://miro.com",

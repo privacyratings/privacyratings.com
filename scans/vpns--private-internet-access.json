@@ -19,9 +19,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.privateinternetaccess.com",
-    "tested_at": "2026-12-06T13:36:46.412Z"
+    "tested_at": "2026-12-19T10:06:18.061Z"
   },
-  "scanned_at": "2026-12-06T13:40:51.030Z",
+  "scanned_at": "2026-12-19T10:06:18.776Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

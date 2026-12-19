@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.ecosia.org",
     "tested_at": "2026-12-16T00:27:21.178Z"
   },
-  "scanned_at": "2026-12-18T10:39:36.270Z",
+  "scanned_at": "2026-12-19T10:12:53.870Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.ecosia.org&hideResults=on",
-    "tested_at": "2026-12-04T05:19:04.483Z"
+    "tested_at": "2026-12-19T10:12:53.870Z"
   },
   "trackers": {
     "error": "HTTP 403",

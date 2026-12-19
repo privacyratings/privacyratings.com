@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=applied-privacy.net",
-    "tested_at": "2026-12-06T13:36:50.798Z"
+    "tested_at": "2026-12-19T10:06:22.043Z"
   },
-  "scanned_at": "2026-12-13T19:14:34.342Z",
+  "scanned_at": "2026-12-19T10:06:23.581Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
