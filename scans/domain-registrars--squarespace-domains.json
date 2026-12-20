@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=domains.squarespace.com",
-    "tested_at": "2026-12-07T15:31:05.413Z"
+    "tested_at": "2026-12-20T10:11:59.137Z"
   },
-  "scanned_at": "2026-12-13T19:21:40.921Z",
+  "scanned_at": "2026-12-20T10:11:59.932Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

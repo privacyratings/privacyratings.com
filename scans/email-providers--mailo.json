@@ -33,7 +33,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-19T10:06:50.557Z",
+    "tested_at": "2026-12-20T10:12:29.229Z",
     "imap": {
       "host": "mail.mailo.com",
       "port": 993,
@@ -82,12 +82,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.mailo.com",
     "tested_at": "2026-12-13T19:10:18.388Z"
   },
-  "scanned_at": "2026-12-19T10:06:56.164Z",
+  "scanned_at": "2026-12-20T10:14:23.398Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.mailo.com&hideResults=on",
-    "tested_at": "2026-12-06T13:38:55.730Z"
+    "tested_at": "2026-12-20T10:14:23.398Z"
   },
   "trackers": {
     "url": "https://www.mailo.com",

@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.orangewebsite.com",
-    "tested_at": "2026-12-07T15:31:03.393Z"
+    "tested_at": "2026-12-20T10:11:57.829Z"
   },
-  "scanned_at": "2026-12-14T21:05:56.680Z",
+  "scanned_at": "2026-12-20T10:12:00.847Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,

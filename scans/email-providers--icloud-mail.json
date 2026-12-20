@@ -40,7 +40,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-19T10:06:26.329Z",
+    "tested_at": "2026-12-20T10:12:00.883Z",
     "imap": {
       "host": "imap.mail.me.com",
       "port": 993,
@@ -85,12 +85,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.icloud.com",
     "tested_at": "2026-12-13T19:10:13.568Z"
   },
-  "scanned_at": "2026-12-19T10:06:41.989Z",
+  "scanned_at": "2026-12-20T10:12:16.643Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.icloud.com&hideResults=on",
-    "tested_at": "2026-12-05T13:25:50.196Z"
+    "tested_at": "2026-12-20T10:11:51.385Z"
   },
   "trackers": {
     "url": "https://www.icloud.com/mail",

@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=planner5d.com",
     "tested_at": "2026-12-11T20:58:50.620Z"
   },
-  "scanned_at": "2026-12-11T20:58:53.903Z",
+  "scanned_at": "2026-12-20T10:27:42.674Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=planner5d.com&hideResults=on",
-    "tested_at": "2026-12-05T13:40:52.826Z"
+    "tested_at": "2026-12-20T10:27:42.674Z"
   },
   "trackers": {
     "url": "https://planner5d.com",

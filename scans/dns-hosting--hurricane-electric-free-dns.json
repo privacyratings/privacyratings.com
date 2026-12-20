@@ -13,14 +13,14 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=dns.he.net",
-    "tested_at": "2026-12-07T15:30:54.943Z"
+    "tested_at": "2026-12-20T10:11:49.134Z"
   },
-  "scanned_at": "2026-12-07T15:30:55.314Z",
+  "scanned_at": "2026-12-20T10:22:55.086Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=dns.he.net&hideResults=on",
-    "tested_at": "2026-12-05T13:32:35.565Z"
+    "tested_at": "2026-12-20T10:22:55.086Z"
   },
   "trackers": {
     "url": "https://dns.he.net",

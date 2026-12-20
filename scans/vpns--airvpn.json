@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=airvpn.org",
     "tested_at": "2026-12-18T10:36:59.173Z"
   },
-  "scanned_at": "2026-12-18T10:37:00.927Z",
+  "scanned_at": "2026-12-20T10:20:05.721Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=airvpn.org&hideResults=on",
-    "tested_at": "2026-12-05T13:28:31.475Z"
+    "tested_at": "2026-12-20T10:20:05.720Z"
   },
   "trackers": {
     "url": "https://airvpn.org",

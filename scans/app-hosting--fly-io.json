@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=fly.io",
-    "tested_at": "2026-12-08T15:34:06.388Z"
+    "tested_at": "2026-12-20T10:12:09.545Z"
   },
-  "scanned_at": "2026-12-19T10:16:50.750Z",
+  "scanned_at": "2026-12-20T10:12:09.933Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

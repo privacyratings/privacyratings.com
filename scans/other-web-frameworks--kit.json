@@ -5,7 +5,7 @@
     "archived": false,
     "checked_at": "2026-12-05T13:25:50.742Z"
   },
-  "scanned_at": "2026-12-05T13:25:50.742Z",
+  "scanned_at": "2026-12-20T10:11:49.845Z",
   "trackers": {
     "url": "https://kit-clj.github.io",
     "found": [
@@ -20,6 +20,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-10-01T07:02:20.658Z"
+    "tested_at": "2026-12-20T10:11:49.845Z"
   }
 }

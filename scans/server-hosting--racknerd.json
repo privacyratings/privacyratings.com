@@ -13,9 +13,9 @@
     "tests_passed": 6,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.racknerd.com",
-    "tested_at": "2026-12-08T15:34:05.943Z"
+    "tested_at": "2026-12-20T10:12:09.426Z"
   },
-  "scanned_at": "2026-12-18T10:52:13.348Z",
+  "scanned_at": "2026-12-20T10:12:09.675Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,

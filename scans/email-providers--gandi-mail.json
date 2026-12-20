@@ -34,7 +34,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-19T10:06:21.391Z",
+    "tested_at": "2026-12-20T10:11:57.151Z",
     "imap": {
       "host": "mail.gandi.net",
       "port": 993,
@@ -91,7 +91,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=webmail.gandi.net",
     "tested_at": "2026-12-12T19:44:16.985Z"
   },
-  "scanned_at": "2026-12-19T10:06:23.402Z",
+  "scanned_at": "2026-12-20T10:11:59.673Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 2,

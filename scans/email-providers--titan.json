@@ -34,7 +34,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-18T10:37:41.188Z",
+    "tested_at": "2026-12-20T10:12:48.463Z",
     "imap": {
       "host": "imap.titan.email",
       "port": 993,
@@ -90,7 +90,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.titan.email",
     "tested_at": "2026-12-13T19:10:22.401Z"
   },
-  "scanned_at": "2026-12-18T10:37:42.054Z",
+  "scanned_at": "2026-12-20T10:12:49.669Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

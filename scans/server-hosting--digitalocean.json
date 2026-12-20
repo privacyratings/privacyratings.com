@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.digitalocean.com",
-    "tested_at": "2026-12-08T15:33:56.553Z"
+    "tested_at": "2026-12-20T10:12:02.280Z"
   },
-  "scanned_at": "2026-12-08T15:33:56.869Z",
+  "scanned_at": "2026-12-20T10:23:07.400Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,

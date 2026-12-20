@@ -39,7 +39,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-19T10:06:15.280Z",
+    "tested_at": "2026-12-20T10:11:50.136Z",
     "imap": {
       "offered": false
     },
@@ -60,12 +60,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=astermail.org",
     "tested_at": "2026-12-12T19:44:14.016Z"
   },
-  "scanned_at": "2026-12-19T10:06:15.280Z",
+  "scanned_at": "2026-12-20T10:11:50.136Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 6,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=astermail.org&hideResults=on",
-    "tested_at": "2026-12-06T13:36:29.249Z"
+    "tested_at": "2026-12-20T10:11:49.823Z"
   },
   "trackers": {
     "url": "https://astermail.org",

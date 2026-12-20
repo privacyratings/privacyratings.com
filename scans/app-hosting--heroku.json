@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=dashboard.heroku.com",
-    "tested_at": "2026-12-08T15:34:07.467Z"
+    "tested_at": "2026-12-20T10:12:10.165Z"
   },
-  "scanned_at": "2026-12-14T21:24:56.382Z",
+  "scanned_at": "2026-12-20T10:12:10.648Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 12,

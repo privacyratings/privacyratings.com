@@ -93,12 +93,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mail.zoho.com",
     "tested_at": "2026-12-14T20:59:14.923Z"
   },
-  "scanned_at": "2026-12-19T10:09:18.211Z",
+  "scanned_at": "2026-12-20T10:15:32.731Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=mail.zoho.com&hideResults=on",
-    "tested_at": "2026-12-04T05:19:34.504Z"
+    "tested_at": "2026-12-20T10:15:32.731Z"
   },
   "trackers": {
     "url": "https://www.zoho.com/mail/",

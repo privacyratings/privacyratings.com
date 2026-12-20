@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=prieco.net",
     "tested_at": "2026-12-16T00:27:25.089Z"
   },
-  "scanned_at": "2026-12-19T10:06:13.804Z",
+  "scanned_at": "2026-12-20T10:11:47.970Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,

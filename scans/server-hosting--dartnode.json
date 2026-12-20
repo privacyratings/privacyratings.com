@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=dartnode.com",
-    "tested_at": "2026-12-07T15:31:07.267Z"
+    "tested_at": "2026-12-20T10:12:01.726Z"
   },
-  "scanned_at": "2026-12-07T15:48:17.351Z",
+  "scanned_at": "2026-12-20T10:12:02.236Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,

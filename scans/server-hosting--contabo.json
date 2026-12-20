@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=contabo.com",
-    "tested_at": "2026-12-07T15:31:06.463Z"
+    "tested_at": "2026-12-20T10:12:00.957Z"
   },
-  "scanned_at": "2026-12-13T19:29:17.620Z",
+  "scanned_at": "2026-12-20T10:12:01.637Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
