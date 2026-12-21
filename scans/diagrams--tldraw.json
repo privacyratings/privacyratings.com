@@ -19,9 +19,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.tldraw.com",
-    "tested_at": "2026-12-08T15:34:14.793Z"
+    "tested_at": "2026-12-21T11:54:37.057Z"
   },
-  "scanned_at": "2026-12-08T15:43:10.315Z",
+  "scanned_at": "2026-12-21T11:54:37.409Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,

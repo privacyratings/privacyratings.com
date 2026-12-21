@@ -19,9 +19,9 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=docs.proton.me",
-    "tested_at": "2026-12-09T17:58:05.353Z"
+    "tested_at": "2026-12-21T11:54:46.949Z"
   },
-  "scanned_at": "2026-12-16T00:37:29.530Z",
+  "scanned_at": "2026-12-21T11:54:48.421Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

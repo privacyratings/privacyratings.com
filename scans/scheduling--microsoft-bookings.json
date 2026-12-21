@@ -8,14 +8,14 @@
     }
   },
   "observatory": {
-    "grade": "B+",
-    "score": 80,
-    "tests_passed": 11,
+    "grade": "D",
+    "score": 35,
+    "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=bookings.cloud.microsoft",
-    "tested_at": "2026-12-09T17:58:00.134Z"
+    "tested_at": "2026-12-21T11:54:41.446Z"
   },
-  "scanned_at": "2026-12-16T00:40:04.945Z",
+  "scanned_at": "2026-12-21T11:54:42.027Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 8,

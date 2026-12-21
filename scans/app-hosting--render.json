@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=dashboard.render.com",
-    "tested_at": "2026-12-08T15:34:11.884Z"
+    "tested_at": "2026-12-21T11:54:33.668Z"
   },
-  "scanned_at": "2026-12-16T00:31:47.832Z",
+  "scanned_at": "2026-12-21T11:54:33.899Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

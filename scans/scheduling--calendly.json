@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=calendly.com",
-    "tested_at": "2026-12-08T15:34:17.427Z"
+    "tested_at": "2026-12-21T11:54:38.961Z"
   },
-  "scanned_at": "2026-12-14T21:14:27.321Z",
+  "scanned_at": "2026-12-21T11:54:39.770Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

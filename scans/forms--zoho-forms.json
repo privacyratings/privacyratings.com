@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=forms.zoho.com",
     "tested_at": "2026-12-10T19:46:34.262Z"
   },
-  "scanned_at": "2026-12-10T19:46:34.768Z",
+  "scanned_at": "2026-12-21T12:09:50.629Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=forms.zoho.com&hideResults=on",
-    "tested_at": "2026-12-06T13:45:25.540Z"
+    "tested_at": "2026-12-21T12:09:50.629Z"
   },
   "trackers": {
     "url": "https://www.zoho.com/forms/",

@@ -13,14 +13,14 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=secure.adobesign.com",
-    "tested_at": "2026-12-09T17:58:06.376Z"
+    "tested_at": "2026-12-21T11:54:48.502Z"
   },
-  "scanned_at": "2026-12-09T17:58:08.267Z",
+  "scanned_at": "2026-12-21T12:07:48.173Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 3,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=secure.adobesign.com&hideResults=on",
-    "tested_at": "2026-12-06T13:46:11.399Z"
+    "tested_at": "2026-12-21T12:07:48.173Z"
   },
   "trackers": {
     "error": "HTTP 403",

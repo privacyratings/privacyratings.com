@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=trailofbits.com",
     "tested_at": "2026-12-17T11:00:03.924Z"
   },
-  "scanned_at": "2026-12-20T10:17:32.436Z",
+  "scanned_at": "2026-12-21T12:10:29.305Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 6,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=trailofbits.com&hideResults=on",
-    "tested_at": "2026-12-04T05:31:23.513Z"
+    "tested_at": "2026-12-21T12:10:29.305Z"
   },
   "trackers": {
     "url": "https://trailofbits.com",

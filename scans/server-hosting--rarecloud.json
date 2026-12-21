@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=rarecloud.io",
-    "tested_at": "2026-12-08T15:34:09.146Z"
+    "tested_at": "2026-12-21T11:54:30.933Z"
   },
-  "scanned_at": "2026-12-14T21:11:24.499Z",
+  "scanned_at": "2026-12-21T11:54:32.595Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

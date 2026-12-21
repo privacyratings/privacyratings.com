@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=opennic.org",
     "tested_at": "2026-12-19T10:06:35.620Z"
   },
-  "scanned_at": "2026-12-19T10:06:36.142Z",
+  "scanned_at": "2026-12-21T12:03:08.810Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 8,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=opennic.org&hideResults=on",
-    "tested_at": "2026-12-06T13:41:50.194Z"
+    "tested_at": "2026-12-21T12:03:08.810Z"
   },
   "trackers": {
     "url": "https://opennic.org",

@@ -1,11 +1,11 @@
 {
   "github": {
-    "repo": "DrKLO/Telegram",
+    "repo": "TelegramMessenger/Telegram-Android",
     "license": "GPL-2.0",
     "archived": false,
-    "checked_at": "2026-11-11T11:54:56.896Z"
+    "checked_at": "2026-12-21T11:54:32.678Z"
   },
-  "scanned_at": "2026-11-11T11:54:56.896Z",
+  "scanned_at": "2026-12-21T11:54:32.678Z",
   "trackers": {
     "url": "https://telegram.org",
     "found": [],

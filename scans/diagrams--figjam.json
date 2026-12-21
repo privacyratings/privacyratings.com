@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.figma.com",
-    "tested_at": "2026-12-08T15:34:12.602Z"
+    "tested_at": "2026-12-21T11:54:34.601Z"
   },
-  "scanned_at": "2026-12-16T00:35:33.402Z",
+  "scanned_at": "2026-12-21T11:54:35.321Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

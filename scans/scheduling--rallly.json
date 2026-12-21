@@ -19,9 +19,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=rallly.co",
-    "tested_at": "2026-12-09T17:58:00.741Z"
+    "tested_at": "2026-12-21T11:54:42.155Z"
   },
-  "scanned_at": "2026-12-14T21:15:31.841Z",
+  "scanned_at": "2026-12-21T11:54:42.751Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

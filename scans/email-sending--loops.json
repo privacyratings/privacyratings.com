@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=loops.so",
     "tested_at": "2026-12-14T20:59:32.790Z"
   },
-  "scanned_at": "2026-12-14T20:59:33.386Z",
+  "scanned_at": "2026-12-21T12:01:18.355Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=loops.so&hideResults=on",
-    "tested_at": "2026-12-06T13:42:40.230Z"
+    "tested_at": "2026-12-21T12:01:18.355Z"
   },
   "trackers": {
     "url": "https://loops.so",

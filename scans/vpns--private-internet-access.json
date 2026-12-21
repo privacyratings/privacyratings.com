@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.privateinternetaccess.com",
     "tested_at": "2026-12-19T10:06:18.061Z"
   },
-  "scanned_at": "2026-12-19T10:06:18.776Z",
+  "scanned_at": "2026-12-21T12:02:10.106Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.privateinternetaccess.com&hideResults=on",
-    "tested_at": "2026-12-06T13:40:51.030Z"
+    "tested_at": "2026-12-21T12:02:10.106Z"
   },
   "trackers": {
     "url": "https://www.privateinternetaccess.com",

@@ -9,13 +9,13 @@
   },
   "observatory": {
     "grade": "A+",
-    "score": 110,
-    "tests_passed": 11,
+    "score": 125,
+    "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=m365.cloud.microsoft",
-    "tested_at": "2026-12-09T17:58:04.648Z"
+    "tested_at": "2026-12-21T11:54:35.405Z"
   },
-  "scanned_at": "2026-12-16T00:35:33.795Z",
+  "scanned_at": "2026-12-21T11:54:46.899Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,

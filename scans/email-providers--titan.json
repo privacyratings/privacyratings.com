@@ -90,12 +90,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.titan.email",
     "tested_at": "2026-12-13T19:10:22.401Z"
   },
-  "scanned_at": "2026-12-20T10:12:49.669Z",
+  "scanned_at": "2026-12-21T11:54:35.259Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=app.titan.email&hideResults=on",
-    "tested_at": "2026-12-07T15:32:07.950Z"
+    "tested_at": "2026-12-21T11:54:35.259Z"
   },
   "trackers": {
     "url": "https://titan.email",

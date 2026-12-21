@@ -13,9 +13,9 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.cal.com",
-    "tested_at": "2026-12-08T15:34:15.889Z"
+    "tested_at": "2026-12-21T11:54:38.069Z"
   },
-  "scanned_at": "2026-12-16T00:34:33.517Z",
+  "scanned_at": "2026-12-21T11:54:39.168Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=vercel.com",
-    "tested_at": "2026-12-08T15:34:12.056Z"
+    "tested_at": "2026-12-21T11:54:33.947Z"
   },
-  "scanned_at": "2026-12-14T21:11:24.659Z",
+  "scanned_at": "2026-12-21T11:54:34.267Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

@@ -45,7 +45,7 @@
         }
       }
     },
-    "tested_at": "2026-12-20T10:12:35.115Z",
+    "tested_at": "2026-12-21T11:55:21.248Z",
     "imap": {
       "host": "imap.purelymail.com",
       "port": 993,
@@ -108,7 +108,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=purelymail.com",
     "tested_at": "2026-12-13T19:10:19.303Z"
   },
-  "scanned_at": "2026-12-20T10:12:36.180Z",
+  "scanned_at": "2026-12-21T11:55:22.112Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,
