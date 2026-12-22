@@ -33,7 +33,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-20T10:12:40.717Z",
+    "tested_at": "2026-12-22T11:42:36.351Z",
     "imap": {
       "offered": false
     },
@@ -53,7 +53,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=secria.me",
     "tested_at": "2026-12-13T19:10:21.176Z"
   },
-  "scanned_at": "2026-12-20T10:12:40.717Z",
+  "scanned_at": "2026-12-22T11:42:36.351Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

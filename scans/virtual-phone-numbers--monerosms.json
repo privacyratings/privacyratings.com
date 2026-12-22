@@ -4,7 +4,7 @@
     "repo": "EgosOwn/monerosms-client",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-11-12T12:48:45.383Z"
+    "checked_at": "2026-12-22T11:41:54.476Z"
   },
   "internetnl": {
     "web": {
@@ -21,7 +21,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=monerosms.com",
     "tested_at": "2026-12-18T10:36:43.078Z"
   },
-  "scanned_at": "2026-12-18T10:36:43.618Z",
+  "scanned_at": "2026-12-22T11:41:54.476Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,

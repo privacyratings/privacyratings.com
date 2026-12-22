@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.fortimailcloud.com",
     "tested_at": "2026-12-14T20:59:23.038Z"
   },
-  "scanned_at": "2026-12-14T20:59:23.287Z",
+  "scanned_at": "2026-12-22T11:47:14.154Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.fortimailcloud.com&hideResults=on",
-    "tested_at": "2026-12-07T15:37:00.805Z"
+    "tested_at": "2026-12-22T11:47:14.154Z"
   },
   "trackers": {
     "url": "https://www.fortinet.com/products/email-security",

@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=portal.abnormalsecurity.com",
     "tested_at": "2026-12-14T20:59:18.481Z"
   },
-  "scanned_at": "2026-12-14T20:59:19.145Z",
+  "scanned_at": "2026-12-22T11:44:03.667Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=portal.abnormalsecurity.com&hideResults=on",
-    "tested_at": "2026-12-08T15:33:56.923Z"
+    "tested_at": "2026-12-22T11:44:03.667Z"
   },
   "trackers": {
     "url": "https://abnormal.ai/platform/inbound-email-security",

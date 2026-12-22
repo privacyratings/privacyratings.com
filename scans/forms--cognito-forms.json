@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.cognitoforms.com",
-    "tested_at": "2026-12-09T17:58:11.390Z"
+    "tested_at": "2026-12-22T11:41:58.293Z"
   },
-  "scanned_at": "2026-12-16T15:30:03.040Z",
+  "scanned_at": "2026-12-22T11:41:59.131Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

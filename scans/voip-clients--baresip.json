@@ -3,9 +3,9 @@
     "repo": "baresip/baresip",
     "license": "BSD-3-Clause",
     "archived": false,
-    "checked_at": "2026-11-12T12:48:45.140Z"
+    "checked_at": "2026-12-22T11:41:54.205Z"
   },
-  "scanned_at": "2026-11-12T12:48:45.140Z",
+  "scanned_at": "2026-12-22T11:41:54.205Z",
   "trackers": {
     "url": "https://github.com/baresip/baresip",
     "skipped": "The website is a code host or app store page, not a site run by the project.",

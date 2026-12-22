@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.perplexity.ai",
     "tested_at": "2026-12-10T19:46:46.034Z"
   },
-  "scanned_at": "2026-12-10T19:46:46.311Z",
+  "scanned_at": "2026-12-22T12:00:32.143Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.perplexity.ai&hideResults=on",
-    "tested_at": "2026-12-07T15:48:15.002Z"
+    "tested_at": "2026-12-22T12:00:32.143Z"
   },
   "trackers": {
     "url": "https://www.perplexity.ai",

@@ -45,7 +45,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-20T10:12:46.305Z",
+    "tested_at": "2026-12-22T11:42:40.104Z",
     "imap": {
       "host": "imap.startmail.com",
       "port": 993,
@@ -89,7 +89,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.startmail.com",
     "tested_at": "2026-12-13T19:10:21.431Z"
   },
-  "scanned_at": "2026-12-20T10:12:47.788Z",
+  "scanned_at": "2026-12-22T11:42:41.083Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

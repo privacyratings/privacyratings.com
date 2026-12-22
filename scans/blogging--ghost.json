@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=account.ghost.org",
     "tested_at": "2026-12-12T19:44:35.370Z"
   },
-  "scanned_at": "2026-12-21T12:13:52.632Z",
+  "scanned_at": "2026-12-22T12:09:42.032Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=account.ghost.org&hideResults=on",
-    "tested_at": "2026-12-05T13:44:22.408Z"
+    "tested_at": "2026-12-22T12:09:42.032Z"
   },
   "trackers": {
     "url": "https://ghost.org",

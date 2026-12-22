@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=icedrive.net",
     "tested_at": "2026-12-10T19:46:51.186Z"
   },
-  "scanned_at": "2026-12-10T19:46:52.374Z",
+  "scanned_at": "2026-12-22T12:06:06.237Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=icedrive.net&hideResults=on",
-    "tested_at": "2026-12-07T15:54:25.503Z"
+    "tested_at": "2026-12-22T12:06:06.237Z"
   },
   "trackers": {
     "url": "https://icedrive.net",

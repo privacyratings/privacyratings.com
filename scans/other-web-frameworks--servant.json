@@ -5,7 +5,7 @@
     "archived": false,
     "checked_at": "2026-12-06T13:36:29.786Z"
   },
-  "scanned_at": "2026-12-06T13:36:29.786Z",
+  "scanned_at": "2026-12-22T11:41:55.919Z",
   "trackers": {
     "url": "https://www.servant.dev",
     "found": [
@@ -16,6 +16,6 @@
         "analytics": true
       }
     ],
-    "tested_at": "2026-10-01T07:02:21.040Z"
+    "tested_at": "2026-12-22T11:41:55.919Z"
   }
 }

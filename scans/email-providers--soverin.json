@@ -42,7 +42,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-20T10:12:43.752Z",
+    "tested_at": "2026-12-22T11:42:38.461Z",
     "imap": {
       "host": "imap.soverin.net",
       "port": 993,
@@ -89,12 +89,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=soverin.com",
     "tested_at": "2026-12-13T19:10:21.562Z"
   },
-  "scanned_at": "2026-12-20T10:12:45.370Z",
+  "scanned_at": "2026-12-22T11:44:27.257Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=soverin.com&hideResults=on",
-    "tested_at": "2026-12-08T15:36:23.271Z"
+    "tested_at": "2026-12-22T11:44:27.256Z"
   },
   "trackers": {
     "url": "https://soverin.com",

@@ -4,7 +4,7 @@
     "repo": "forwardemail/forwardemail.net",
     "license": null,
     "archived": false,
-    "checked_at": "2026-11-12T12:48:44.555Z"
+    "checked_at": "2026-12-22T11:41:53.670Z"
   },
   "internetnl": {
     "web": {
@@ -21,7 +21,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=forwardemail.net",
     "tested_at": "2026-12-17T11:00:07.586Z"
   },
-  "scanned_at": "2026-12-17T11:00:17.884Z",
+  "scanned_at": "2026-12-22T11:41:53.670Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

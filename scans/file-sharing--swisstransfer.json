@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.swisstransfer.com",
     "tested_at": "2026-12-11T20:58:26.814Z"
   },
-  "scanned_at": "2026-12-11T20:58:29.141Z",
+  "scanned_at": "2026-12-22T12:03:33.248Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.swisstransfer.com&hideResults=on",
-    "tested_at": "2026-12-07T15:50:41.403Z"
+    "tested_at": "2026-12-22T12:03:33.248Z"
   },
   "trackers": {
     "url": "https://www.swisstransfer.com/en",

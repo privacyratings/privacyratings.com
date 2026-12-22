@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=login.qualtrics.com",
-    "tested_at": "2026-12-09T17:58:19.034Z"
+    "tested_at": "2026-12-22T11:42:06.384Z"
   },
-  "scanned_at": "2026-12-16T00:41:00.858Z",
+  "scanned_at": "2026-12-22T11:42:07.149Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

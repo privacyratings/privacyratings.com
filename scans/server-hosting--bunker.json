@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=getbunker.net",
     "tested_at": "2026-12-20T10:12:00.051Z"
   },
-  "scanned_at": "2026-12-20T10:12:01.783Z",
+  "scanned_at": "2026-12-22T11:54:18.121Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 3,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=getbunker.net&hideResults=on",
-    "tested_at": "2026-12-07T15:44:33.647Z"
+    "tested_at": "2026-12-22T11:54:18.121Z"
   },
   "trackers": {
     "url": "https://getbunker.net",

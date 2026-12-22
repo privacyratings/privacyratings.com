@@ -14,14 +14,14 @@
     }
   },
   "observatory": {
-    "grade": "B+",
-    "score": 80,
-    "tests_passed": 11,
+    "grade": "A+",
+    "score": 120,
+    "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.formbricks.com",
-    "tested_at": "2026-12-09T17:58:12.772Z"
+    "tested_at": "2026-12-22T11:41:59.455Z"
   },
-  "scanned_at": "2026-12-16T15:32:34.358Z",
+  "scanned_at": "2026-12-22T11:42:01.179Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
