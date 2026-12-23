@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=sourcehut.org",
-    "tested_at": "2026-12-11T20:58:34.856Z"
+    "tested_at": "2026-12-23T11:33:28.846Z"
   },
-  "scanned_at": "2026-12-17T11:10:54.347Z",
+  "scanned_at": "2026-12-23T11:33:30.393Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

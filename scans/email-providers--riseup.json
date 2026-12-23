@@ -48,7 +48,7 @@
         }
       }
     },
-    "tested_at": "2026-12-21T11:55:22.859Z",
+    "tested_at": "2026-12-23T11:33:32.954Z",
     "imap": {
       "host": "mail.riseup.net",
       "port": 993,
@@ -106,7 +106,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=riseup.net",
     "tested_at": "2026-12-13T19:10:20.092Z"
   },
-  "scanned_at": "2026-12-21T11:55:23.886Z",
+  "scanned_at": "2026-12-23T11:33:34.419Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

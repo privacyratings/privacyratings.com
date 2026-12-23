@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=assistant.kagi.com",
-    "tested_at": "2026-12-10T19:46:40.098Z"
+    "tested_at": "2026-12-23T11:32:55.334Z"
   },
-  "scanned_at": "2026-12-16T15:32:28.961Z",
+  "scanned_at": "2026-12-23T11:32:55.554Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 2,

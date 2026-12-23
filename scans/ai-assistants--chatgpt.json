@@ -8,14 +8,14 @@
     }
   },
   "observatory": {
-    "grade": "B+",
-    "score": 80,
-    "tests_passed": 11,
+    "grade": "A+",
+    "score": 130,
+    "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=chatgpt.com",
-    "tested_at": "2026-12-10T19:46:39.192Z"
+    "tested_at": "2026-12-23T11:32:53.813Z"
   },
-  "scanned_at": "2026-12-16T15:32:28.025Z",
+  "scanned_at": "2026-12-23T11:32:54.454Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

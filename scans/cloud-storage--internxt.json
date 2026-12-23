@@ -19,9 +19,9 @@
     "tests_passed": 7,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=internxt.com",
-    "tested_at": "2026-12-10T19:46:57.569Z"
+    "tested_at": "2026-12-23T11:33:15.419Z"
   },
-  "scanned_at": "2026-12-17T11:07:12.682Z",
+  "scanned_at": "2026-12-23T11:33:19.830Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,

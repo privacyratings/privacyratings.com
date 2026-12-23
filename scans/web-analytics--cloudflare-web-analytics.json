@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=dash.cloudflare.com",
-    "tested_at": "2026-12-11T20:58:36.303Z"
+    "tested_at": "2026-12-23T11:33:28.695Z"
   },
-  "scanned_at": "2026-12-17T11:13:08.399Z",
+  "scanned_at": "2026-12-23T11:33:28.961Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,

@@ -13,9 +13,9 @@
     "tests_passed": 7,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=onedrive.live.com",
-    "tested_at": "2026-12-10T19:47:04.499Z"
+    "tested_at": "2026-12-23T11:33:23.674Z"
   },
-  "scanned_at": "2026-12-17T11:06:58.280Z",
+  "scanned_at": "2026-12-23T11:33:25.410Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

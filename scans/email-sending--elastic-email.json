@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=elasticemail.com",
     "tested_at": "2026-12-14T20:59:31.853Z"
   },
-  "scanned_at": "2026-12-14T20:59:33.264Z",
+  "scanned_at": "2026-12-23T11:38:41.577Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=elasticemail.com&hideResults=on",
-    "tested_at": "2026-12-08T15:38:04.836Z"
+    "tested_at": "2026-12-23T11:38:41.577Z"
   },
   "trackers": {
     "url": "https://elasticemail.com",

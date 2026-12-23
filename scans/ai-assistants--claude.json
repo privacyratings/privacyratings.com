@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=claude.ai",
-    "tested_at": "2026-12-10T19:46:39.530Z"
+    "tested_at": "2026-12-23T11:32:54.638Z"
   },
-  "scanned_at": "2026-12-16T15:32:28.118Z",
+  "scanned_at": "2026-12-23T11:32:54.899Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=resend.com",
     "tested_at": "2026-12-16T00:27:19.040Z"
   },
-  "scanned_at": "2026-12-16T00:27:20.154Z",
+  "scanned_at": "2026-12-23T11:40:56.895Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=resend.com&hideResults=on",
-    "tested_at": "2026-12-08T15:38:49.313Z"
+    "tested_at": "2026-12-23T11:40:56.895Z"
   },
   "trackers": {
     "url": "https://resend.com",

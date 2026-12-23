@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=cloud.magicplan.app",
     "tested_at": "2026-12-11T20:58:50.676Z"
   },
-  "scanned_at": "2026-12-22T12:04:31.614Z",
+  "scanned_at": "2026-12-23T11:53:54.258Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 3,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=cloud.magicplan.app&hideResults=on",
-    "tested_at": "2026-12-07T15:55:41.428Z"
+    "tested_at": "2026-12-23T11:53:54.258Z"
   },
   "trackers": {
     "url": "https://magicplan.app",

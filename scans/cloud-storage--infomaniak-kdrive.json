@@ -19,9 +19,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=kdrive.infomaniak.com",
-    "tested_at": "2026-12-10T19:46:53.342Z"
+    "tested_at": "2026-12-23T11:33:10.925Z"
   },
-  "scanned_at": "2026-12-19T10:17:43.641Z",
+  "scanned_at": "2026-12-23T11:33:15.309Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

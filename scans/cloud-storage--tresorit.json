@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=tresorit.com",
-    "tested_at": "2026-12-11T20:58:26.031Z"
+    "tested_at": "2026-12-23T11:33:26.016Z"
   },
-  "scanned_at": "2026-12-16T15:38:05.973Z",
+  "scanned_at": "2026-12-23T11:33:26.323Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

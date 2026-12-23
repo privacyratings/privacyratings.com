@@ -9,13 +9,13 @@
   },
   "observatory": {
     "grade": "A+",
-    "score": 110,
+    "score": 115,
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=copilot.microsoft.com",
-    "tested_at": "2026-12-10T19:46:42.458Z"
+    "tested_at": "2026-12-23T11:32:57.913Z"
   },
-  "scanned_at": "2026-12-16T15:32:38.508Z",
+  "scanned_at": "2026-12-23T11:32:58.363Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,

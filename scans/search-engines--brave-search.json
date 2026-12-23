@@ -13,12 +13,12 @@
       "tested_at": "2026-12-17T11:35:28.010Z"
     }
   },
-  "scanned_at": "2026-12-22T11:42:25.146Z",
+  "scanned_at": "2026-12-23T11:41:36.878Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 12,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=search.brave.com&hideResults=on",
-    "tested_at": "2026-12-08T15:39:09.773Z"
+    "tested_at": "2026-12-23T11:41:36.878Z"
   },
   "trackers": {
     "url": "https://search.brave.com",

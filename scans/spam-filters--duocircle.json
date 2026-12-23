@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=portal.duocircle.com",
     "tested_at": "2026-12-14T20:59:19.900Z"
   },
-  "scanned_at": "2026-12-22T11:47:31.828Z",
+  "scanned_at": "2026-12-23T11:35:54.326Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

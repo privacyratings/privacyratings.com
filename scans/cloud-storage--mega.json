@@ -19,9 +19,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mega.nz",
-    "tested_at": "2026-12-10T19:47:04.205Z"
+    "tested_at": "2026-12-23T11:33:22.215Z"
   },
-  "scanned_at": "2026-12-22T12:10:04.141Z",
+  "scanned_at": "2026-12-23T11:33:23.619Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

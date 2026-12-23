@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.dropbox.com",
-    "tested_at": "2026-12-10T19:46:47.467Z"
+    "tested_at": "2026-12-23T11:33:04.884Z"
   },
-  "scanned_at": "2026-12-17T11:02:56.728Z",
+  "scanned_at": "2026-12-23T11:33:05.842Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

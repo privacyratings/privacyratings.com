@@ -93,9 +93,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=web.de",
-    "tested_at": "2026-12-11T20:58:17.674Z"
+    "tested_at": "2026-12-23T11:32:53.120Z"
   },
-  "scanned_at": "2026-12-22T11:42:48.746Z",
+  "scanned_at": "2026-12-23T11:32:55.186Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

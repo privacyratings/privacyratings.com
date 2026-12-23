@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.meta.ai",
-    "tested_at": "2026-12-10T19:46:42.161Z"
+    "tested_at": "2026-12-23T11:32:57.599Z"
   },
-  "scanned_at": "2026-12-16T15:35:00.158Z",
+  "scanned_at": "2026-12-23T11:32:57.819Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

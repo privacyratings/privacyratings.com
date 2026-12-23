@@ -39,11 +39,11 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-21T11:55:27.078Z",
+    "tested_at": "2026-12-23T11:33:37.483Z",
     "imap": {
       "host": "imap.yandex.com",
-      "port": 993,
-      "tls": "implicit",
+      "port": 143,
+      "tls": "starttls",
       "capabilities": [
         "IMAP4REV1",
         "CHILDREN",
@@ -102,7 +102,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mail.yandex.com",
     "tested_at": "2026-12-14T20:59:17.807Z"
   },
-  "scanned_at": "2026-12-21T12:02:09.859Z",
+  "scanned_at": "2026-12-23T11:34:40.283Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 2,

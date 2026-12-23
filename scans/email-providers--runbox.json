@@ -93,11 +93,11 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=runbox.com",
     "tested_at": "2026-12-13T19:10:21.061Z"
   },
-  "scanned_at": "2026-12-22T11:42:42.143Z",
+  "scanned_at": "2026-12-23T11:36:20.030Z",
   "ssllabs": {
     "error": "No endpoint could be graded",
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=runbox.com&hideResults=on",
-    "tested_at": "2026-12-09T17:57:59.085Z"
+    "tested_at": "2026-12-23T11:36:20.030Z"
   },
   "trackers": {
     "url": "https://runbox.com",

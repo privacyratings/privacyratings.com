@@ -19,9 +19,9 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=peergos.org",
-    "tested_at": "2026-12-11T20:58:22.244Z"
+    "tested_at": "2026-12-23T11:33:25.566Z"
   },
-  "scanned_at": "2026-12-18T10:51:38.112Z",
+  "scanned_at": "2026-12-23T11:33:26.872Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

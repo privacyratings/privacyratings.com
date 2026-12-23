@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=smtp.com",
     "tested_at": "2026-12-16T00:27:19.757Z"
   },
-  "scanned_at": "2026-12-16T00:27:20.902Z",
+  "scanned_at": "2026-12-23T11:43:32.282Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=smtp.com&hideResults=on",
-    "tested_at": "2026-12-08T15:38:49.470Z"
+    "tested_at": "2026-12-23T11:43:32.282Z"
   },
   "trackers": {
     "url": "https://www.smtp.com",

@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=metager.org",
     "tested_at": "2026-12-16T00:27:22.041Z"
   },
-  "scanned_at": "2026-12-16T00:27:23.502Z",
+  "scanned_at": "2026-12-23T11:45:03.964Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=metager.org&hideResults=on",
-    "tested_at": "2026-12-09T18:01:00.286Z"
+    "tested_at": "2026-12-23T11:45:03.964Z"
   },
   "trackers": {
     "url": "https://metager.org",

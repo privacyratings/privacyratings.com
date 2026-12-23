@@ -13,9 +13,9 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.icloud.com",
-    "tested_at": "2026-12-10T19:46:52.475Z"
+    "tested_at": "2026-12-23T11:33:10.297Z"
   },
-  "scanned_at": "2026-12-16T15:33:49.120Z",
+  "scanned_at": "2026-12-23T11:33:10.612Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

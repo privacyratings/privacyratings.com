@@ -4,7 +4,7 @@
     "repo": "Control-D-Inc/ctrld",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-11-13T12:16:54.170Z"
+    "checked_at": "2026-12-23T11:32:53.600Z"
   },
   "internetnl": {
     "web": {
@@ -21,7 +21,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=controld.com",
     "tested_at": "2026-12-19T10:06:24.493Z"
   },
-  "scanned_at": "2026-12-19T10:06:24.688Z",
+  "scanned_at": "2026-12-23T11:32:53.600Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

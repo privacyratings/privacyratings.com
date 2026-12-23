@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=cleanbrowsing.org",
     "tested_at": "2026-12-19T10:06:23.762Z"
   },
-  "scanned_at": "2026-12-22T11:51:32.091Z",
+  "scanned_at": "2026-12-23T11:46:57.721Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

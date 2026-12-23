@@ -4,7 +4,7 @@
     "repo": "France-Nuage/plateforme",
     "license": null,
     "archived": false,
-    "checked_at": "2026-11-13T12:16:54.542Z"
+    "checked_at": "2026-12-23T11:32:54.219Z"
   },
   "internetnl": {
     "web": {
@@ -21,7 +21,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=getbunker.net",
     "tested_at": "2026-12-20T10:12:00.051Z"
   },
-  "scanned_at": "2026-12-22T11:54:18.121Z",
+  "scanned_at": "2026-12-23T11:32:54.219Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 3,
