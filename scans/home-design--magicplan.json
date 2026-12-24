@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 57,
-      "report": "https://batch.internet.nl/site/cloud.magicplan.app/23619447/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/cloud.magicplan.app/23850402/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=cloud.magicplan.app",
-    "tested_at": "2026-12-11T20:58:50.676Z"
+    "tested_at": "2026-12-24T11:35:58.551Z"
   },
-  "scanned_at": "2026-12-23T11:53:54.258Z",
+  "scanned_at": "2026-12-24T11:35:59.948Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 3,

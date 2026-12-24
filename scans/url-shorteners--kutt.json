@@ -9,8 +9,8 @@
   "internetnl": {
     "web": {
       "score": 73,
-      "report": "https://batch.internet.nl/site/kutt.to/23619481/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/kutt.to/23850809/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     }
   },
   "observatory": {
@@ -19,9 +19,9 @@
     "tests_passed": 7,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=kutt.to",
-    "tested_at": "2026-12-11T20:58:49.632Z"
+    "tested_at": "2026-12-24T11:35:53.011Z"
   },
-  "scanned_at": "2026-12-19T10:21:56.827Z",
+  "scanned_at": "2026-12-24T11:35:53.758Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,

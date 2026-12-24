@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 95,
-      "report": "https://batch.internet.nl/site/app.drata.com/23619374/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/app.drata.com/23850506/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     }
   },
   "observatory": {
@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.drata.com",
     "tested_at": "2026-12-17T11:00:06.152Z"
   },
-  "scanned_at": "2026-12-23T11:32:53.913Z",
+  "scanned_at": "2026-12-24T11:35:31.703Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

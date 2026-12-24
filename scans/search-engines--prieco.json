@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 100,
-      "report": "https://batch.internet.nl/site/prieco.net/23619364/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/prieco.net/23850644/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     }
   },
   "observatory": {
@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=prieco.net",
     "tested_at": "2026-12-16T00:27:25.089Z"
   },
-  "scanned_at": "2026-12-23T11:32:53.443Z",
+  "scanned_at": "2026-12-24T11:35:30.769Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,

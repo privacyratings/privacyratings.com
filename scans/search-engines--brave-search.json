@@ -9,11 +9,11 @@
   "internetnl": {
     "web": {
       "score": 95,
-      "report": "https://batch.internet.nl/site/search.brave.com/23619316/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/search.brave.com/23850875/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     }
   },
-  "scanned_at": "2026-12-23T11:41:36.878Z",
+  "scanned_at": "2026-12-24T11:36:06.235Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 12,

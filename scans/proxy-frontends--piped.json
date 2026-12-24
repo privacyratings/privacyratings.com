@@ -9,8 +9,8 @@
   "internetnl": {
     "web": {
       "score": 95,
-      "report": "https://batch.internet.nl/site/piped.video/23619480/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/piped.video/23850887/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     }
   },
   "observatory": {
@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=piped.video",
     "tested_at": "2026-12-16T00:27:32.227Z"
   },
-  "scanned_at": "2026-12-17T10:59:58.049Z",
+  "scanned_at": "2026-12-24T11:41:17.141Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=piped.video&hideResults=on",
-    "tested_at": "2026-12-09T18:10:08.189Z"
+    "tested_at": "2026-12-24T11:41:17.141Z"
   },
   "trackers": {
     "url": "https://piped.video",

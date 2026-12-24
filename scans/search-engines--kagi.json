@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 95,
-      "report": "https://batch.internet.nl/site/kagi.com/23619463/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/kagi.com/23850709/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=kagi.com",
     "tested_at": "2026-12-16T00:27:21.359Z"
   },
-  "scanned_at": "2026-12-16T00:27:21.652Z",
+  "scanned_at": "2026-12-24T11:38:00.250Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=kagi.com&hideResults=on",
-    "tested_at": "2026-12-09T18:03:21.096Z"
+    "tested_at": "2026-12-24T11:38:00.250Z"
   },
   "trackers": {
     "url": "https://kagi.com",

@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 62,
-      "report": "https://batch.internet.nl/site/bitly.com/23618937/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/bitly.com/23851218/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=bitly.com",
-    "tested_at": "2026-12-11T20:58:49.285Z"
+    "tested_at": "2026-12-24T11:35:51.770Z"
   },
-  "scanned_at": "2026-12-18T10:52:59.107Z",
+  "scanned_at": "2026-12-24T11:35:52.166Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

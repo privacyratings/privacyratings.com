@@ -3,13 +3,13 @@
   "internetnl": {
     "mail": {
       "score": 88,
-      "report": "https://batch.internet.nl/mail/secria.me/23480808/",
-      "tested_at": "2026-12-17T11:40:29.897Z"
+      "report": "https://batch.internet.nl/mail/secria.me/23653952/",
+      "tested_at": "2026-12-24T12:18:44.800Z"
     },
     "web": {
       "score": 86,
-      "report": "https://batch.internet.nl/site/secria.me/23619070/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/secria.me/23850504/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     }
   },
   "mail": {
@@ -33,7 +33,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-22T11:42:36.351Z",
+    "tested_at": "2026-12-24T11:36:27.519Z",
     "imap": {
       "offered": false
     },
@@ -53,7 +53,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=secria.me",
     "tested_at": "2026-12-13T19:10:21.176Z"
   },
-  "scanned_at": "2026-12-22T11:42:36.351Z",
+  "scanned_at": "2026-12-24T11:36:27.519Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

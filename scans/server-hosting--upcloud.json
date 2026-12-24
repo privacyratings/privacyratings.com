@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 73,
-      "report": "https://batch.internet.nl/site/hub.upcloud.com/23619308/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/hub.upcloud.com/23850998/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     }
   },
   "observatory": {
@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=hub.upcloud.com",
     "tested_at": "2026-12-13T19:10:29.796Z"
   },
-  "scanned_at": "2026-12-23T11:32:54.085Z",
+  "scanned_at": "2026-12-24T11:35:31.935Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

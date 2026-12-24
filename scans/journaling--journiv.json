@@ -5,7 +5,7 @@
     "archived": false,
     "checked_at": "2026-11-20T12:59:21.259Z"
   },
-  "scanned_at": "2026-11-20T12:59:21.259Z",
+  "scanned_at": "2026-12-24T11:35:32.201Z",
   "trackers": {
     "url": "https://www.journiv.com",
     "found": [
@@ -15,6 +15,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-10-01T07:02:21.269Z"
+    "tested_at": "2026-12-24T11:35:32.201Z"
   }
 }

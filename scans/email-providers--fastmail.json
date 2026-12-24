@@ -3,13 +3,13 @@
   "internetnl": {
     "web": {
       "score": 75,
-      "report": "https://batch.internet.nl/site/www.fastmail.com/23619113/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/www.fastmail.com/23851067/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     },
     "mail": {
       "score": 51,
-      "report": "https://batch.internet.nl/mail/fastmail.com/23480981/",
-      "tested_at": "2026-12-17T11:40:29.897Z"
+      "report": "https://batch.internet.nl/mail/fastmail.com/23654098/",
+      "tested_at": "2026-12-24T12:18:44.800Z"
     }
   },
   "mail": {
@@ -43,7 +43,7 @@
         }
       }
     },
-    "tested_at": "2026-12-23T11:32:56.502Z",
+    "tested_at": "2026-12-24T11:35:37.172Z",
     "imap": {
       "host": "imap.fastmail.com",
       "port": 993,
@@ -108,9 +108,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.fastmail.com",
-    "tested_at": "2026-12-12T19:44:16.212Z"
+    "tested_at": "2026-12-24T11:35:33.737Z"
   },
-  "scanned_at": "2026-12-23T11:32:56.920Z",
+  "scanned_at": "2026-12-24T11:35:38.993Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 61,
-      "report": "https://batch.internet.nl/site/home.by.me/23619185/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/home.by.me/23850431/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=home.by.me",
-    "tested_at": "2026-12-11T20:58:50.609Z"
+    "tested_at": "2026-12-24T11:35:56.166Z"
   },
-  "scanned_at": "2026-12-21T12:14:26.474Z",
+  "scanned_at": "2026-12-24T11:35:58.248Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 3,

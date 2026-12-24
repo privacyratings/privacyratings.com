@@ -2,9 +2,9 @@
   "domain": "10minutemail.com",
   "internetnl": {
     "web": {
-      "score": 92,
-      "report": "https://batch.internet.nl/site/10minutemail.com/23619311/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "score": 93,
+      "report": "https://batch.internet.nl/site/10minutemail.com/23851167/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     }
   },
   "observatory": {
@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=10minutemail.com",
     "tested_at": "2026-12-16T15:26:36.741Z"
   },
-  "scanned_at": "2026-12-23T11:32:53.782Z",
+  "scanned_at": "2026-12-24T11:35:31.713Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

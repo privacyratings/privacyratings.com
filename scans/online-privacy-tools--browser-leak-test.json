@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 82,
-      "report": "https://batch.internet.nl/site/browserleaks.com/23619077/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/browserleaks.com/23850711/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=browserleaks.com",
     "tested_at": "2026-12-16T15:26:40.411Z"
   },
-  "scanned_at": "2026-12-16T15:26:41.080Z",
+  "scanned_at": "2026-12-24T11:49:25.503Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=browserleaks.com&hideResults=on",
-    "tested_at": "2026-12-09T18:07:26.885Z"
+    "tested_at": "2026-12-24T11:49:25.503Z"
   },
   "trackers": {
     "url": "https://browserleaks.com",

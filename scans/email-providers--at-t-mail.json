@@ -3,13 +3,13 @@
   "internetnl": {
     "web": {
       "score": 75,
-      "report": "https://batch.internet.nl/site/more.att.com/23618894/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/more.att.com/23850742/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     },
     "mail": {
       "score": 49,
-      "report": "https://batch.internet.nl/mail/att.net/23480901/",
-      "tested_at": "2026-12-17T11:40:29.897Z"
+      "report": "https://batch.internet.nl/mail/att.net/23654030/",
+      "tested_at": "2026-12-24T12:18:44.800Z"
     }
   },
   "mail": {
@@ -33,7 +33,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-23T11:32:55.054Z",
+    "tested_at": "2026-12-24T11:35:33.775Z",
     "imap": {
       "host": "imap.mail.att.net",
       "port": 993,
@@ -96,14 +96,14 @@
   },
   "mail_domain": "att.net",
   "observatory": {
-    "grade": "F",
-    "score": 20,
-    "tests_passed": 7,
+    "grade": "B-",
+    "score": 65,
+    "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=more.att.com",
-    "tested_at": "2026-12-12T19:44:14.935Z"
+    "tested_at": "2026-12-24T11:35:31.555Z"
   },
-  "scanned_at": "2026-12-23T11:32:55.993Z",
+  "scanned_at": "2026-12-24T11:35:35.114Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 6,

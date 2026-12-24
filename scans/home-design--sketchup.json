@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 64,
-      "report": "https://batch.internet.nl/site/app.sketchup.com/23618965/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/app.sketchup.com/23850427/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.sketchup.com",
-    "tested_at": "2026-12-11T20:58:52.214Z"
+    "tested_at": "2026-12-24T11:36:05.164Z"
   },
-  "scanned_at": "2026-12-18T10:56:48.766Z",
+  "scanned_at": "2026-12-24T11:36:06.052Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,

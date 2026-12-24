@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 68,
-      "report": "https://batch.internet.nl/site/mysudo.com/23619416/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/mysudo.com/23851249/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mysudo.com",
-    "tested_at": "2026-12-12T19:44:23.767Z"
+    "tested_at": "2026-12-24T11:36:06.420Z"
   },
-  "scanned_at": "2026-12-19T10:22:43.684Z",
+  "scanned_at": "2026-12-24T11:36:07.674Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

@@ -3,13 +3,13 @@
   "internetnl": {
     "web": {
       "score": 66,
-      "report": "https://batch.internet.nl/site/app.titan.email/23619267/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/app.titan.email/23851126/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     },
     "mail": {
       "score": 63,
-      "report": "https://batch.internet.nl/mail/titan.email/23480925/",
-      "tested_at": "2026-12-17T11:40:29.897Z"
+      "report": "https://batch.internet.nl/mail/titan.email/23653983/",
+      "tested_at": "2026-12-24T12:18:44.800Z"
     }
   },
   "mail": {
@@ -34,7 +34,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-22T11:42:42.846Z",
+    "tested_at": "2026-12-24T11:36:36.218Z",
     "imap": {
       "host": "imap.titan.email",
       "port": 993,
@@ -90,7 +90,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.titan.email",
     "tested_at": "2026-12-13T19:10:22.401Z"
   },
-  "scanned_at": "2026-12-22T11:42:43.003Z",
+  "scanned_at": "2026-12-24T11:36:37.124Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

@@ -9,13 +9,13 @@
   "internetnl": {
     "web": {
       "score": 100,
-      "report": "https://batch.internet.nl/site/addy.io/23619261/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/addy.io/23850467/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     },
     "mail": {
-      "score": 90,
-      "report": "https://batch.internet.nl/mail/addy.io/23480838/",
-      "tested_at": "2026-12-17T11:40:29.897Z"
+      "score": 98,
+      "report": "https://batch.internet.nl/mail/addy.io/23653940/",
+      "tested_at": "2026-12-24T12:18:44.800Z"
     }
   },
   "mail": {

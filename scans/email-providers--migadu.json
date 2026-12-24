@@ -2,14 +2,14 @@
   "domain": "migadu.com",
   "internetnl": {
     "web": {
-      "score": 75,
-      "report": "https://batch.internet.nl/site/migadu.com/23619351/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "score": 82,
+      "report": "https://batch.internet.nl/site/migadu.com/23850670/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     },
     "mail": {
       "score": 96,
-      "report": "https://batch.internet.nl/mail/migadu.com/23480811/",
-      "tested_at": "2026-12-17T11:40:29.897Z"
+      "report": "https://batch.internet.nl/mail/migadu.com/23653927/",
+      "tested_at": "2026-12-24T12:18:44.800Z"
     }
   },
   "mail": {
@@ -39,7 +39,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-23T11:33:28.649Z",
+    "tested_at": "2026-12-24T11:36:15.140Z",
     "imap": {
       "host": "imap.migadu.com",
       "port": 993,
@@ -90,9 +90,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=migadu.com",
-    "tested_at": "2026-12-12T19:44:19.052Z"
+    "tested_at": "2026-12-24T11:35:34.553Z"
   },
-  "scanned_at": "2026-12-23T11:35:54.194Z",
+  "scanned_at": "2026-12-24T11:38:32.752Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

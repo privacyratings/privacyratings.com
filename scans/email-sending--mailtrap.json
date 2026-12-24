@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 76,
-      "report": "https://batch.internet.nl/site/mailtrap.io/23619434/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/mailtrap.io/23851029/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mailtrap.io",
     "tested_at": "2026-12-16T00:27:16.381Z"
   },
-  "scanned_at": "2026-12-23T11:41:41.825Z",
+  "scanned_at": "2026-12-24T11:39:08.898Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=mailtrap.io&hideResults=on",
-    "tested_at": "2026-12-09T17:59:11.280Z"
+    "tested_at": "2026-12-24T11:39:08.897Z"
   },
   "trackers": {
     "url": "https://mailtrap.io",

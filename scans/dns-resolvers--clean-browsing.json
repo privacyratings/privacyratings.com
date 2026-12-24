@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 62,
-      "report": "https://batch.internet.nl/site/cleanbrowsing.org/23619178/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/cleanbrowsing.org/23851124/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=cleanbrowsing.org",
     "tested_at": "2026-12-19T10:06:23.762Z"
   },
-  "scanned_at": "2026-12-23T11:46:57.721Z",
+  "scanned_at": "2026-12-24T11:51:08.659Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=cleanbrowsing.org&hideResults=on",
-    "tested_at": "2026-12-04T05:25:56.975Z"
+    "tested_at": "2026-12-24T11:51:08.659Z"
   },
   "trackers": {
     "url": "https://cleanbrowsing.org",

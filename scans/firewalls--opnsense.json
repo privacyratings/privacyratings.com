@@ -3,9 +3,9 @@
     "repo": "opnsense/core",
     "license": "BSD-2-Clause",
     "archived": false,
-    "checked_at": "2026-11-14T11:33:06.245Z"
+    "checked_at": "2026-12-24T11:35:31.828Z"
   },
-  "scanned_at": "2026-11-14T11:33:06.245Z",
+  "scanned_at": "2026-12-24T11:35:31.828Z",
   "trackers": {
     "url": "https://opnsense.org",
     "found": [

@@ -3,13 +3,13 @@
   "internetnl": {
     "web": {
       "score": 93,
-      "report": "https://batch.internet.nl/site/countermail.com/23618935/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/countermail.com/23850618/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     },
     "mail": {
       "score": 78,
-      "report": "https://batch.internet.nl/mail/countermail.com/23480882/",
-      "tested_at": "2026-12-17T11:40:29.897Z"
+      "report": "https://batch.internet.nl/mail/countermail.com/23653987/",
+      "tested_at": "2026-12-24T12:18:44.800Z"
     }
   },
   "mail": {
@@ -33,7 +33,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-23T11:32:55.506Z",
+    "tested_at": "2026-12-24T11:35:33.574Z",
     "imap": {
       "host": "imap1.countermail.com",
       "port": 993,
@@ -77,9 +77,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=countermail.com",
-    "tested_at": "2026-12-12T19:44:15.600Z"
+    "tested_at": "2026-12-24T11:35:31.995Z"
   },
-  "scanned_at": "2026-12-23T11:32:56.762Z",
+  "scanned_at": "2026-12-24T11:35:35.212Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 6,

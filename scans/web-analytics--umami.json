@@ -9,8 +9,8 @@
   "internetnl": {
     "web": {
       "score": 75,
-      "report": "https://batch.internet.nl/site/umami.is/23618982/",
-      "tested_at": "2026-12-17T11:35:28.009Z"
+      "report": "https://batch.internet.nl/site/umami.is/23850645/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     }
   },
   "observatory": {
@@ -19,9 +19,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=umami.is",
-    "tested_at": "2026-12-11T20:58:48.790Z"
+    "tested_at": "2026-12-24T11:35:51.151Z"
   },
-  "scanned_at": "2026-12-20T10:23:35.849Z",
+  "scanned_at": "2026-12-24T11:35:51.652Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 6,

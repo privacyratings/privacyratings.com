@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 65,
-      "report": "https://batch.internet.nl/site/search.yahoo.com/23618933/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/search.yahoo.com/23850468/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=search.yahoo.com",
     "tested_at": "2026-12-16T00:27:29.076Z"
   },
-  "scanned_at": "2026-12-16T00:27:29.484Z",
+  "scanned_at": "2026-12-24T11:46:51.475Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 6,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=search.yahoo.com&hideResults=on",
-    "tested_at": "2026-12-09T18:03:21.273Z"
+    "tested_at": "2026-12-24T11:46:51.475Z"
   },
   "trackers": {
     "url": "https://search.yahoo.com",

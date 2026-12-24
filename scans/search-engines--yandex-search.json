@@ -2,9 +2,9 @@
   "domain": "yandex.com",
   "internetnl": {
     "web": {
-      "score": 75,
-      "report": "https://batch.internet.nl/site/yandex.com/23619347/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "score": 73,
+      "report": "https://batch.internet.nl/site/yandex.com/23850845/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=yandex.com",
     "tested_at": "2026-12-16T00:27:16.076Z"
   },
-  "scanned_at": "2026-12-16T00:27:29.517Z",
+  "scanned_at": "2026-12-24T11:54:34.163Z",
   "ssllabs": {
-    "grade": "A+",
+    "grade": "B",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=yandex.com&hideResults=on",
-    "tested_at": "2026-12-09T18:03:21.703Z"
+    "tested_at": "2026-12-24T11:54:34.163Z"
   },
   "trackers": {
     "url": "https://yandex.com",

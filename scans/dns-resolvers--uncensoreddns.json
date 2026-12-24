@@ -2,9 +2,9 @@
   "domain": "blog.uncensoreddns.org",
   "internetnl": {
     "web": {
-      "score": 61,
-      "report": "https://batch.internet.nl/site/blog.uncensoreddns.org/23619008/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "score": 100,
+      "report": "https://batch.internet.nl/site/blog.uncensoreddns.org/23850707/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     }
   },
   "observatory": {
@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=blog.uncensoreddns.org",
     "tested_at": "2026-12-19T10:06:38.265Z"
   },
-  "scanned_at": "2026-12-19T10:06:40.949Z",
+  "scanned_at": "2026-12-24T11:52:44.989Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

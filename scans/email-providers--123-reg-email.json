@@ -3,13 +3,13 @@
   "internetnl": {
     "web": {
       "score": 75,
-      "report": "https://batch.internet.nl/site/www.123-reg.co.uk/23619306/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/www.123-reg.co.uk/23851140/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     },
     "mail": {
       "score": 66,
-      "report": "https://batch.internet.nl/mail/123-reg.co.uk/23480872/",
-      "tested_at": "2026-12-17T11:40:29.897Z"
+      "report": "https://batch.internet.nl/mail/123-reg.co.uk/23653965/",
+      "tested_at": "2026-12-24T12:18:44.800Z"
     }
   },
   "mail": {
@@ -33,7 +33,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-23T11:32:54.200Z",
+    "tested_at": "2026-12-24T11:35:32.397Z",
     "imap": {
       "host": "imap.secureserver.net",
       "port": 993,
@@ -86,9 +86,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.123-reg.co.uk",
-    "tested_at": "2026-12-12T19:44:13.942Z"
+    "tested_at": "2026-12-24T11:35:30.858Z"
   },
-  "scanned_at": "2026-12-23T11:32:55.302Z",
+  "scanned_at": "2026-12-24T11:35:37.370Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

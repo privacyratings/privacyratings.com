@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 78,
-      "report": "https://batch.internet.nl/site/app.roomsketcher.com/23619338/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/app.roomsketcher.com/23850492/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.roomsketcher.com",
-    "tested_at": "2026-12-11T20:58:52.132Z"
+    "tested_at": "2026-12-24T11:36:03.593Z"
   },
-  "scanned_at": "2026-12-21T12:24:44.999Z",
+  "scanned_at": "2026-12-24T11:36:04.847Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 12,

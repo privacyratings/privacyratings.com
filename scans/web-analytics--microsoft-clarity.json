@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 59,
-      "report": "https://batch.internet.nl/site/clarity.microsoft.com/23618990/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/clarity.microsoft.com/23850776/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=clarity.microsoft.com",
-    "tested_at": "2026-12-11T20:58:42.002Z"
+    "tested_at": "2026-12-24T11:35:42.906Z"
   },
-  "scanned_at": "2026-12-20T10:24:04.412Z",
+  "scanned_at": "2026-12-24T11:35:43.262Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

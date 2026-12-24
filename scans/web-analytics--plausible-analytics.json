@@ -9,8 +9,8 @@
   "internetnl": {
     "web": {
       "score": 75,
-      "report": "https://batch.internet.nl/site/plausible.io/23619121/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/plausible.io/23850837/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     }
   },
   "observatory": {
@@ -19,9 +19,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=plausible.io",
-    "tested_at": "2026-12-11T20:58:44.693Z"
+    "tested_at": "2026-12-24T11:35:45.809Z"
   },
-  "scanned_at": "2026-12-18T10:49:58.170Z",
+  "scanned_at": "2026-12-24T11:35:46.159Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

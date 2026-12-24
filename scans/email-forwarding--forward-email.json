@@ -9,13 +9,13 @@
   "internetnl": {
     "web": {
       "score": 100,
-      "report": "https://batch.internet.nl/site/forwardemail.net/23619470/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/forwardemail.net/23850902/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     },
     "mail": {
-      "score": 92,
-      "report": "https://batch.internet.nl/mail/forwardemail.net/23480804/",
-      "tested_at": "2026-12-17T11:40:29.897Z"
+      "score": 100,
+      "report": "https://batch.internet.nl/mail/forwardemail.net/23653964/",
+      "tested_at": "2026-12-24T12:18:44.800Z"
     }
   },
   "mail": {

@@ -9,13 +9,13 @@
   "internetnl": {
     "web": {
       "score": 81,
-      "report": "https://batch.internet.nl/site/simplelogin.io/23618901/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/simplelogin.io/23850549/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     },
     "mail": {
       "score": 90,
-      "report": "https://batch.internet.nl/mail/simplelogin.io/23480809/",
-      "tested_at": "2026-12-17T11:40:29.897Z"
+      "report": "https://batch.internet.nl/mail/simplelogin.io/23653947/",
+      "tested_at": "2026-12-24T12:18:44.800Z"
     }
   },
   "mail": {

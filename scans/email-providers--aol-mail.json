@@ -3,13 +3,13 @@
   "internetnl": {
     "web": {
       "score": 64,
-      "report": "https://batch.internet.nl/site/mail.aol.com/23619366/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/mail.aol.com/23851044/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     },
     "mail": {
-      "score": 48,
-      "report": "https://batch.internet.nl/mail/aol.com/23480906/",
-      "tested_at": "2026-12-17T11:40:29.897Z"
+      "score": 33,
+      "report": "https://batch.internet.nl/mail/aol.com/23653920/",
+      "tested_at": "2026-12-24T12:18:44.800Z"
     }
   },
   "mail": {
@@ -33,7 +33,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-23T11:32:54.053Z",
+    "tested_at": "2026-12-24T11:35:32.288Z",
     "imap": {
       "host": "imap.aol.com",
       "port": 993,
@@ -97,9 +97,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mail.aol.com",
-    "tested_at": "2026-12-12T19:44:13.964Z"
+    "tested_at": "2026-12-24T11:35:30.756Z"
   },
-  "scanned_at": "2026-12-23T11:32:55.043Z",
+  "scanned_at": "2026-12-24T11:35:33.519Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,

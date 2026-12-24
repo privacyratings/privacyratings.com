@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 66,
-      "report": "https://batch.internet.nl/site/ironvest.com/23619234/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/ironvest.com/23851162/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=ironvest.com",
-    "tested_at": "2026-12-12T19:44:21.578Z"
+    "tested_at": "2026-12-24T11:36:06.202Z"
   },
-  "scanned_at": "2026-12-20T10:28:42.529Z",
+  "scanned_at": "2026-12-24T11:36:07.065Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

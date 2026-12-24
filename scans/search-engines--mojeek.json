@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 59,
-      "report": "https://batch.internet.nl/site/mojeek.com/23619218/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/mojeek.com/23851004/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mojeek.com",
     "tested_at": "2026-12-16T00:27:23.091Z"
   },
-  "scanned_at": "2026-12-16T00:27:24.937Z",
+  "scanned_at": "2026-12-24T11:40:40.993Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=mojeek.com&hideResults=on",
-    "tested_at": "2026-12-09T18:01:00.465Z"
+    "tested_at": "2026-12-24T11:40:40.993Z"
   },
   "trackers": {
     "url": "https://www.mojeek.com",

@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 86,
-      "report": "https://batch.internet.nl/site/www.startpage.com/23619342/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/www.startpage.com/23850529/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.startpage.com",
     "tested_at": "2026-12-16T00:27:26.172Z"
   },
-  "scanned_at": "2026-12-16T00:27:26.387Z",
+  "scanned_at": "2026-12-24T11:39:34.237Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.startpage.com&hideResults=on",
-    "tested_at": "2026-12-09T18:03:12.987Z"
+    "tested_at": "2026-12-24T11:39:34.237Z"
   },
   "trackers": {
     "url": "https://www.startpage.com",

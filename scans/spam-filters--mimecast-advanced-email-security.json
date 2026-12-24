@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 40,
-      "report": "https://batch.internet.nl/site/login.mimecast.com/23619339/",
-      "tested_at": "2026-12-17T11:35:28.010Z"
+      "report": "https://batch.internet.nl/site/login.mimecast.com/23850534/",
+      "tested_at": "2026-12-24T12:23:46.552Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=login.mimecast.com",
     "tested_at": "2026-12-14T20:59:26.130Z"
   },
-  "scanned_at": "2026-12-14T20:59:35.759Z",
+  "scanned_at": "2026-12-24T11:35:31.807Z",
   "ssllabs": {
-    "grade": "A-",
+    "grade": "A+",
     "endpoints": 12,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=login.mimecast.com&hideResults=on",
-    "tested_at": "2026-12-10T19:46:34.045Z"
+    "tested_at": "2026-12-24T11:35:31.807Z"
   },
   "trackers": {
     "url": "https://www.mimecast.com/products/email-security/",
