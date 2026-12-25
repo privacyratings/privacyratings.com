@@ -3,12 +3,12 @@
     "repo": "slackhq/nebula",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-11-15T11:59:11.388Z"
+    "checked_at": "2026-12-25T08:55:59.497Z"
   },
-  "scanned_at": "2026-11-15T11:59:11.388Z",
+  "scanned_at": "2026-12-25T08:56:55.326Z",
   "trackers": {
     "url": "https://github.com/slackhq/nebula",
     "skipped": "The website is a code host or app store page, not a site run by the project.",
-    "tested_at": "2026-11-03T01:40:00.125Z"
+    "tested_at": "2026-12-25T08:56:55.326Z"
   }
 }

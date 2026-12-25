@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.cloudns.net",
-    "tested_at": "2026-12-19T10:06:40.327Z"
+    "tested_at": "2026-12-25T09:03:47.884Z"
   },
-  "scanned_at": "2026-12-19T10:06:41.894Z",
+  "scanned_at": "2026-12-25T10:53:19.396Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 8,
@@ -26,12 +26,12 @@
     "url": "https://www.cloudns.net",
     "found": [
       {
-        "name": "Google Analytics",
-        "host": "inline code"
-      },
-      {
         "name": "Google Tag Manager",
         "host": "www.googletagmanager.com"
+      },
+      {
+        "name": "Microsoft Clarity",
+        "host": "www.clarity.ms"
       },
       {
         "name": "Trustpilot",
@@ -39,6 +39,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:50.542Z"
+    "tested_at": "2026-12-25T08:56:40.787Z"
   }
 }

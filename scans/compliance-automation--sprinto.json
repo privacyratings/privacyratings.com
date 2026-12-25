@@ -13,17 +13,17 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.sprinto.com",
-    "tested_at": "2026-12-17T11:00:08.378Z"
+    "tested_at": "2026-12-25T08:57:13.782Z"
   },
-  "scanned_at": "2026-12-17T11:00:08.966Z",
+  "scanned_at": "2026-12-25T10:12:43.729Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=app.sprinto.com&hideResults=on",
-    "tested_at": "2026-12-10T20:04:54.724Z"
+    "tested_at": "2026-12-25T10:12:43.729Z"
   },
   "trackers": {
     "error": "HTTP 403",
-    "tested_at": "2026-11-03T01:39:33.907Z"
+    "tested_at": "2026-12-25T08:56:20.387Z"
   }
 }

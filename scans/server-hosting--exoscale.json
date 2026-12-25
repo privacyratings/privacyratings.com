@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=portal.exoscale.com",
-    "tested_at": "2026-12-20T10:12:02.869Z"
+    "tested_at": "2026-12-25T09:03:57.944Z"
   },
-  "scanned_at": "2026-12-20T10:24:51.462Z",
+  "scanned_at": "2026-12-25T11:02:20.183Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
@@ -25,6 +25,6 @@
   "trackers": {
     "url": "https://www.exoscale.com",
     "found": [],
-    "tested_at": "2026-11-03T01:39:53.150Z"
+    "tested_at": "2026-12-25T08:56:44.506Z"
   }
 }

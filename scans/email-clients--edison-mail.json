@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-11-03T01:39:02.793Z",
+  "scanned_at": "2026-12-25T08:55:44.515Z",
   "trackers": {
     "url": "https://www.edisonmail.com",
     "found": [
@@ -24,6 +24,6 @@
         "host": "inline code"
       }
     ],
-    "tested_at": "2026-11-03T01:39:02.793Z"
+    "tested_at": "2026-12-25T08:55:44.515Z"
   }
 }

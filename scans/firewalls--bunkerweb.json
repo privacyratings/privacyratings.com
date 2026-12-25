@@ -3,9 +3,9 @@
     "repo": "bunkerity/bunkerweb",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-24T11:35:31.417Z"
+    "checked_at": "2026-12-25T08:55:56.744Z"
   },
-  "scanned_at": "2026-12-24T11:35:31.417Z",
+  "scanned_at": "2026-12-25T08:56:52.170Z",
   "trackers": {
     "url": "https://www.bunkerweb.io",
     "found": [
@@ -15,6 +15,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:57.471Z"
+    "tested_at": "2026-12-25T08:56:52.170Z"
   }
 }

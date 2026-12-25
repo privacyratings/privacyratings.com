@@ -13,18 +13,18 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=one.one.one.one",
-    "tested_at": "2026-12-19T10:06:24.230Z"
+    "tested_at": "2026-12-25T09:03:38.179Z"
   },
-  "scanned_at": "2026-12-19T10:06:24.451Z",
+  "scanned_at": "2026-12-25T10:44:44.594Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=one.one.one.one&hideResults=on",
-    "tested_at": "2026-12-12T19:57:37.309Z"
+    "tested_at": "2026-12-25T10:44:44.594Z"
   },
   "trackers": {
     "url": "https://one.one.one.one",
     "found": [],
-    "tested_at": "2026-11-03T01:39:47.418Z"
+    "tested_at": "2026-12-25T08:56:37.905Z"
   }
 }

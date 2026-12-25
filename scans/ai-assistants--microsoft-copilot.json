@@ -13,14 +13,14 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=copilot.microsoft.com",
-    "tested_at": "2026-12-23T11:32:57.913Z"
+    "tested_at": "2026-12-25T09:10:21.615Z"
   },
-  "scanned_at": "2026-12-23T11:32:58.363Z",
+  "scanned_at": "2026-12-25T11:43:35.179Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=copilot.microsoft.com&hideResults=on",
-    "tested_at": "2026-12-16T15:32:38.507Z"
+    "tested_at": "2026-12-25T11:43:35.178Z"
   },
   "trackers": {
     "url": "https://copilot.com/?fromcode=cmmlf487uwy&sessionId=0c518d9d-e18a-4f62-8e48-af3bf34d1bb1&",

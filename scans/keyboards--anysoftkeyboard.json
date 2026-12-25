@@ -3,12 +3,12 @@
     "repo": "AnySoftKeyboard/AnySoftKeyboard",
     "license": "Apache-2.0",
     "archived": false,
-    "checked_at": "2026-11-16T12:50:05.524Z"
+    "checked_at": "2026-12-25T08:56:01.486Z"
   },
-  "scanned_at": "2026-11-16T12:50:05.524Z",
+  "scanned_at": "2026-12-25T08:56:58.543Z",
   "trackers": {
     "url": "https://anysoftkeyboard.github.io",
     "found": [],
-    "tested_at": "2026-11-03T01:40:03.342Z"
+    "tested_at": "2026-12-25T08:56:58.543Z"
   }
 }

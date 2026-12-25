@@ -13,14 +13,14 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=bitly.com",
-    "tested_at": "2026-12-24T11:35:51.770Z"
+    "tested_at": "2026-12-25T09:10:40.904Z"
   },
-  "scanned_at": "2026-12-24T11:35:52.166Z",
+  "scanned_at": "2026-12-25T12:02:41.456Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=bitly.com&hideResults=on",
-    "tested_at": "2026-12-18T10:52:59.107Z"
+    "tested_at": "2026-12-25T12:02:41.456Z"
   },
   "trackers": {
     "url": "https://bitly.com",

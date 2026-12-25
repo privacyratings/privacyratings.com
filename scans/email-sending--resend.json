@@ -13,14 +13,14 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=resend.com",
-    "tested_at": "2026-12-16T00:27:19.040Z"
+    "tested_at": "2026-12-25T08:56:14.868Z"
   },
-  "scanned_at": "2026-12-23T11:40:56.895Z",
+  "scanned_at": "2026-12-25T09:35:42.770Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=resend.com&hideResults=on",
-    "tested_at": "2026-12-23T11:40:56.895Z"
+    "tested_at": "2026-12-25T09:35:42.770Z"
   },
   "trackers": {
     "url": "https://resend.com",
@@ -30,6 +30,6 @@
         "host": "us.i.posthog.com"
       }
     ],
-    "tested_at": "2026-10-01T07:02:23.992Z"
+    "tested_at": "2026-12-25T08:55:52.742Z"
   }
 }

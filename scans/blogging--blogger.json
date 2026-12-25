@@ -13,14 +13,14 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.blogger.com",
-    "tested_at": "2026-12-12T19:44:35.074Z"
+    "tested_at": "2026-12-25T09:10:50.771Z"
   },
-  "scanned_at": "2026-12-18T10:52:29.023Z",
+  "scanned_at": "2026-12-25T12:08:43.914Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.blogger.com&hideResults=on",
-    "tested_at": "2026-12-18T10:52:29.023Z"
+    "tested_at": "2026-12-25T12:08:43.914Z"
   },
   "trackers": {
     "url": "https://www.blogger.com/about/?bpli=1",

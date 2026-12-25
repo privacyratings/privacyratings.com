@@ -3,12 +3,12 @@
     "repo": "confirmedcode/Lockdown-iOS",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-24T11:35:31.416Z"
+    "checked_at": "2026-12-25T08:55:56.917Z"
   },
-  "scanned_at": "2026-12-24T11:35:31.416Z",
+  "scanned_at": "2026-12-25T08:56:51.288Z",
   "trackers": {
     "url": "https://lockdownprivacy.com",
     "found": [],
-    "tested_at": "2026-11-03T01:39:56.502Z"
+    "tested_at": "2026-12-25T08:56:51.288Z"
   }
 }

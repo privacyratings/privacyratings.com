@@ -13,14 +13,14 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=ironvest.com",
-    "tested_at": "2026-12-24T11:36:06.202Z"
+    "tested_at": "2026-12-25T09:10:46.007Z"
   },
-  "scanned_at": "2026-12-24T11:36:07.065Z",
+  "scanned_at": "2026-12-25T12:10:15.851Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=ironvest.com&hideResults=on",
-    "tested_at": "2026-12-20T10:28:42.529Z"
+    "tested_at": "2026-12-25T12:10:15.851Z"
   },
   "trackers": {
     "url": "https://ironvest.com",

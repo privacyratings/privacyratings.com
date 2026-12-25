@@ -13,14 +13,14 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=cloud.magicplan.app",
-    "tested_at": "2026-12-24T11:35:58.551Z"
+    "tested_at": "2026-12-25T09:10:42.823Z"
   },
-  "scanned_at": "2026-12-24T11:35:59.948Z",
+  "scanned_at": "2026-12-25T12:02:21.578Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 3,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=cloud.magicplan.app&hideResults=on",
-    "tested_at": "2026-12-23T11:53:54.258Z"
+    "tested_at": "2026-12-25T12:02:21.578Z"
   },
   "trackers": {
     "url": "https://magicplan.app",
@@ -41,8 +41,12 @@
       {
         "name": "HubSpot",
         "host": "js.hs-scripts.com"
+      },
+      {
+        "name": "Segment",
+        "host": "inline code"
       }
     ],
-    "tested_at": "2026-10-01T07:02:34.342Z"
+    "tested_at": "2026-12-25T08:57:10.838Z"
   }
 }

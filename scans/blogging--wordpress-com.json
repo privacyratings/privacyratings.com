@@ -4,7 +4,7 @@
     "repo": "Automattic/wp-calypso",
     "license": "GPL-2.0",
     "archived": false,
-    "checked_at": "2026-12-09T17:58:00.024Z"
+    "checked_at": "2026-12-25T08:56:40.523Z"
   },
   "internetnl": {
     "web": {
@@ -19,14 +19,14 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=wordpress.com",
-    "tested_at": "2026-12-12T19:44:43.632Z"
+    "tested_at": "2026-12-25T09:10:52.485Z"
   },
-  "scanned_at": "2026-12-18T10:55:13.902Z",
+  "scanned_at": "2026-12-25T12:14:21.726Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=wordpress.com&hideResults=on",
-    "tested_at": "2026-12-18T10:55:13.902Z"
+    "tested_at": "2026-12-25T12:14:21.725Z"
   },
   "trackers": {
     "url": "https://wordpress.com",

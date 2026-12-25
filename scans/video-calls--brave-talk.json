@@ -3,12 +3,12 @@
     "repo": "brave/brave-talk",
     "license": "MPL-2.0",
     "archived": false,
-    "checked_at": "2026-12-22T11:41:53.378Z"
+    "checked_at": "2026-12-25T08:55:53.112Z"
   },
-  "scanned_at": "2026-12-22T11:41:53.378Z",
+  "scanned_at": "2026-12-25T08:56:27.824Z",
   "trackers": {
     "url": "https://talk.brave.com",
     "found": [],
-    "tested_at": "2026-11-03T01:39:42.390Z"
+    "tested_at": "2026-12-25T08:56:27.824Z"
   }
 }

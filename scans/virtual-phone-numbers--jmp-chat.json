@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=jmp.chat",
-    "tested_at": "2026-12-18T10:36:43.329Z"
+    "tested_at": "2026-12-25T08:57:24.709Z"
   },
-  "scanned_at": "2026-12-18T10:36:46.007Z",
+  "scanned_at": "2026-12-25T10:29:49.191Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
@@ -25,6 +25,6 @@
   "trackers": {
     "url": "https://jmp.chat",
     "found": [],
-    "tested_at": "2026-11-03T01:39:44.282Z"
+    "tested_at": "2026-12-25T08:56:31.550Z"
   }
 }

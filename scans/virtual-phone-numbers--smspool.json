@@ -13,17 +13,17 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.smspool.net",
-    "tested_at": "2026-12-18T10:36:48.711Z"
+    "tested_at": "2026-12-25T08:57:27.629Z"
   },
-  "scanned_at": "2026-12-20T10:19:03.759Z",
+  "scanned_at": "2026-12-25T10:33:13.082Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.smspool.net&hideResults=on",
-    "tested_at": "2026-12-20T10:19:03.759Z"
+    "tested_at": "2026-12-25T10:33:13.082Z"
   },
   "trackers": {
     "error": "HTTP 403",
-    "tested_at": "2026-11-03T01:39:44.948Z"
+    "tested_at": "2026-12-25T08:56:32.909Z"
   }
 }

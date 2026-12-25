@@ -3,12 +3,12 @@
     "repo": "secureblue/secureblue",
     "license": "Apache-2.0",
     "archived": false,
-    "checked_at": "2026-11-17T13:31:39.026Z"
+    "checked_at": "2026-12-25T08:56:02.025Z"
   },
-  "scanned_at": "2026-11-17T13:31:39.026Z",
+  "scanned_at": "2026-12-25T08:57:00.469Z",
   "trackers": {
     "url": "https://secureblue.dev",
     "found": [],
-    "tested_at": "2026-11-03T01:40:05.140Z"
+    "tested_at": "2026-12-25T08:57:00.469Z"
   }
 }

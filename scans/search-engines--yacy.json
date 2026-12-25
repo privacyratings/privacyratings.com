@@ -3,12 +3,12 @@
     "repo": "yacy/yacy_search_server",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-17T10:59:56.276Z"
+    "checked_at": "2026-12-25T08:55:44.010Z"
   },
-  "scanned_at": "2026-12-17T10:59:56.276Z",
+  "scanned_at": "2026-12-25T08:56:02.299Z",
   "trackers": {
     "url": "https://yacy.net",
     "found": [],
-    "tested_at": "2026-11-03T01:39:14.950Z"
+    "tested_at": "2026-12-25T08:56:02.299Z"
   }
 }

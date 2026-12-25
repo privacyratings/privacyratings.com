@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-11-03T01:40:00.827Z",
+  "scanned_at": "2026-12-25T08:56:56.412Z",
   "trackers": {
     "url": "https://remmina.org",
     "found": [
@@ -9,6 +9,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-11-03T01:40:00.827Z"
+    "tested_at": "2026-12-25T08:56:56.412Z"
   }
 }

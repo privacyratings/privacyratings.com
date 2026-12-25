@@ -3,12 +3,13 @@
     "repo": "the-djmaze/snappymail",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-13T19:10:14.614Z"
+    "checked_at": "2026-12-25T08:55:38.343Z"
   },
-  "scanned_at": "2026-12-13T19:10:14.614Z",
+  "scanned_at": "2026-12-25T08:56:15.794Z",
   "trackers": {
     "url": "https://snappymail.eu",
     "found": [],
-    "tested_at": "2026-10-01T10:59:35.273Z"
+    "tested_at": "2026-10-01T10:59:35.273Z",
+    "last_error": "The operation was aborted"
   }
 }

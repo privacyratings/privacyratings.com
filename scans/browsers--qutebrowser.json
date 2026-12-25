@@ -3,12 +3,12 @@
     "repo": "qutebrowser/qutebrowser",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-16T00:27:17.266Z"
+    "checked_at": "2026-12-25T08:55:41.169Z"
   },
-  "scanned_at": "2026-12-16T00:27:17.266Z",
+  "scanned_at": "2026-12-25T08:55:55.987Z",
   "trackers": {
     "url": "https://qutebrowser.org",
     "found": [],
-    "tested_at": "2026-10-01T07:02:39.385Z"
+    "tested_at": "2026-12-25T08:55:55.987Z"
   }
 }

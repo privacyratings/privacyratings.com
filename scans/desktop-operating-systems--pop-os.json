@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-24T11:35:32.712Z",
+  "scanned_at": "2026-12-25T08:57:00.801Z",
   "trackers": {
     "url": "https://system76.com/pop",
     "found": [
@@ -26,6 +26,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-11-03T01:40:05.420Z"
+    "tested_at": "2026-12-25T08:57:00.801Z"
   }
 }

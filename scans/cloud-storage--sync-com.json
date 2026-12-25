@@ -13,14 +13,14 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=cp.sync.com",
-    "tested_at": "2026-12-23T11:33:25.788Z"
+    "tested_at": "2026-12-25T09:10:32.236Z"
   },
-  "scanned_at": "2026-12-23T11:33:26.252Z",
+  "scanned_at": "2026-12-25T11:57:13.091Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=cp.sync.com&hideResults=on",
-    "tested_at": "2026-12-19T10:17:44.070Z"
+    "tested_at": "2026-12-25T11:57:13.091Z"
   },
   "trackers": {
     "url": "https://www.sync.com",

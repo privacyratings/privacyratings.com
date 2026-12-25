@@ -3,9 +3,9 @@
     "repo": "bottlepy/bottle",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-12-01T22:44:35.143Z"
+    "checked_at": "2026-12-25T08:56:27.083Z"
   },
-  "scanned_at": "2026-12-01T22:44:35.143Z",
+  "scanned_at": "2026-12-25T08:56:27.083Z",
   "trackers": {
     "url": "https://bottlepy.org/docs/dev/",
     "found": [],

@@ -13,18 +13,18 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.radicallyopensecurity.com",
-    "tested_at": "2026-12-17T11:00:01.171Z"
+    "tested_at": "2026-12-25T08:57:08.365Z"
   },
-  "scanned_at": "2026-12-17T11:00:03.330Z",
+  "scanned_at": "2026-12-25T10:08:53.331Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.radicallyopensecurity.com&hideResults=on",
-    "tested_at": "2026-12-12T19:47:10.657Z"
+    "tested_at": "2026-12-25T10:08:53.331Z"
   },
   "trackers": {
     "url": "https://www.radicallyopensecurity.com",
     "found": [],
-    "tested_at": "2026-11-03T01:39:33.031Z"
+    "tested_at": "2026-12-25T08:56:19.725Z"
   }
 }

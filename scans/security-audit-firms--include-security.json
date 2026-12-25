@@ -13,14 +13,14 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=includesecurity.com",
-    "tested_at": "2026-12-17T10:59:56.025Z"
+    "tested_at": "2026-12-25T08:57:06.240Z"
   },
-  "scanned_at": "2026-12-17T10:59:57.445Z",
+  "scanned_at": "2026-12-25T10:05:15.724Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=includesecurity.com&hideResults=on",
-    "tested_at": "2026-12-11T21:02:42.593Z"
+    "tested_at": "2026-12-25T10:05:15.724Z"
   },
   "trackers": {
     "url": "https://includesecurity.com",
@@ -30,6 +30,6 @@
         "host": "stats.wp.com"
       }
     ],
-    "tested_at": "2026-11-03T01:39:31.874Z"
+    "tested_at": "2026-12-25T08:56:18.751Z"
   }
 }

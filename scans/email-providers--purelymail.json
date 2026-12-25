@@ -45,7 +45,7 @@
         }
       }
     },
-    "tested_at": "2026-12-24T11:36:22.848Z",
+    "tested_at": "2026-12-25T08:56:20.020Z",
     "imap": {
       "host": "imap.purelymail.com",
       "port": 993,
@@ -106,18 +106,18 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=purelymail.com",
-    "tested_at": "2026-12-13T19:10:19.303Z"
+    "tested_at": "2026-12-25T08:55:48.131Z"
   },
-  "scanned_at": "2026-12-24T11:36:23.737Z",
+  "scanned_at": "2026-12-25T09:09:38.596Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=purelymail.com&hideResults=on",
-    "tested_at": "2026-12-19T10:08:56.454Z"
+    "tested_at": "2026-12-25T09:09:38.596Z"
   },
   "trackers": {
     "url": "https://purelymail.com",
     "found": [],
-    "tested_at": "2026-11-03T01:38:59.064Z"
+    "tested_at": "2026-12-25T08:55:41.350Z"
   }
 }

@@ -3,12 +3,12 @@
     "repo": "claustromaniac/poop",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-16T15:26:27.507Z"
+    "checked_at": "2026-12-25T08:55:43.072Z"
   },
-  "scanned_at": "2026-12-16T15:26:27.507Z",
+  "scanned_at": "2026-12-25T08:56:00.052Z",
   "trackers": {
     "url": "https://claustromaniac.github.io/poop/",
     "found": [],
-    "tested_at": "2026-11-03T01:39:13.167Z"
+    "tested_at": "2026-12-25T08:56:00.052Z"
   }
 }

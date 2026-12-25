@@ -3,9 +3,9 @@
     "repo": "BelledonneCommunications/linphone-desktop",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-22T11:41:54.277Z"
+    "checked_at": "2026-12-25T08:55:53.955Z"
   },
-  "scanned_at": "2026-12-22T11:41:54.277Z",
+  "scanned_at": "2026-12-25T08:56:30.941Z",
   "trackers": {
     "url": "https://www.linphone.org",
     "found": [
@@ -25,6 +25,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:44.218Z"
+    "tested_at": "2026-12-25T08:56:30.941Z"
   }
 }

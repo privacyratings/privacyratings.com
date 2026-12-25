@@ -3,9 +3,9 @@
     "repo": "nextcloud/spreed",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-21T11:54:32.922Z"
+    "checked_at": "2026-12-25T08:55:52.662Z"
   },
-  "scanned_at": "2026-12-21T11:54:32.922Z",
+  "scanned_at": "2026-12-25T08:56:56.759Z",
   "trackers": {
     "url": "https://nextcloud.com/talk/",
     "found": [
@@ -16,6 +16,7 @@
         "analytics": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:42.313Z"
+    "tested_at": "2026-11-03T01:39:42.313Z",
+    "last_error": "The operation was aborted"
   }
 }

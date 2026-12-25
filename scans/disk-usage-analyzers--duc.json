@@ -3,12 +3,12 @@
     "repo": "zevv/duc",
     "license": "LGPL-3.0",
     "archived": false,
-    "checked_at": "2026-11-17T13:31:40.086Z"
+    "checked_at": "2026-12-25T08:56:03.106Z"
   },
-  "scanned_at": "2026-11-17T13:31:40.086Z",
+  "scanned_at": "2026-12-25T08:57:03.011Z",
   "trackers": {
     "url": "https://duc.zevv.nl",
     "found": [],
-    "tested_at": "2026-10-01T07:02:27.596Z"
+    "tested_at": "2026-12-25T08:57:03.011Z"
   }
 }

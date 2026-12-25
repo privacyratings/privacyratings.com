@@ -13,24 +13,18 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=surfshark.com",
-    "tested_at": "2026-12-19T10:06:20.437Z"
+    "tested_at": "2026-12-25T09:03:35.960Z"
   },
-  "scanned_at": "2026-12-19T10:06:21.212Z",
+  "scanned_at": "2026-12-25T10:41:42.045Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=surfshark.com&hideResults=on",
-    "tested_at": "2026-12-12T20:04:58.933Z"
+    "tested_at": "2026-12-25T10:41:42.045Z"
   },
   "trackers": {
     "url": "https://surfshark.com",
-    "found": [
-      {
-        "name": "Trustpilot",
-        "host": "www.trustpilot.com",
-        "soft": true
-      }
-    ],
-    "tested_at": "2026-11-03T01:39:46.994Z"
+    "found": [],
+    "tested_at": "2026-12-25T08:56:37.032Z"
   }
 }

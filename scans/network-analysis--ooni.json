@@ -3,12 +3,12 @@
     "repo": "ooni/probe-cli",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-11-16T12:50:03.368Z"
+    "checked_at": "2026-12-25T08:56:00.858Z"
   },
-  "scanned_at": "2026-11-16T12:50:03.368Z",
+  "scanned_at": "2026-12-25T08:56:57.051Z",
   "trackers": {
     "url": "https://ooni.org",
     "found": [],
-    "tested_at": "2026-11-03T01:40:01.739Z"
+    "tested_at": "2026-12-25T08:56:57.051Z"
   }
 }

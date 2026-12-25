@@ -3,12 +3,12 @@
     "repo": "Keruspe/GPaste",
     "license": "BSD-2-Clause",
     "archived": false,
-    "checked_at": "2026-11-18T13:08:23.330Z"
+    "checked_at": "2026-12-25T08:56:04.388Z"
   },
-  "scanned_at": "2026-11-18T13:08:23.330Z",
+  "scanned_at": "2026-12-25T08:57:03.931Z",
   "trackers": {
     "url": "https://github.com/Keruspe/GPaste",
     "skipped": "The website is a code host or app store page, not a site run by the project.",
-    "tested_at": "2026-11-03T01:40:06.674Z"
+    "tested_at": "2026-12-25T08:57:03.931Z"
   }
 }

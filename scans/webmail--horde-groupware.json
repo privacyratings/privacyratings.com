@@ -3,12 +3,12 @@
     "repo": "horde/imp",
     "license": "GPL-2.0",
     "archived": false,
-    "checked_at": "2026-12-13T19:10:14.347Z"
+    "checked_at": "2026-12-25T08:55:38.069Z"
   },
-  "scanned_at": "2026-12-13T19:10:14.347Z",
+  "scanned_at": "2026-12-25T08:55:46.017Z",
   "trackers": {
     "url": "https://www.horde.org/apps/webmail/",
     "found": [],
-    "tested_at": "2026-11-03T01:39:03.999Z"
+    "tested_at": "2026-12-25T08:55:46.017Z"
   }
 }

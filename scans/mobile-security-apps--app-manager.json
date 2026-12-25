@@ -3,12 +3,12 @@
     "repo": "MuntashirAkon/AppManager",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-20T10:11:48.474Z"
+    "checked_at": "2026-12-25T08:55:49.739Z"
   },
-  "scanned_at": "2026-12-20T10:11:48.474Z",
+  "scanned_at": "2026-12-25T08:56:21.025Z",
   "trackers": {
     "url": "https://muntashir.dev/AppManager/",
     "found": [],
-    "tested_at": "2026-11-03T01:39:34.837Z"
+    "tested_at": "2026-12-25T08:56:21.025Z"
   }
 }

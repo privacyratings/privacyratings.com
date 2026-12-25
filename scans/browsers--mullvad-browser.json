@@ -3,12 +3,12 @@
     "repo": "mullvad/mullvad-browser",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-16T00:27:17.243Z"
+    "checked_at": "2026-12-25T08:55:41.052Z"
   },
-  "scanned_at": "2026-12-16T00:27:17.243Z",
+  "scanned_at": "2026-12-25T08:55:54.779Z",
   "trackers": {
     "url": "https://mullvad.net/en/browser",
     "found": [],
-    "tested_at": "2026-11-03T01:39:09.395Z"
+    "tested_at": "2026-12-25T08:55:54.779Z"
   }
 }

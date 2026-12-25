@@ -13,18 +13,18 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=sparkpost.com",
-    "tested_at": "2026-12-16T00:27:20.209Z"
+    "tested_at": "2026-12-25T08:56:16.269Z"
   },
-  "scanned_at": "2026-12-23T11:46:03.673Z",
+  "scanned_at": "2026-12-25T09:41:33.197Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=sparkpost.com&hideResults=on",
-    "tested_at": "2026-12-23T11:46:03.673Z"
+    "tested_at": "2026-12-25T09:41:33.197Z"
   },
   "trackers": {
     "url": "https://bird.com/email-api",
     "found": [],
-    "tested_at": "2026-10-01T07:02:24.153Z"
+    "tested_at": "2026-12-25T08:55:53.071Z"
   }
 }

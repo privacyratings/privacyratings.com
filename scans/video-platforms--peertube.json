@@ -3,9 +3,9 @@
     "repo": "Chocobozzz/PeerTube",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-09T17:57:59.575Z"
+    "checked_at": "2026-12-25T08:56:40.203Z"
   },
-  "scanned_at": "2026-12-09T17:57:59.575Z",
+  "scanned_at": "2026-12-25T08:56:40.203Z",
   "trackers": {
     "url": "https://joinpeertube.org",
     "found": [],

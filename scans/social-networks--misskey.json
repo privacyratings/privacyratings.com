@@ -3,9 +3,9 @@
     "repo": "misskey-dev/misskey",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-09T17:57:59.104Z"
+    "checked_at": "2026-12-25T08:56:39.905Z"
   },
-  "scanned_at": "2026-12-24T11:35:32.747Z",
+  "scanned_at": "2026-12-25T08:57:11.159Z",
   "trackers": {
     "url": "https://misskey-hub.net",
     "found": [

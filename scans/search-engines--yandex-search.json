@@ -13,14 +13,14 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=yandex.com",
-    "tested_at": "2026-12-16T00:27:16.076Z"
+    "tested_at": "2026-12-25T08:56:31.181Z"
   },
-  "scanned_at": "2026-12-24T11:54:34.163Z",
+  "scanned_at": "2026-12-25T09:43:00.703Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=yandex.com&hideResults=on",
-    "tested_at": "2026-12-24T11:54:34.163Z"
+    "tested_at": "2026-12-25T09:43:00.703Z"
   },
   "trackers": {
     "url": "https://yandex.com",
@@ -34,6 +34,6 @@
         "host": "mc.yandex.ru"
       }
     ],
-    "tested_at": "2026-11-03T01:39:15.476Z"
+    "tested_at": "2026-12-25T08:56:03.058Z"
   }
 }

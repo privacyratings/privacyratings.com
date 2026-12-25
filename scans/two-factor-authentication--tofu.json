@@ -3,12 +3,12 @@
     "repo": "iKenndac/Tofu",
     "license": "ISC",
     "archived": false,
-    "checked_at": "2026-12-19T10:06:13.526Z"
+    "checked_at": "2026-12-25T08:55:47.346Z"
   },
-  "scanned_at": "2026-12-19T10:06:13.526Z",
+  "scanned_at": "2026-12-25T08:56:10.373Z",
   "trackers": {
     "url": "https://www.tofuauth.com",
     "found": [],
-    "tested_at": "2026-11-03T01:39:20.004Z"
+    "tested_at": "2026-12-25T08:56:10.373Z"
   }
 }

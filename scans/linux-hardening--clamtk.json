@@ -3,12 +3,12 @@
     "repo": "dave-theunsub/clamtk",
     "license": null,
     "archived": false,
-    "checked_at": "2026-11-18T13:08:23.641Z"
+    "checked_at": "2026-12-25T08:56:04.607Z"
   },
-  "scanned_at": "2026-11-18T13:08:23.641Z",
+  "scanned_at": "2026-12-25T08:57:04.264Z",
   "trackers": {
     "url": "https://gitlab.com/dave_m/clamtk/-/wikis/home",
     "skipped": "The website is a code host or app store page, not a site run by the project.",
-    "tested_at": "2026-11-03T01:40:06.925Z"
+    "tested_at": "2026-12-25T08:57:04.264Z"
   }
 }

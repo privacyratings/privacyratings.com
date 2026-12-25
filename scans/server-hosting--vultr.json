@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.vultr.com",
-    "tested_at": "2026-12-13T19:10:31.421Z"
+    "tested_at": "2026-12-25T09:04:02.721Z"
   },
-  "scanned_at": "2026-12-14T21:08:59.795Z",
+  "scanned_at": "2026-12-25T11:10:20.271Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,
@@ -24,6 +24,6 @@
   },
   "trackers": {
     "error": "HTTP 403",
-    "tested_at": "2026-11-03T01:39:53.944Z"
+    "tested_at": "2026-12-25T08:56:47.026Z"
   }
 }

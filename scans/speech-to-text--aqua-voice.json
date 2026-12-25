@@ -9,18 +9,18 @@
   },
   "observatory": {
     "grade": "C",
-    "score": 50,
-    "tests_passed": 9,
+    "score": 55,
+    "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=aquavoice.com",
-    "tested_at": "2026-12-22T11:42:09.859Z"
+    "tested_at": "2026-12-25T09:10:19.214Z"
   },
-  "scanned_at": "2026-12-22T11:42:10.468Z",
+  "scanned_at": "2026-12-25T11:38:12.324Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=aquavoice.com&hideResults=on",
-    "tested_at": "2026-12-16T15:31:43.724Z"
+    "tested_at": "2026-12-25T11:38:12.324Z"
   },
   "trackers": {
     "url": "https://aquavoice.com",
@@ -29,12 +29,8 @@
         "name": "Cookiebot",
         "host": "consent.cookiebot.com",
         "soft": true
-      },
-      {
-        "name": "Google Tag Manager",
-        "host": "www.googletagmanager.com"
       }
     ],
-    "tested_at": "2026-10-01T07:02:33.136Z"
+    "tested_at": "2026-12-25T08:57:09.156Z"
   }
 }

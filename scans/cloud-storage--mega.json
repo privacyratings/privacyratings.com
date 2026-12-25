@@ -4,7 +4,7 @@
     "repo": "meganz/android",
     "license": null,
     "archived": false,
-    "checked_at": "2026-11-25T14:29:15.176Z"
+    "checked_at": "2026-12-25T08:56:16.518Z"
   },
   "internetnl": {
     "web": {
@@ -19,14 +19,14 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mega.nz",
-    "tested_at": "2026-12-23T11:33:22.215Z"
+    "tested_at": "2026-12-25T09:10:28.981Z"
   },
-  "scanned_at": "2026-12-23T11:33:23.619Z",
+  "scanned_at": "2026-12-25T11:56:31.692Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=mega.nz&hideResults=on",
-    "tested_at": "2026-12-22T12:10:04.141Z"
+    "tested_at": "2026-12-25T11:56:31.692Z"
   },
   "trackers": {
     "url": "https://mega.io",

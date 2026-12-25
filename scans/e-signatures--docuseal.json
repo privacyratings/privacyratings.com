@@ -4,7 +4,7 @@
     "repo": "docusealco/docuseal",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-11-23T14:45:44.538Z"
+    "checked_at": "2026-12-25T08:56:13.752Z"
   },
   "internetnl": {
     "web": {
@@ -19,9 +19,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.docuseal.com",
-    "tested_at": "2026-12-22T11:41:55.194Z"
+    "tested_at": "2026-12-25T09:04:13.280Z"
   },
-  "scanned_at": "2026-12-22T11:41:55.663Z",
+  "scanned_at": "2026-12-25T11:26:15.066Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 12,

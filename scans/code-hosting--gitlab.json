@@ -13,14 +13,14 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=gitlab.com",
-    "tested_at": "2026-12-23T11:33:27.488Z"
+    "tested_at": "2026-12-25T09:10:35.326Z"
   },
-  "scanned_at": "2026-12-23T11:33:27.943Z",
+  "scanned_at": "2026-12-25T11:51:23.571Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=gitlab.com&hideResults=on",
-    "tested_at": "2026-12-17T11:06:58.347Z"
+    "tested_at": "2026-12-25T11:51:23.571Z"
   },
   "trackers": {
     "url": "https://about.gitlab.com/",

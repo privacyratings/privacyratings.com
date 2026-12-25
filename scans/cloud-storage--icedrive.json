@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=icedrive.net",
-    "tested_at": "2026-12-23T11:33:08.627Z"
+    "tested_at": "2026-12-25T09:10:25.027Z"
   },
-  "scanned_at": "2026-12-23T11:33:10.185Z",
+  "scanned_at": "2026-12-25T11:47:04.255Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,

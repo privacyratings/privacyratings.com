@@ -3,9 +3,9 @@
     "repo": "yesodweb/yesod",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-12-06T13:36:29.815Z"
+    "checked_at": "2026-12-25T08:56:34.185Z"
   },
-  "scanned_at": "2026-12-06T13:36:29.815Z",
+  "scanned_at": "2026-12-25T08:57:10.410Z",
   "trackers": {
     "url": "https://www.yesodweb.com",
     "found": [
@@ -21,6 +21,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-10-01T07:02:21.651Z"
+    "tested_at": "2026-12-25T08:57:10.410Z"
   }
 }

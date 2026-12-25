@@ -3,9 +3,9 @@
     "repo": "blueprint-freespeech/ricochet-refresh",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-21T11:54:32.007Z"
+    "checked_at": "2026-12-25T08:55:52.013Z"
   },
-  "scanned_at": "2026-12-21T11:54:32.007Z",
+  "scanned_at": "2026-12-25T08:56:25.931Z",
   "trackers": {
     "url": "https://www.ricochetrefresh.net",
     "found": [
@@ -15,6 +15,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:40.710Z"
+    "tested_at": "2026-12-25T08:56:25.931Z"
   }
 }

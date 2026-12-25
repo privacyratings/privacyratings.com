@@ -48,7 +48,7 @@
         }
       }
     },
-    "tested_at": "2026-12-23T11:33:32.954Z",
+    "tested_at": "2026-12-25T08:56:22.043Z",
     "imap": {
       "host": "mail.riseup.net",
       "port": 993,
@@ -104,18 +104,18 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=riseup.net",
-    "tested_at": "2026-12-13T19:10:20.092Z"
+    "tested_at": "2026-12-25T08:55:48.475Z"
   },
-  "scanned_at": "2026-12-23T11:33:34.419Z",
+  "scanned_at": "2026-12-25T09:07:07.268Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=riseup.net&hideResults=on",
-    "tested_at": "2026-12-21T11:54:34.057Z"
+    "tested_at": "2026-12-25T09:07:07.268Z"
   },
   "trackers": {
     "url": "https://riseup.net",
     "found": [],
-    "tested_at": "2026-11-03T01:38:59.882Z"
+    "tested_at": "2026-12-25T08:55:42.208Z"
   }
 }

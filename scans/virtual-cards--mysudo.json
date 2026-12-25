@@ -13,14 +13,14 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mysudo.com",
-    "tested_at": "2026-12-24T11:36:06.420Z"
+    "tested_at": "2026-12-25T09:10:46.117Z"
   },
-  "scanned_at": "2026-12-24T11:36:07.674Z",
+  "scanned_at": "2026-12-25T12:07:08.658Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=mysudo.com&hideResults=on",
-    "tested_at": "2026-12-19T10:22:43.684Z"
+    "tested_at": "2026-12-25T12:07:08.658Z"
   },
   "trackers": {
     "url": "https://mysudo.com",

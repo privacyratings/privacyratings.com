@@ -13,14 +13,14 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=dashboard.heimdalsecurity.com",
-    "tested_at": "2026-12-14T20:59:23.105Z"
+    "tested_at": "2026-12-25T08:56:01.226Z"
   },
-  "scanned_at": "2026-12-17T11:02:36.655Z",
+  "scanned_at": "2026-12-25T09:23:25.610Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=dashboard.heimdalsecurity.com&hideResults=on",
-    "tested_at": "2026-12-17T11:02:36.655Z"
+    "tested_at": "2026-12-25T09:23:25.610Z"
   },
   "trackers": {
     "url": "https://heimdalsecurity.com/enterprise-security/products/email-security",
@@ -44,6 +44,6 @@
         "host": "dev.visualwebsiteoptimizer.com"
       }
     ],
-    "tested_at": "2026-11-03T01:39:06.242Z"
+    "tested_at": "2026-12-25T08:55:48.179Z"
   }
 }

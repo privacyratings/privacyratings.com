@@ -1,8 +1,9 @@
 {
-  "scanned_at": "2026-11-03T01:40:06.560Z",
+  "scanned_at": "2026-12-25T08:57:03.922Z",
   "trackers": {
     "url": "https://userbase.kde.org/Plasma/Krunner",
     "found": [],
-    "tested_at": "2026-11-03T01:40:06.560Z"
+    "tested_at": "2026-11-03T01:40:06.560Z",
+    "last_error": "HTTP 403"
   }
 }

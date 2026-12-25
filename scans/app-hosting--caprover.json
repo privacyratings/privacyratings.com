@@ -3,9 +3,9 @@
     "repo": "caprover/caprover",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-23T11:32:54.194Z"
+    "checked_at": "2026-12-25T08:55:55.516Z"
   },
-  "scanned_at": "2026-12-23T11:32:54.194Z",
+  "scanned_at": "2026-12-25T08:56:47.067Z",
   "trackers": {
     "url": "https://caprover.com",
     "found": [
@@ -18,6 +18,6 @@
         "host": "www.googletagmanager.com"
       }
     ],
-    "tested_at": "2026-11-03T01:39:54.101Z"
+    "tested_at": "2026-12-25T08:56:47.066Z"
   }
 }

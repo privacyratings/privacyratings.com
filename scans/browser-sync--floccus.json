@@ -3,17 +3,12 @@
     "repo": "floccusaddon/floccus",
     "license": "MPL-2.0",
     "archived": false,
-    "checked_at": "2026-12-17T10:59:56.847Z"
+    "checked_at": "2026-12-25T08:55:44.150Z"
   },
-  "scanned_at": "2026-12-17T10:59:56.847Z",
+  "scanned_at": "2026-12-25T08:56:02.504Z",
   "trackers": {
     "url": "https://floccus.org",
     "found": [
-      {
-        "name": "Google Fonts",
-        "host": "fonts.googleapis.com",
-        "soft": true
-      },
       {
         "name": "Plausible",
         "host": "plausible.io",
@@ -21,6 +16,6 @@
         "analytics": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:14.682Z"
+    "tested_at": "2026-12-25T08:56:02.504Z"
   }
 }

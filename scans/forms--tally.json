@@ -13,14 +13,14 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=tally.so",
-    "tested_at": "2026-12-22T11:42:07.008Z"
+    "tested_at": "2026-12-25T09:10:17.760Z"
   },
-  "scanned_at": "2026-12-22T11:42:08.087Z",
+  "scanned_at": "2026-12-25T11:40:30.572Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 6,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=tally.so&hideResults=on",
-    "tested_at": "2026-12-16T00:49:58.575Z"
+    "tested_at": "2026-12-25T11:40:30.572Z"
   },
   "trackers": {
     "url": "https://tally.so",

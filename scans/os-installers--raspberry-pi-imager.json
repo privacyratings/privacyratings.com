@@ -3,11 +3,11 @@
     "repo": "raspberrypi/rpi-imager",
     "license": null,
     "archived": false,
-    "checked_at": "2026-11-17T13:31:39.680Z"
+    "checked_at": "2026-12-25T08:56:02.602Z"
   },
-  "scanned_at": "2026-11-17T13:31:39.680Z",
+  "scanned_at": "2026-12-25T08:57:01.521Z",
   "trackers": {
     "error": "HTTP 403",
-    "tested_at": "2026-11-03T01:40:05.643Z"
+    "tested_at": "2026-12-25T08:57:01.521Z"
   }
 }

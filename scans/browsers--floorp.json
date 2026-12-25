@@ -3,9 +3,9 @@
     "repo": "Floorp-Projects/Floorp",
     "license": "MPL-2.0",
     "archived": false,
-    "checked_at": "2026-12-16T00:27:16.938Z"
+    "checked_at": "2026-12-25T08:55:40.870Z"
   },
-  "scanned_at": "2026-12-16T00:27:16.938Z",
+  "scanned_at": "2026-12-25T08:55:53.408Z",
   "trackers": {
     "url": "https://floorp.app",
     "found": [
@@ -16,6 +16,6 @@
         "analytics": true
       }
     ],
-    "tested_at": "2026-10-01T07:02:37.357Z"
+    "tested_at": "2026-12-25T08:55:53.408Z"
   }
 }

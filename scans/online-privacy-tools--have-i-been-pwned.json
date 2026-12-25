@@ -13,14 +13,14 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=haveibeenpwned.com",
-    "tested_at": "2026-12-16T15:26:42.862Z"
+    "tested_at": "2026-12-25T08:56:58.935Z"
   },
-  "scanned_at": "2026-12-24T11:35:30.344Z",
+  "scanned_at": "2026-12-25T09:57:10.486Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=haveibeenpwned.com&hideResults=on",
-    "tested_at": "2026-12-10T19:50:14.462Z"
+    "tested_at": "2026-12-25T09:57:10.486Z"
   },
   "trackers": {
     "url": "https://haveibeenpwned.com",
@@ -32,6 +32,6 @@
         "analytics": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:30.313Z"
+    "tested_at": "2026-12-25T08:56:17.452Z"
   }
 }

@@ -3,9 +3,9 @@
     "repo": "cachethq/cachet",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-23T11:32:54.543Z"
+    "checked_at": "2026-12-25T08:55:55.915Z"
   },
-  "scanned_at": "2026-12-23T11:32:54.543Z",
+  "scanned_at": "2026-12-25T08:56:48.723Z",
   "trackers": {
     "url": "https://cachethq.io",
     "found": [
@@ -16,6 +16,6 @@
         "analytics": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:55.289Z"
+    "tested_at": "2026-12-25T08:56:48.723Z"
   }
 }

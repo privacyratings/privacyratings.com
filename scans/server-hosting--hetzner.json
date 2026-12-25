@@ -13,18 +13,18 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.hetzner.com",
-    "tested_at": "2026-12-20T10:12:03.636Z"
+    "tested_at": "2026-12-25T09:03:58.433Z"
   },
-  "scanned_at": "2026-12-20T10:12:05.305Z",
+  "scanned_at": "2026-12-25T11:02:29.907Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.hetzner.com&hideResults=on",
-    "tested_at": "2026-12-14T21:05:12.406Z"
+    "tested_at": "2026-12-25T11:02:29.907Z"
   },
   "trackers": {
     "url": "https://www.hetzner.com",
     "found": [],
-    "tested_at": "2026-11-03T01:39:52.867Z"
+    "tested_at": "2026-12-25T08:56:44.489Z"
   }
 }

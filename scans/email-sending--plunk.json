@@ -4,7 +4,7 @@
     "repo": "useplunk/plunk",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-16T00:27:16.248Z"
+    "checked_at": "2026-12-25T08:55:40.330Z"
   },
   "internetnl": {
     "web": {
@@ -19,18 +19,18 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=useplunk.com",
-    "tested_at": "2026-12-16T00:27:16.375Z"
+    "tested_at": "2026-12-25T08:56:11.776Z"
   },
-  "scanned_at": "2026-12-24T11:39:33.466Z",
+  "scanned_at": "2026-12-25T09:37:15.691Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=useplunk.com&hideResults=on",
-    "tested_at": "2026-12-24T11:39:33.466Z"
+    "tested_at": "2026-12-25T09:37:15.690Z"
   },
   "trackers": {
     "url": "https://www.useplunk.com",
     "found": [],
-    "tested_at": "2026-10-01T07:02:24.197Z"
+    "tested_at": "2026-12-25T08:55:52.989Z"
   }
 }

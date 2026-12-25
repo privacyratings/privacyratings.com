@@ -3,9 +3,9 @@
     "repo": "yuliskov/SmartTube",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-12-18T10:36:35.603Z"
+    "checked_at": "2026-12-25T08:55:45.392Z"
   },
-  "scanned_at": "2026-12-18T10:36:35.603Z",
+  "scanned_at": "2026-12-25T08:56:05.038Z",
   "trackers": {
     "url": "https://smarttubeapp.github.io",
     "found": [
@@ -15,6 +15,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:17.003Z"
+    "tested_at": "2026-12-25T08:56:05.038Z"
   }
 }

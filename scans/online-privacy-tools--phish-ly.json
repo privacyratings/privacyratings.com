@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=phish.ly",
-    "tested_at": "2026-12-16T15:26:44.946Z"
+    "tested_at": "2026-12-25T08:57:00.717Z"
   },
-  "scanned_at": "2026-12-16T15:26:45.778Z",
+  "scanned_at": "2026-12-25T10:01:44.202Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
@@ -34,6 +34,6 @@
         "host": "www.googletagmanager.com"
       }
     ],
-    "tested_at": "2026-11-03T01:39:30.803Z"
+    "tested_at": "2026-12-25T08:56:17.992Z"
   }
 }

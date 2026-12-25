@@ -3,12 +3,12 @@
     "repo": "stoatchat/stoatchat",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-21T11:54:33.085Z"
+    "checked_at": "2026-12-25T08:55:52.858Z"
   },
-  "scanned_at": "2026-12-21T11:54:33.085Z",
+  "scanned_at": "2026-12-25T08:56:27.700Z",
   "trackers": {
     "url": "https://stoat.chat",
     "found": [],
-    "tested_at": "2026-11-03T01:39:42.460Z"
+    "tested_at": "2026-12-25T08:56:27.700Z"
   }
 }

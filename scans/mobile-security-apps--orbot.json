@@ -3,12 +3,12 @@
     "repo": "guardianproject/orbot-android",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-20T10:11:48.790Z"
+    "checked_at": "2026-12-25T08:55:50.008Z"
   },
-  "scanned_at": "2026-12-20T10:11:48.790Z",
+  "scanned_at": "2026-12-25T08:56:22.221Z",
   "trackers": {
     "url": "https://orbot.app/en/",
     "found": [],
-    "tested_at": "2026-11-03T01:39:36.316Z"
+    "tested_at": "2026-12-25T08:56:22.221Z"
   }
 }

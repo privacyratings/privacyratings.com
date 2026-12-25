@@ -13,18 +13,18 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=github.com",
-    "tested_at": "2026-12-20T10:12:09.697Z"
+    "tested_at": "2026-12-25T09:04:03.046Z"
   },
-  "scanned_at": "2026-12-20T10:12:10.060Z",
+  "scanned_at": "2026-12-25T11:07:22.752Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=github.com&hideResults=on",
-    "tested_at": "2026-12-14T21:09:02.666Z"
+    "tested_at": "2026-12-25T11:07:22.752Z"
   },
   "trackers": {
     "url": "https://pages.github.com",
     "found": [],
-    "tested_at": "2026-11-03T01:39:54.442Z"
+    "tested_at": "2026-12-25T08:56:47.567Z"
   }
 }

@@ -13,18 +13,18 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=browserleaks.com",
-    "tested_at": "2026-12-16T15:26:40.411Z"
+    "tested_at": "2026-12-25T08:56:57.559Z"
   },
-  "scanned_at": "2026-12-24T11:49:25.503Z",
+  "scanned_at": "2026-12-25T09:55:33.504Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=browserleaks.com&hideResults=on",
-    "tested_at": "2026-12-24T11:49:25.503Z"
+    "tested_at": "2026-12-25T09:55:33.504Z"
   },
   "trackers": {
     "url": "https://browserleaks.com",
     "found": [],
-    "tested_at": "2026-11-03T01:39:28.755Z"
+    "tested_at": "2026-12-25T08:56:16.938Z"
   }
 }

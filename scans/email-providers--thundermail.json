@@ -4,7 +4,7 @@
     "repo": "thunderbird/thunderbird-accounts",
     "license": "MPL-2.0",
     "archived": false,
-    "checked_at": "2026-12-13T19:10:12.715Z"
+    "checked_at": "2026-12-25T08:55:36.658Z"
   },
   "internetnl": {
     "mail": {
@@ -51,7 +51,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-24T11:36:34.716Z",
+    "tested_at": "2026-12-25T08:56:31.716Z",
     "imap": {
       "host": "mail.thundermail.com",
       "port": 993,
@@ -97,18 +97,18 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=tb.pro",
-    "tested_at": "2026-12-13T19:10:21.982Z"
+    "tested_at": "2026-12-25T08:55:51.827Z"
   },
-  "scanned_at": "2026-12-24T11:36:36.209Z",
+  "scanned_at": "2026-12-25T09:13:24.793Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=tb.pro&hideResults=on",
-    "tested_at": "2026-12-21T11:58:40.361Z"
+    "tested_at": "2026-12-25T09:13:24.793Z"
   },
   "trackers": {
     "url": "https://tb.pro/en-US/",
     "found": [],
-    "tested_at": "2026-11-03T01:39:00.495Z"
+    "tested_at": "2026-12-25T08:55:42.544Z"
   }
 }

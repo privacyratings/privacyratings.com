@@ -3,12 +3,12 @@
     "repo": "jvoisin/mat2",
     "license": "LGPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-20T10:11:49.846Z"
+    "checked_at": "2026-12-25T08:55:50.887Z"
   },
-  "scanned_at": "2026-12-20T10:11:49.846Z",
+  "scanned_at": "2026-12-25T08:56:22.494Z",
   "trackers": {
     "url": "https://github.com/jvoisin/mat2",
     "skipped": "The website is a code host or app store page, not a site run by the project.",
-    "tested_at": "2026-11-03T01:39:36.382Z"
+    "tested_at": "2026-12-25T08:56:22.494Z"
   }
 }

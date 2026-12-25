@@ -3,9 +3,9 @@
     "repo": "dropwizard/dropwizard",
     "license": "Apache-2.0",
     "archived": false,
-    "checked_at": "2026-12-04T05:17:23.982Z"
+    "checked_at": "2026-12-25T08:56:31.328Z"
   },
-  "scanned_at": "2026-12-04T05:17:23.982Z",
+  "scanned_at": "2026-12-25T08:56:31.328Z",
   "trackers": {
     "url": "https://www.dropwizard.io/en/stable/",
     "found": [],

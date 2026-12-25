@@ -3,12 +3,12 @@
     "repo": "ericpaulbishop/gargoyle",
     "license": null,
     "archived": false,
-    "checked_at": "2026-11-16T12:50:02.592Z"
+    "checked_at": "2026-12-25T08:56:00.413Z"
   },
-  "scanned_at": "2026-11-16T12:50:02.592Z",
+  "scanned_at": "2026-12-25T08:56:56.768Z",
   "trackers": {
     "url": "https://www.gargoyle-router.com",
     "found": [],
-    "tested_at": "2026-11-03T01:40:01.369Z"
+    "tested_at": "2026-12-25T08:56:56.768Z"
   }
 }

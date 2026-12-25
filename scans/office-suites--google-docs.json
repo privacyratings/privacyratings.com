@@ -13,14 +13,14 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=docs.google.com",
-    "tested_at": "2026-12-21T11:54:46.177Z"
+    "tested_at": "2026-12-25T09:04:11.032Z"
   },
-  "scanned_at": "2026-12-21T11:54:46.749Z",
+  "scanned_at": "2026-12-25T11:20:45.468Z",
   "ssllabs": {
     "grade": "B",
-    "endpoints": 10,
+    "endpoints": 16,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=docs.google.com&hideResults=on",
-    "tested_at": "2026-12-16T00:35:33.644Z"
+    "tested_at": "2026-12-25T11:20:45.468Z"
   },
   "trackers": {
     "url": "https://accounts.google.com/v3/signin/identifier?continue=https://docs.google.com/&emr=1&followup=https://docs.google.com/&osid=1&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S104416510:1793670018389204",

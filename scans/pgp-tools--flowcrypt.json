@@ -3,12 +3,12 @@
     "repo": "FlowCrypt/flowcrypt-browser",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-19T10:06:14.554Z"
+    "checked_at": "2026-12-25T08:55:48.253Z"
   },
-  "scanned_at": "2026-12-19T10:06:14.554Z",
+  "scanned_at": "2026-12-25T08:56:13.106Z",
   "trackers": {
     "url": "https://flowcrypt.com",
     "found": [],
-    "tested_at": "2026-11-03T01:39:23.224Z"
+    "tested_at": "2026-12-25T08:56:13.106Z"
   }
 }

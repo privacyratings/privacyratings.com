@@ -13,14 +13,14 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.dropbox.com",
-    "tested_at": "2026-12-23T11:33:04.884Z"
+    "tested_at": "2026-12-25T09:10:23.353Z"
   },
-  "scanned_at": "2026-12-23T11:33:05.842Z",
+  "scanned_at": "2026-12-25T11:46:14.681Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.dropbox.com&hideResults=on",
-    "tested_at": "2026-12-17T11:02:56.728Z"
+    "tested_at": "2026-12-25T11:46:14.681Z"
   },
   "trackers": {
     "url": "https://www.dropbox.com",

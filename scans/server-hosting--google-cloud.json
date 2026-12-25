@@ -13,14 +13,14 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=console.cloud.google.com",
-    "tested_at": "2026-12-20T10:12:02.925Z"
+    "tested_at": "2026-12-25T09:03:58.099Z"
   },
-  "scanned_at": "2026-12-20T10:12:03.309Z",
+  "scanned_at": "2026-12-25T10:59:28.030Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 10,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=console.cloud.google.com&hideResults=on",
-    "tested_at": "2026-12-13T19:23:21.944Z"
+    "tested_at": "2026-12-25T10:59:28.029Z"
   },
   "trackers": {
     "url": "https://cloud.google.com",
@@ -35,6 +35,6 @@
         "host": "inline code"
       }
     ],
-    "tested_at": "2026-11-03T01:39:52.846Z"
+    "tested_at": "2026-12-25T08:56:44.204Z"
   }
 }

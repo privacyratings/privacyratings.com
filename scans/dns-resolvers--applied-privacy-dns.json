@@ -13,18 +13,18 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=applied-privacy.net",
-    "tested_at": "2026-12-19T10:06:22.043Z"
+    "tested_at": "2026-12-25T09:03:37.084Z"
   },
-  "scanned_at": "2026-12-19T10:06:23.581Z",
+  "scanned_at": "2026-12-25T10:47:23.914Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=applied-privacy.net&hideResults=on",
-    "tested_at": "2026-12-13T19:14:34.342Z"
+    "tested_at": "2026-12-25T10:47:23.914Z"
   },
   "trackers": {
     "url": "https://applied-privacy.net/services/dns/",
     "found": [],
-    "tested_at": "2026-11-03T01:39:47.866Z"
+    "tested_at": "2026-12-25T08:56:37.933Z"
   }
 }

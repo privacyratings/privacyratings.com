@@ -3,12 +3,12 @@
     "repo": "gpg/gpg4win",
     "license": "GPL-2.0",
     "archived": false,
-    "checked_at": "2026-12-19T10:06:14.794Z"
+    "checked_at": "2026-12-25T08:55:48.377Z"
   },
-  "scanned_at": "2026-12-19T10:06:14.794Z",
+  "scanned_at": "2026-12-25T08:56:14.810Z",
   "trackers": {
     "url": "https://www.gpg4win.org",
     "found": [],
-    "tested_at": "2026-11-03T01:39:24.008Z"
+    "tested_at": "2026-12-25T08:56:14.810Z"
   }
 }

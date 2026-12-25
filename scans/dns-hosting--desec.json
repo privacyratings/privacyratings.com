@@ -4,7 +4,7 @@
     "repo": "desec-io/desec-stack",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-12-23T11:32:53.953Z"
+    "checked_at": "2026-12-25T08:55:55.461Z"
   },
   "internetnl": {
     "web": {
@@ -19,18 +19,18 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=desec.io",
-    "tested_at": "2026-12-19T10:06:41.346Z"
+    "tested_at": "2026-12-25T09:03:48.028Z"
   },
-  "scanned_at": "2026-12-23T11:32:53.953Z",
+  "scanned_at": "2026-12-25T10:50:43.771Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=desec.io&hideResults=on",
-    "tested_at": "2026-12-13T19:20:04.998Z"
+    "tested_at": "2026-12-25T10:50:43.771Z"
   },
   "trackers": {
     "url": "https://desec.io",
     "found": [],
-    "tested_at": "2026-11-03T01:39:50.744Z"
+    "tested_at": "2026-12-25T08:56:40.789Z"
   }
 }

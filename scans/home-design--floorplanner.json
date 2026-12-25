@@ -13,14 +13,14 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=floorplanner.com",
-    "tested_at": "2026-12-24T11:35:54.379Z"
+    "tested_at": "2026-12-25T09:10:42.187Z"
   },
-  "scanned_at": "2026-12-24T11:35:56.076Z",
+  "scanned_at": "2026-12-25T12:03:53.253Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=floorplanner.com&hideResults=on",
-    "tested_at": "2026-12-23T11:48:39.421Z"
+    "tested_at": "2026-12-25T12:03:53.253Z"
   },
   "trackers": {
     "url": "https://floorplanner.com",
@@ -31,6 +31,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-10-01T07:02:34.675Z"
+    "tested_at": "2026-12-25T08:57:10.757Z"
   }
 }

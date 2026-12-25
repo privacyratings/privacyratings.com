@@ -4,7 +4,7 @@
     "repo": "openrightsgroup/blocked-org-uk",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-20T10:11:47.778Z"
+    "checked_at": "2026-12-25T08:55:49.151Z"
   },
   "internetnl": {
     "web": {
@@ -19,9 +19,9 @@
     "tests_passed": 7,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.blocked.org.uk",
-    "tested_at": "2026-12-16T15:26:40.856Z"
+    "tested_at": "2026-12-25T08:56:55.714Z"
   },
-  "scanned_at": "2026-12-20T10:11:47.778Z",
+  "scanned_at": "2026-12-25T09:57:10.142Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
@@ -31,6 +31,6 @@
   "trackers": {
     "url": "https://www.blocked.org.uk",
     "found": [],
-    "tested_at": "2026-11-03T01:39:28.921Z"
+    "tested_at": "2026-12-25T08:56:17.419Z"
   }
 }

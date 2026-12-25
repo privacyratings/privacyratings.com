@@ -3,9 +3,9 @@
     "repo": "jsiebens/ionscale",
     "license": "BSD-3-Clause",
     "archived": false,
-    "checked_at": "2026-11-15T11:59:11.316Z"
+    "checked_at": "2026-12-25T08:55:59.347Z"
   },
-  "scanned_at": "2026-11-15T11:59:11.316Z",
+  "scanned_at": "2026-12-25T08:56:55.396Z",
   "trackers": {
     "url": "https://jsiebens.github.io/ionscale/",
     "found": [
@@ -21,6 +21,6 @@
         "analytics": true
       }
     ],
-    "tested_at": "2026-10-01T07:02:25.309Z"
+    "tested_at": "2026-12-25T08:56:55.396Z"
   }
 }

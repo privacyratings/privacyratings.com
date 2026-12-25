@@ -3,12 +3,12 @@
     "repo": "vdukhovni/postfix",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-16T00:27:16.255Z"
+    "checked_at": "2026-12-25T08:55:40.073Z"
   },
-  "scanned_at": "2026-12-16T00:27:16.255Z",
+  "scanned_at": "2026-12-25T08:55:52.027Z",
   "trackers": {
     "url": "https://www.postfix.org",
     "found": [],
-    "tested_at": "2026-10-01T07:02:38.396Z"
+    "tested_at": "2026-12-25T08:55:52.027Z"
   }
 }

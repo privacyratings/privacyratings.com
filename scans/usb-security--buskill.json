@@ -3,12 +3,12 @@
     "repo": "BusKill/buskill-app",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-21T11:54:30.764Z"
+    "checked_at": "2026-12-25T08:55:50.896Z"
   },
-  "scanned_at": "2026-12-21T11:54:30.764Z",
+  "scanned_at": "2026-12-25T08:56:23.758Z",
   "trackers": {
     "url": "https://www.buskill.in",
     "found": [],
-    "tested_at": "2026-11-03T01:39:37.474Z"
+    "tested_at": "2026-12-25T08:56:23.757Z"
   }
 }

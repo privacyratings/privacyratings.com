@@ -3,12 +3,12 @@
     "repo": "TelegramMessenger/Telegram-Android",
     "license": "GPL-2.0",
     "archived": false,
-    "checked_at": "2026-12-21T11:54:32.678Z"
+    "checked_at": "2026-12-25T08:55:52.275Z"
   },
-  "scanned_at": "2026-12-21T11:54:32.678Z",
+  "scanned_at": "2026-12-25T08:56:26.277Z",
   "trackers": {
     "url": "https://telegram.org",
     "found": [],
-    "tested_at": "2026-11-03T01:39:41.176Z"
+    "tested_at": "2026-12-25T08:56:26.277Z"
   }
 }

@@ -3,9 +3,9 @@
     "repo": "crowdsecurity/crowdsec",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-11-18T13:08:23.592Z"
+    "checked_at": "2026-12-25T08:56:04.653Z"
   },
-  "scanned_at": "2026-11-18T13:08:23.592Z",
+  "scanned_at": "2026-12-25T08:57:04.693Z",
   "trackers": {
     "url": "https://www.crowdsec.net",
     "found": [
@@ -34,6 +34,6 @@
         "host": "static.ads-twitter.com"
       }
     ],
-    "tested_at": "2026-11-03T01:40:07.230Z"
+    "tested_at": "2026-12-25T08:57:04.693Z"
   }
 }

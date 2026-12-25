@@ -3,9 +3,9 @@
     "repo": "pallets/quart",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-12-01T22:44:36.064Z"
+    "checked_at": "2026-12-25T08:56:27.944Z"
   },
-  "scanned_at": "2026-12-01T22:44:36.064Z",
+  "scanned_at": "2026-12-25T08:56:27.944Z",
   "trackers": {
     "url": "https://quart.palletsprojects.com/en/latest/",
     "found": [],

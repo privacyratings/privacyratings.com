@@ -13,14 +13,14 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=my.pcloud.com",
-    "tested_at": "2026-12-23T11:33:24.265Z"
+    "tested_at": "2026-12-25T09:10:29.909Z"
   },
-  "scanned_at": "2026-12-23T11:33:25.648Z",
+  "scanned_at": "2026-12-25T12:04:02.554Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 12,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=my.pcloud.com&hideResults=on",
-    "tested_at": "2026-12-16T15:51:14.861Z"
+    "tested_at": "2026-12-25T12:04:02.554Z"
   },
   "trackers": {
     "url": "https://www.pcloud.com",

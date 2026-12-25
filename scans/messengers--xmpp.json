@@ -3,12 +3,12 @@
     "repo": "xsf/xeps",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-21T11:54:32.578Z"
+    "checked_at": "2026-12-25T08:55:52.313Z"
   },
-  "scanned_at": "2026-12-21T11:54:32.578Z",
+  "scanned_at": "2026-12-25T08:56:26.823Z",
   "trackers": {
     "url": "https://xmpp.org",
     "found": [],
-    "tested_at": "2026-11-03T01:39:41.637Z"
+    "tested_at": "2026-12-25T08:56:26.823Z"
   }
 }

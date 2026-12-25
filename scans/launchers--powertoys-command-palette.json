@@ -3,12 +3,12 @@
     "repo": "microsoft/PowerToys",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-11-18T13:08:22.820Z"
+    "checked_at": "2026-12-25T08:56:03.783Z"
   },
-  "scanned_at": "2026-11-18T13:08:22.820Z",
+  "scanned_at": "2026-12-25T08:57:03.799Z",
   "trackers": {
     "url": "https://learn.microsoft.com/en-us/windows/powertoys/command-palette/overview",
     "found": [],
-    "tested_at": "2026-11-03T01:40:06.082Z"
+    "tested_at": "2026-12-25T08:57:03.799Z"
   }
 }

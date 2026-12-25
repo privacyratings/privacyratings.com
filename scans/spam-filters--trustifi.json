@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.trustifi.com",
-    "tested_at": "2026-12-14T20:59:29.863Z"
+    "tested_at": "2026-12-25T08:56:07.053Z"
   },
-  "scanned_at": "2026-12-24T11:35:30.787Z",
+  "scanned_at": "2026-12-25T09:28:36.892Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 6,

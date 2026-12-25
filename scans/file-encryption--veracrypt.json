@@ -3,12 +3,12 @@
     "repo": "veracrypt/VeraCrypt",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-19T10:06:14.461Z"
+    "checked_at": "2026-12-25T08:55:48.198Z"
   },
-  "scanned_at": "2026-12-19T10:06:14.461Z",
+  "scanned_at": "2026-12-25T08:56:13.194Z",
   "trackers": {
     "url": "https://veracrypt.io",
     "found": [],
-    "tested_at": "2026-11-03T01:39:23.121Z"
+    "tested_at": "2026-12-25T08:56:13.194Z"
   }
 }

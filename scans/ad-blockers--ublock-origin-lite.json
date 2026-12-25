@@ -3,12 +3,12 @@
     "repo": "uBlockOrigin/uBOL-home",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-16T00:27:18.217Z"
+    "checked_at": "2026-12-25T08:55:41.708Z"
   },
-  "scanned_at": "2026-12-16T00:27:18.217Z",
+  "scanned_at": "2026-12-25T08:55:57.847Z",
   "trackers": {
     "url": "https://github.com/uBlockOrigin/uBOL-home",
     "skipped": "The website is a code host or app store page, not a site run by the project.",
-    "tested_at": "2026-10-01T07:02:38.297Z"
+    "tested_at": "2026-12-25T08:55:57.847Z"
   }
 }

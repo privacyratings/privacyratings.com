@@ -4,7 +4,7 @@
     "repo": "nymtech/nym-vpn-client",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-23T11:32:53.316Z"
+    "checked_at": "2026-12-25T08:55:54.675Z"
   },
   "internetnl": {
     "web": {
@@ -21,16 +21,16 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=nym.com",
     "tested_at": "2026-12-19T10:06:14.758Z"
   },
-  "scanned_at": "2026-12-23T11:32:53.316Z",
+  "scanned_at": "2026-12-25T10:41:18.409Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=nym.com&hideResults=on",
-    "tested_at": "2026-12-20T10:19:56.097Z"
+    "tested_at": "2026-12-25T10:41:18.409Z"
   },
   "trackers": {
     "url": "https://nym.com",
     "found": [],
-    "tested_at": "2026-11-03T01:39:47.135Z"
+    "tested_at": "2026-12-25T08:56:36.598Z"
   }
 }

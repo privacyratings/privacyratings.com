@@ -4,7 +4,7 @@
     "repo": "TeamPiped/Piped",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-17T10:59:58.049Z"
+    "checked_at": "2026-12-25T08:55:45.306Z"
   },
   "internetnl": {
     "web": {
@@ -19,18 +19,18 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=piped.video",
-    "tested_at": "2026-12-16T00:27:32.227Z"
+    "tested_at": "2026-12-25T08:56:39.541Z"
   },
-  "scanned_at": "2026-12-24T11:41:17.141Z",
+  "scanned_at": "2026-12-25T09:51:41.369Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=piped.video&hideResults=on",
-    "tested_at": "2026-12-24T11:41:17.141Z"
+    "tested_at": "2026-12-25T09:51:41.369Z"
   },
   "trackers": {
     "url": "https://piped.video",
     "found": [],
-    "tested_at": "2026-11-03T01:39:17.071Z"
+    "tested_at": "2026-12-25T08:56:04.988Z"
   }
 }

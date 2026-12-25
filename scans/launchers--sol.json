@@ -3,12 +3,12 @@
     "repo": "ospfranco/sol",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-11-18T13:08:22.961Z"
+    "checked_at": "2026-12-25T08:56:03.900Z"
   },
-  "scanned_at": "2026-11-18T13:08:22.961Z",
+  "scanned_at": "2026-12-25T08:57:03.888Z",
   "trackers": {
     "url": "https://sol.ospfranco.com",
     "found": [],
-    "tested_at": "2026-11-03T01:40:06.220Z"
+    "tested_at": "2026-12-25T08:57:03.888Z"
   }
 }

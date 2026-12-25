@@ -3,9 +3,9 @@
     "repo": "gravitl/netmaker",
     "license": null,
     "archived": false,
-    "checked_at": "2026-11-15T11:59:11.365Z"
+    "checked_at": "2026-12-25T08:55:59.646Z"
   },
-  "scanned_at": "2026-11-15T11:59:11.365Z",
+  "scanned_at": "2026-12-25T08:56:55.550Z",
   "trackers": {
     "url": "https://www.netmaker.io",
     "found": [
@@ -29,6 +29,6 @@
         "host": "inline code"
       }
     ],
-    "tested_at": "2026-10-01T07:02:25.648Z"
+    "tested_at": "2026-12-25T08:56:55.550Z"
   }
 }

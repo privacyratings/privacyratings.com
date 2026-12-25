@@ -4,7 +4,7 @@
     "repo": "Infomaniak/android-SwissTransfer",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-11-25T14:29:15.840Z"
+    "checked_at": "2026-12-25T08:56:17.081Z"
   },
   "internetnl": {
     "web": {
@@ -19,9 +19,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.swisstransfer.com",
-    "tested_at": "2026-12-23T11:33:26.568Z"
+    "tested_at": "2026-12-25T09:10:33.105Z"
   },
-  "scanned_at": "2026-12-23T11:33:28.908Z",
+  "scanned_at": "2026-12-25T11:52:41.104Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

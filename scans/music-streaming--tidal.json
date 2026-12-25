@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=tidal.com",
-    "tested_at": "2026-12-12T19:44:33.040Z"
+    "tested_at": "2026-12-25T09:10:49.968Z"
   },
-  "scanned_at": "2026-12-19T10:18:53.517Z",
+  "scanned_at": "2026-12-25T12:10:44.993Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,

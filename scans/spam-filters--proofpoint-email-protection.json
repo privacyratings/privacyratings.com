@@ -13,14 +13,14 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=admin.proofpoint.com",
-    "tested_at": "2026-12-14T20:59:28.241Z"
+    "tested_at": "2026-12-25T08:56:05.624Z"
   },
-  "scanned_at": "2026-12-22T11:47:14.990Z",
+  "scanned_at": "2026-12-25T09:24:05.656Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 3,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=admin.proofpoint.com&hideResults=on",
-    "tested_at": "2026-12-22T11:47:14.990Z"
+    "tested_at": "2026-12-25T09:24:05.656Z"
   },
   "trackers": {
     "url": "https://www.proofpoint.com/us/products/email-protection",
@@ -34,6 +34,6 @@
         "host": "googleads.g.doubleclick.net"
       }
     ],
-    "tested_at": "2026-11-03T01:39:06.432Z"
+    "tested_at": "2026-12-25T08:55:48.816Z"
   }
 }

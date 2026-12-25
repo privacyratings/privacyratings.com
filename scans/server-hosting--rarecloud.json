@@ -13,14 +13,14 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=rarecloud.io",
-    "tested_at": "2026-12-21T11:54:30.933Z"
+    "tested_at": "2026-12-25T09:04:01.027Z"
   },
-  "scanned_at": "2026-12-21T11:54:32.595Z",
+  "scanned_at": "2026-12-25T11:07:18.922Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=rarecloud.io&hideResults=on",
-    "tested_at": "2026-12-14T21:11:24.499Z"
+    "tested_at": "2026-12-25T11:07:18.922Z"
   },
   "trackers": {
     "url": "https://rarecloud.io",
@@ -30,6 +30,6 @@
         "host": "www.googletagmanager.com"
       }
     ],
-    "tested_at": "2026-11-03T01:39:54.266Z"
+    "tested_at": "2026-12-25T08:56:46.737Z"
   }
 }

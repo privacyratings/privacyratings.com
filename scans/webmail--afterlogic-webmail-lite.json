@@ -3,9 +3,9 @@
     "repo": "afterlogic/webmail-lite-8",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-13T19:10:14.045Z"
+    "checked_at": "2026-12-25T08:55:37.785Z"
   },
-  "scanned_at": "2026-12-13T19:10:14.045Z",
+  "scanned_at": "2026-12-25T08:55:45.997Z",
   "trackers": {
     "url": "https://afterlogic.org/webmail-lite",
     "found": [
@@ -27,6 +27,6 @@
         "host": "www.googletagmanager.com"
       }
     ],
-    "tested_at": "2026-11-03T01:39:04.068Z"
+    "tested_at": "2026-12-25T08:55:45.997Z"
   }
 }

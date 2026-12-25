@@ -3,12 +3,12 @@
     "repo": "IvanVolosyuk/diskusage",
     "license": "GPL-2.0",
     "archived": false,
-    "checked_at": "2026-11-17T13:31:39.897Z"
+    "checked_at": "2026-12-25T08:56:02.898Z"
   },
-  "scanned_at": "2026-11-17T13:31:39.897Z",
+  "scanned_at": "2026-12-25T08:57:02.349Z",
   "trackers": {
     "url": "https://f-droid.org/packages/com.google.android.diskusage/",
     "skipped": "The website is a code host or app store page, not a site run by the project.",
-    "tested_at": "2026-10-01T07:02:25.901Z"
+    "tested_at": "2026-12-25T08:57:02.349Z"
   }
 }

@@ -13,14 +13,14 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.fireflies.ai",
-    "tested_at": "2026-12-22T11:42:10.649Z"
+    "tested_at": "2026-12-25T09:10:19.219Z"
   },
-  "scanned_at": "2026-12-22T11:42:11.247Z",
+  "scanned_at": "2026-12-25T11:43:34.395Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=app.fireflies.ai&hideResults=on",
-    "tested_at": "2026-12-21T12:15:36.391Z"
+    "tested_at": "2026-12-25T11:43:34.395Z"
   },
   "trackers": {
     "url": "https://fireflies.ai",
@@ -30,6 +30,6 @@
         "host": "inline code"
       }
     ],
-    "tested_at": "2026-10-01T07:02:32.953Z"
+    "tested_at": "2026-12-25T08:57:09.091Z"
   }
 }

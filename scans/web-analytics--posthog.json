@@ -4,7 +4,7 @@
     "repo": "PostHog/posthog",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-06T13:36:30.415Z"
+    "checked_at": "2026-12-25T08:56:34.768Z"
   },
   "internetnl": {
     "web": {
@@ -19,9 +19,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=posthog.com",
-    "tested_at": "2026-12-24T11:35:46.214Z"
+    "tested_at": "2026-12-25T09:10:38.974Z"
   },
-  "scanned_at": "2026-12-24T11:35:46.798Z",
+  "scanned_at": "2026-12-25T11:59:50.469Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

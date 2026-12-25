@@ -13,14 +13,14 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=dnsimple.com",
-    "tested_at": "2026-12-20T10:11:48.095Z"
+    "tested_at": "2026-12-25T09:03:48.651Z"
   },
-  "scanned_at": "2026-12-20T10:20:36.460Z",
+  "scanned_at": "2026-12-25T10:51:40.896Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=dnsimple.com&hideResults=on",
-    "tested_at": "2026-12-20T10:20:36.460Z"
+    "tested_at": "2026-12-25T10:51:40.895Z"
   },
   "trackers": {
     "url": "https://dnsimple.com",
@@ -35,6 +35,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:50.731Z"
+    "tested_at": "2026-12-25T08:56:41.169Z"
   }
 }

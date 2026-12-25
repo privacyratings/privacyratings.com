@@ -3,12 +3,12 @@
     "repo": "healthchecks/healthchecks",
     "license": "BSD-3-Clause",
     "archived": false,
-    "checked_at": "2026-12-23T11:32:54.793Z"
+    "checked_at": "2026-12-25T08:55:56.071Z"
   },
-  "scanned_at": "2026-12-23T11:32:54.793Z",
+  "scanned_at": "2026-12-25T08:56:49.013Z",
   "trackers": {
     "url": "https://healthchecks.io",
     "found": [],
-    "tested_at": "2026-11-03T01:39:55.630Z"
+    "tested_at": "2026-12-25T08:56:49.013Z"
   }
 }

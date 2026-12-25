@@ -3,9 +3,9 @@
     "repo": "coollabsio/coolify",
     "license": "Apache-2.0",
     "archived": false,
-    "checked_at": "2026-12-23T11:32:54.236Z"
+    "checked_at": "2026-12-25T08:55:55.655Z"
   },
-  "scanned_at": "2026-12-23T11:32:54.236Z",
+  "scanned_at": "2026-12-25T08:56:47.395Z",
   "trackers": {
     "url": "https://coolify.io",
     "found": [
@@ -16,6 +16,6 @@
         "analytics": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:54.560Z"
+    "tested_at": "2026-12-25T08:56:47.395Z"
   }
 }

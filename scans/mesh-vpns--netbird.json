@@ -3,12 +3,12 @@
     "repo": "netbirdio/netbird",
     "license": null,
     "archived": false,
-    "checked_at": "2026-11-15T11:59:11.363Z"
+    "checked_at": "2026-12-25T08:55:59.446Z"
   },
-  "scanned_at": "2026-11-15T11:59:11.363Z",
+  "scanned_at": "2026-12-25T08:56:55.537Z",
   "trackers": {
     "url": "https://netbird.io",
     "found": [],
-    "tested_at": "2026-11-03T01:40:00.323Z"
+    "tested_at": "2026-12-25T08:56:55.537Z"
   }
 }

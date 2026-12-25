@@ -4,7 +4,7 @@
     "repo": "internxt/drive-desktop",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-11-25T14:29:15.165Z"
+    "checked_at": "2026-12-25T08:56:16.327Z"
   },
   "internetnl": {
     "web": {
@@ -19,9 +19,9 @@
     "tests_passed": 7,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=internxt.com",
-    "tested_at": "2026-12-23T11:33:15.419Z"
+    "tested_at": "2026-12-25T09:10:25.927Z"
   },
-  "scanned_at": "2026-12-23T11:33:19.830Z",
+  "scanned_at": "2026-12-25T11:49:16.267Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,

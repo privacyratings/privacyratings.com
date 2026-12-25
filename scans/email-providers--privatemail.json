@@ -34,7 +34,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-24T11:36:20.565Z",
+    "tested_at": "2026-12-25T08:56:18.326Z",
     "imap": {
       "host": null,
       "error": "No server found (set a host in the rating file or publish RFC 6186 SRV records)"
@@ -50,14 +50,14 @@
   },
   "mail_domain": "privatemail.com",
   "observatory": {
-    "grade": "D",
-    "score": 30,
-    "tests_passed": 8,
+    "grade": "C",
+    "score": 55,
+    "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=privatemail.com",
-    "tested_at": "2026-12-13T19:10:18.817Z"
+    "tested_at": "2026-12-25T08:55:47.509Z"
   },
-  "scanned_at": "2026-12-24T11:41:17.083Z",
+  "scanned_at": "2026-12-25T09:08:19.684Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
@@ -66,17 +66,7 @@
   },
   "trackers": {
     "url": "https://privatemail.com",
-    "found": [
-      {
-        "name": "Google Fonts",
-        "host": "fonts.googleapis.com",
-        "soft": true
-      },
-      {
-        "name": "LiveChat",
-        "host": "www.livechatinc.com"
-      }
-    ],
-    "tested_at": "2026-11-03T01:38:58.918Z"
+    "found": [],
+    "tested_at": "2026-12-25T08:55:40.781Z"
   }
 }

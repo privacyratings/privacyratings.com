@@ -13,14 +13,14 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=getresponse.com",
-    "tested_at": "2026-12-17T11:00:17.991Z"
+    "tested_at": "2026-12-25T08:57:19.312Z"
   },
-  "scanned_at": "2026-12-17T11:00:19.288Z",
+  "scanned_at": "2026-12-25T10:19:34.275Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=getresponse.com&hideResults=on",
-    "tested_at": "2026-12-11T21:07:28.740Z"
+    "tested_at": "2026-12-25T10:19:34.275Z"
   },
   "trackers": {
     "url": "https://www.getresponse.com",
@@ -30,6 +30,6 @@
         "host": "cdn.amplitude.com"
       }
     ],
-    "tested_at": "2026-10-03T09:53:55.727Z"
+    "tested_at": "2026-12-25T08:56:28.773Z"
   }
 }

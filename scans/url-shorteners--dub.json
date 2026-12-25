@@ -4,7 +4,7 @@
     "repo": "dubinc/dub.link",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-06T13:36:31.145Z"
+    "checked_at": "2026-12-25T08:56:35.110Z"
   },
   "internetnl": {
     "web": {
@@ -19,14 +19,14 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=dub.co",
-    "tested_at": "2026-12-24T11:35:52.273Z"
+    "tested_at": "2026-12-25T09:10:41.514Z"
   },
-  "scanned_at": "2026-12-24T11:35:52.848Z",
+  "scanned_at": "2026-12-25T12:02:20.233Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=dub.co&hideResults=on",
-    "tested_at": "2026-12-17T11:12:19.656Z"
+    "tested_at": "2026-12-25T12:02:20.233Z"
   },
   "trackers": {
     "url": "https://dub.co",

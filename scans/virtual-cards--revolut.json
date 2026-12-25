@@ -13,14 +13,14 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.revolut.com",
-    "tested_at": "2026-12-12T19:44:26.330Z"
+    "tested_at": "2026-12-25T09:10:47.472Z"
   },
-  "scanned_at": "2026-12-17T11:13:48.397Z",
+  "scanned_at": "2026-12-25T12:08:42.791Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.revolut.com&hideResults=on",
-    "tested_at": "2026-12-17T11:13:48.397Z"
+    "tested_at": "2026-12-25T12:08:42.791Z"
   },
   "trackers": {
     "error": "HTTP 403",

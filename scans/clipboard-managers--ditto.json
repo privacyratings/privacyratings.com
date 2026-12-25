@@ -3,11 +3,11 @@
     "repo": "sabrogden/Ditto",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-11-18T13:08:23.153Z"
+    "checked_at": "2026-12-25T08:56:04.208Z"
   },
-  "scanned_at": "2026-11-18T13:08:23.153Z",
+  "scanned_at": "2026-12-25T08:57:04.235Z",
   "trackers": {
     "error": "HTTP 403",
-    "tested_at": "2026-11-03T01:40:06.896Z"
+    "tested_at": "2026-12-25T08:57:04.235Z"
   }
 }

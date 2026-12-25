@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.shouldiremoveit.com",
-    "tested_at": "2026-12-16T15:26:45.889Z"
+    "tested_at": "2026-12-25T08:57:01.629Z"
   },
-  "scanned_at": "2026-12-16T15:26:46.682Z",
+  "scanned_at": "2026-12-25T10:02:42.521Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,

@@ -3,9 +3,9 @@
     "repo": "OpenVPN/openvpn",
     "license": null,
     "archived": false,
-    "checked_at": "2026-11-15T11:59:10.764Z"
+    "checked_at": "2026-12-25T08:55:58.522Z"
   },
-  "scanned_at": "2026-11-15T11:59:10.764Z",
+  "scanned_at": "2026-12-25T08:56:54.549Z",
   "trackers": {
     "url": "https://openvpn.net/community/",
     "found": [
@@ -18,6 +18,6 @@
         "host": "inline code"
       }
     ],
-    "tested_at": "2026-11-03T01:39:59.468Z"
+    "tested_at": "2026-12-25T08:56:54.549Z"
   }
 }

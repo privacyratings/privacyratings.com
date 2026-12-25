@@ -3,17 +3,12 @@
     "repo": "ente/ente",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-18T10:36:37.589Z"
+    "checked_at": "2026-12-25T08:55:47.045Z"
   },
-  "scanned_at": "2026-12-18T10:36:37.589Z",
+  "scanned_at": "2026-12-25T08:56:09.116Z",
   "trackers": {
     "url": "https://ente.com/auth/",
-    "found": [
-      {
-        "name": "PostHog",
-        "host": "inline code"
-      }
-    ],
-    "tested_at": "2026-11-03T01:39:19.453Z"
+    "found": [],
+    "tested_at": "2026-12-25T08:56:09.116Z"
   }
 }

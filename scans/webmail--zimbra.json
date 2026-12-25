@@ -3,16 +3,12 @@
     "repo": "Zimbra/zm-web-client",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-14T20:59:14.709Z"
+    "checked_at": "2026-12-25T08:55:38.326Z"
   },
-  "scanned_at": "2026-12-14T20:59:14.709Z",
+  "scanned_at": "2026-12-25T08:55:46.149Z",
   "trackers": {
     "url": "https://www.zimbra.com",
     "found": [
-      {
-        "name": "Google Analytics",
-        "host": "inline code"
-      },
       {
         "name": "Google Fonts",
         "host": "fonts.googleapis.com",
@@ -32,6 +28,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:04.115Z"
+    "tested_at": "2026-12-25T08:55:46.149Z"
   }
 }

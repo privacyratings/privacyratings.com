@@ -3,12 +3,12 @@
     "repo": "NickeManarin/ScreenToGif",
     "license": "MS-PL",
     "archived": false,
-    "checked_at": "2026-11-23T14:45:44.322Z"
+    "checked_at": "2026-12-25T08:56:13.731Z"
   },
-  "scanned_at": "2026-11-23T14:45:44.322Z",
+  "scanned_at": "2026-12-25T08:57:08.076Z",
   "trackers": {
     "url": "https://nicke.tech/screentogif",
     "found": [],
-    "tested_at": "2026-10-01T07:02:31.345Z"
+    "tested_at": "2026-12-25T08:57:08.076Z"
   }
 }

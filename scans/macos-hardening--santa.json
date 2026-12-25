@@ -3,9 +3,9 @@
     "repo": "northpolesec/santa",
     "license": "Apache-2.0",
     "archived": false,
-    "checked_at": "2026-11-19T13:18:23.385Z"
+    "checked_at": "2026-12-25T08:56:05.627Z"
   },
-  "scanned_at": "2026-11-19T13:18:23.385Z",
+  "scanned_at": "2026-12-25T08:57:05.781Z",
   "trackers": {
     "url": "https://northpole.dev",
     "found": [
@@ -24,6 +24,6 @@
         "analytics": true
       }
     ],
-    "tested_at": "2026-11-03T01:40:08.517Z"
+    "tested_at": "2026-12-25T08:57:05.781Z"
   }
 }

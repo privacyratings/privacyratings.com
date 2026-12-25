@@ -3,12 +3,12 @@
     "repo": "forwardemail/forwardemail.net",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-14T20:59:15.419Z"
+    "checked_at": "2026-12-25T08:55:38.874Z"
   },
-  "scanned_at": "2026-12-14T20:59:15.419Z",
+  "scanned_at": "2026-12-25T08:55:49.700Z",
   "trackers": {
     "url": "https://forwardemail.net/en/faq#how-do-i-export-and-backup-my-mailbox",
     "found": [],
-    "tested_at": "2026-11-03T01:39:06.980Z"
+    "tested_at": "2026-12-25T08:55:49.700Z"
   }
 }

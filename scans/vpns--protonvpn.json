@@ -4,7 +4,7 @@
     "repo": "ProtonVPN/android-app",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-23T11:32:53.310Z"
+    "checked_at": "2026-12-25T08:55:54.881Z"
   },
   "internetnl": {
     "web": {
@@ -19,9 +19,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=protonvpn.com",
-    "tested_at": "2026-12-19T10:06:18.865Z"
+    "tested_at": "2026-12-25T09:03:35.663Z"
   },
-  "scanned_at": "2026-12-23T11:32:53.310Z",
+  "scanned_at": "2026-12-25T10:44:41.193Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
@@ -31,6 +31,6 @@
   "trackers": {
     "url": "https://protonvpn.com",
     "found": [],
-    "tested_at": "2026-11-03T01:39:47.179Z"
+    "tested_at": "2026-12-25T08:56:37.413Z"
   }
 }

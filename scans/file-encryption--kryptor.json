@@ -3,12 +3,12 @@
     "repo": "samuel-lucas6/Kryptor",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-19T10:06:14.262Z"
+    "checked_at": "2026-12-25T08:55:47.904Z"
   },
-  "scanned_at": "2026-12-19T10:06:14.262Z",
+  "scanned_at": "2026-12-25T08:56:12.754Z",
   "trackers": {
     "url": "https://www.kryptor.co.uk",
     "found": [],
-    "tested_at": "2026-11-03T01:39:22.254Z"
+    "tested_at": "2026-12-25T08:56:12.754Z"
   }
 }

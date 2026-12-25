@@ -4,7 +4,7 @@
     "repo": "HermanMartinus/bearblog",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-09T17:57:59.655Z"
+    "checked_at": "2026-12-25T08:56:40.207Z"
   },
   "internetnl": {
     "web": {
@@ -19,14 +19,14 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=bearblog.dev",
-    "tested_at": "2026-12-12T19:44:33.918Z"
+    "tested_at": "2026-12-25T09:10:50.441Z"
   },
-  "scanned_at": "2026-12-19T10:29:36.720Z",
+  "scanned_at": "2026-12-25T12:19:14.220Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 6,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=bearblog.dev&hideResults=on",
-    "tested_at": "2026-12-19T10:29:36.720Z"
+    "tested_at": "2026-12-25T12:19:14.220Z"
   },
   "trackers": {
     "url": "https://bearblog.dev",

@@ -13,14 +13,14 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=wisprflow.ai",
-    "tested_at": "2026-12-22T11:42:13.023Z"
+    "tested_at": "2026-12-25T09:10:20.152Z"
   },
-  "scanned_at": "2026-12-22T11:42:13.659Z",
+  "scanned_at": "2026-12-25T11:43:27.624Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=wisprflow.ai&hideResults=on",
-    "tested_at": "2026-12-16T15:33:24.901Z"
+    "tested_at": "2026-12-25T11:43:27.624Z"
   },
   "trackers": {
     "url": "https://wisprflow.ai",
@@ -34,6 +34,6 @@
         "host": "inline code"
       }
     ],
-    "tested_at": "2026-10-01T07:02:33.687Z"
+    "tested_at": "2026-12-25T08:57:09.751Z"
   }
 }

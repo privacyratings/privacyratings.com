@@ -3,9 +3,9 @@
     "repo": "Alinto/sogo",
     "license": "GPL-2.0",
     "archived": false,
-    "checked_at": "2026-12-14T20:59:14.710Z"
+    "checked_at": "2026-12-25T08:55:38.316Z"
   },
-  "scanned_at": "2026-12-14T20:59:14.710Z",
+  "scanned_at": "2026-12-25T08:55:46.774Z",
   "trackers": {
     "url": "https://www.sogo.nu",
     "found": [
@@ -23,6 +23,6 @@
         "host": "www.googletagmanager.com"
       }
     ],
-    "tested_at": "2026-11-03T01:39:04.522Z"
+    "tested_at": "2026-12-25T08:55:46.774Z"
   }
 }

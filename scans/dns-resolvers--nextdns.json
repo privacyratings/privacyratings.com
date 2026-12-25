@@ -4,7 +4,7 @@
     "repo": "nextdns/nextdns",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-12-23T11:32:53.899Z"
+    "checked_at": "2026-12-25T08:55:55.212Z"
   },
   "internetnl": {
     "web": {
@@ -19,9 +19,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=nextdns.io",
-    "tested_at": "2026-12-19T10:06:34.208Z"
+    "tested_at": "2026-12-25T09:03:40.867Z"
   },
-  "scanned_at": "2026-12-23T11:32:53.899Z",
+  "scanned_at": "2026-12-25T10:50:43.522Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 6,
@@ -31,6 +31,6 @@
   "trackers": {
     "url": "https://nextdns.io",
     "found": [],
-    "tested_at": "2026-11-03T01:39:49.834Z"
+    "tested_at": "2026-12-25T08:56:39.812Z"
   }
 }

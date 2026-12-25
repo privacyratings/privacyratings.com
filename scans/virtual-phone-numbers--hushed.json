@@ -13,14 +13,14 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=hushed.com",
-    "tested_at": "2026-12-18T10:36:39.949Z"
+    "tested_at": "2026-12-25T08:57:24.564Z"
   },
-  "scanned_at": "2026-12-18T10:36:42.817Z",
+  "scanned_at": "2026-12-25T10:29:37.524Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=hushed.com&hideResults=on",
-    "tested_at": "2026-12-11T21:13:10.462Z"
+    "tested_at": "2026-12-25T10:29:37.524Z"
   },
   "trackers": {
     "url": "https://hushed.com",
@@ -40,6 +40,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:44.264Z"
+    "tested_at": "2026-12-25T08:56:31.414Z"
   }
 }

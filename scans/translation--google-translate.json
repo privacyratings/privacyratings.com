@@ -8,19 +8,19 @@
     }
   },
   "observatory": {
-    "grade": "B",
-    "score": 70,
-    "tests_passed": 9,
+    "grade": "C",
+    "score": 50,
+    "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=translate.google.com",
-    "tested_at": "2026-12-22T11:42:08.735Z"
+    "tested_at": "2026-12-25T09:10:18.434Z"
   },
-  "scanned_at": "2026-12-22T11:42:09.227Z",
+  "scanned_at": "2026-12-25T11:33:51.630Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 16,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=translate.google.com&hideResults=on",
-    "tested_at": "2026-12-20T10:23:07.713Z"
+    "tested_at": "2026-12-25T11:33:51.630Z"
   },
   "trackers": {
     "url": "https://translate.google.com",

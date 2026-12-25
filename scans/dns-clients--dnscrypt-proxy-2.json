@@ -3,12 +3,12 @@
     "repo": "DNSCrypt/dnscrypt-proxy",
     "license": "ISC",
     "archived": false,
-    "checked_at": "2026-12-24T11:35:31.049Z"
+    "checked_at": "2026-12-25T08:55:56.555Z"
   },
-  "scanned_at": "2026-12-24T11:35:31.049Z",
+  "scanned_at": "2026-12-25T08:56:50.228Z",
   "trackers": {
     "url": "https://dnscrypt.info",
     "found": [],
-    "tested_at": "2026-11-03T01:39:56.507Z"
+    "tested_at": "2026-12-25T08:56:50.227Z"
   }
 }

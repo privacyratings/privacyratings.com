@@ -13,14 +13,14 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=forms.cloud.microsoft",
-    "tested_at": "2026-12-22T11:42:03.698Z"
+    "tested_at": "2026-12-25T09:10:15.615Z"
   },
-  "scanned_at": "2026-12-22T11:42:04.051Z",
+  "scanned_at": "2026-12-25T11:33:48.213Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=forms.cloud.microsoft&hideResults=on",
-    "tested_at": "2026-12-16T00:40:05.502Z"
+    "tested_at": "2026-12-25T11:33:48.213Z"
   },
   "trackers": {
     "url": "https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes",

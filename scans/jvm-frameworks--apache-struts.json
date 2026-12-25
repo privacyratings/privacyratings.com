@@ -3,9 +3,9 @@
     "repo": "apache/struts",
     "license": "Apache-2.0",
     "archived": false,
-    "checked_at": "2026-12-04T05:17:23.978Z"
+    "checked_at": "2026-12-25T08:56:31.198Z"
   },
-  "scanned_at": "2026-12-04T05:17:23.978Z",
+  "scanned_at": "2026-12-25T08:56:31.198Z",
   "trackers": {
     "url": "https://struts.apache.org",
     "found": [],

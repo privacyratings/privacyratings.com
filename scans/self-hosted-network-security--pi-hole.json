@@ -3,9 +3,9 @@
     "repo": "pi-hole/pi-hole",
     "license": null,
     "archived": false,
-    "checked_at": "2026-11-15T11:59:10.742Z"
+    "checked_at": "2026-12-25T08:55:58.739Z"
   },
-  "scanned_at": "2026-11-15T11:59:10.742Z",
+  "scanned_at": "2026-12-25T08:56:54.911Z",
   "trackers": {
     "url": "https://pi-hole.net",
     "found": [
@@ -15,6 +15,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:59.639Z"
+    "tested_at": "2026-12-25T08:56:54.911Z"
   }
 }

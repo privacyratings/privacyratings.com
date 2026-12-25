@@ -13,18 +13,18 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.startpage.com",
-    "tested_at": "2026-12-16T00:27:26.172Z"
+    "tested_at": "2026-12-25T08:56:25.668Z"
   },
-  "scanned_at": "2026-12-24T11:39:34.237Z",
+  "scanned_at": "2026-12-25T09:41:33.416Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.startpage.com&hideResults=on",
-    "tested_at": "2026-12-24T11:39:34.237Z"
+    "tested_at": "2026-12-25T09:41:33.416Z"
   },
   "trackers": {
     "url": "https://www.startpage.com",
     "found": [],
-    "tested_at": "2026-11-03T01:39:14.194Z"
+    "tested_at": "2026-12-25T08:56:01.380Z"
   }
 }

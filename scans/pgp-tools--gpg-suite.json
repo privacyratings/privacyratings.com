@@ -3,12 +3,12 @@
     "repo": "GPGTools/GPGTools_Installer",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-19T10:06:14.737Z"
+    "checked_at": "2026-12-25T08:55:48.290Z"
   },
-  "scanned_at": "2026-12-19T10:06:14.737Z",
+  "scanned_at": "2026-12-25T08:56:14.290Z",
   "trackers": {
     "url": "https://gpgtools.org",
     "found": [],
-    "tested_at": "2026-11-03T01:39:23.308Z"
+    "tested_at": "2026-12-25T08:56:14.290Z"
   }
 }

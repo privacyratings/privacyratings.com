@@ -13,17 +13,17 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=paperform.co",
-    "tested_at": "2026-12-22T11:42:05.382Z"
+    "tested_at": "2026-12-25T09:10:16.207Z"
   },
-  "scanned_at": "2026-12-22T11:42:06.253Z",
+  "scanned_at": "2026-12-25T11:30:50.542Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=paperform.co&hideResults=on",
-    "tested_at": "2026-12-17T11:09:47.664Z"
+    "tested_at": "2026-12-25T11:30:50.542Z"
   },
   "trackers": {
-    "url": "https://paperform.co",
+    "url": "https://paperform.com/",
     "found": [
       {
         "name": "G2",
@@ -43,6 +43,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-10-01T07:02:29.625Z"
+    "tested_at": "2026-12-25T08:57:08.680Z"
   }
 }

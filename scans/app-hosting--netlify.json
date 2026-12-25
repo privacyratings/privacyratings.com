@@ -13,14 +13,14 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.netlify.com",
-    "tested_at": "2026-12-21T11:54:32.402Z"
+    "tested_at": "2026-12-25T09:04:03.980Z"
   },
-  "scanned_at": "2026-12-21T11:54:32.896Z",
+  "scanned_at": "2026-12-25T11:10:54.599Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=app.netlify.com&hideResults=on",
-    "tested_at": "2026-12-14T21:12:53.049Z"
+    "tested_at": "2026-12-25T11:10:54.599Z"
   },
   "trackers": {
     "url": "https://www.netlify.com",
@@ -39,6 +39,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:54.768Z"
+    "tested_at": "2026-12-25T08:56:47.949Z"
   }
 }

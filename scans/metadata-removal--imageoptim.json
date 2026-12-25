@@ -3,12 +3,12 @@
     "repo": "ImageOptim/ImageOptim",
     "license": "GPL-2.0",
     "archived": false,
-    "checked_at": "2026-12-20T10:11:49.624Z"
+    "checked_at": "2026-12-25T08:55:50.834Z"
   },
-  "scanned_at": "2026-12-20T10:11:49.624Z",
+  "scanned_at": "2026-12-25T08:56:23.375Z",
   "trackers": {
     "url": "https://imageoptim.com/mac",
     "found": [],
-    "tested_at": "2026-11-03T01:39:36.752Z"
+    "tested_at": "2026-12-25T08:56:23.375Z"
   }
 }

@@ -3,9 +3,9 @@
     "repo": "omacom/omarchy",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-11-17T13:31:38.964Z"
+    "checked_at": "2026-12-25T08:56:01.966Z"
   },
-  "scanned_at": "2026-11-17T13:31:38.964Z",
+  "scanned_at": "2026-12-25T08:57:00.015Z",
   "trackers": {
     "url": "https://omarchy.org",
     "found": [
@@ -22,6 +22,6 @@
         "analytics": true
       }
     ],
-    "tested_at": "2026-11-03T01:40:04.823Z"
+    "tested_at": "2026-12-25T08:57:00.015Z"
   }
 }

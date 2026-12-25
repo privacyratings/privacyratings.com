@@ -13,14 +13,14 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mailjet.com",
-    "tested_at": "2026-12-16T00:27:16.373Z"
+    "tested_at": "2026-12-25T08:56:07.234Z"
   },
-  "scanned_at": "2026-12-24T11:35:32.410Z",
+  "scanned_at": "2026-12-25T09:31:38.830Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=mailjet.com&hideResults=on",
-    "tested_at": "2026-12-24T11:35:32.410Z"
+    "tested_at": "2026-12-25T09:31:38.830Z"
   },
   "trackers": {
     "url": "https://www.mailjet.com",
@@ -59,6 +59,6 @@
         "host": "inline code"
       }
     ],
-    "tested_at": "2026-10-01T07:02:23.606Z"
+    "tested_at": "2026-12-25T08:55:52.581Z"
   }
 }

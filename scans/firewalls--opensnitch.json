@@ -3,12 +3,12 @@
     "repo": "evilsocket/opensnitch",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-24T11:35:31.628Z"
+    "checked_at": "2026-12-25T08:55:57.059Z"
   },
-  "scanned_at": "2026-12-24T11:35:31.628Z",
+  "scanned_at": "2026-12-25T08:56:51.598Z",
   "trackers": {
     "url": "https://github.com/evilsocket/opensnitch",
     "skipped": "The website is a code host or app store page, not a site run by the project.",
-    "tested_at": "2026-11-03T01:39:56.502Z"
+    "tested_at": "2026-12-25T08:56:51.598Z"
   }
 }

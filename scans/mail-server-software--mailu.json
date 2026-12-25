@@ -3,12 +3,12 @@
     "repo": "Mailu/Mailu",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-14T20:59:16.487Z"
+    "checked_at": "2026-12-25T08:55:40.008Z"
   },
-  "scanned_at": "2026-12-14T20:59:16.487Z",
+  "scanned_at": "2026-12-25T08:55:52.206Z",
   "trackers": {
     "url": "https://mailu.io/2024.06/",
     "found": [],
-    "tested_at": "2026-11-03T01:39:08.517Z"
+    "tested_at": "2026-12-25T08:55:52.206Z"
   }
 }

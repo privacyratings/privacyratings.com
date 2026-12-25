@@ -13,18 +13,18 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=narayana.im",
-    "tested_at": "2026-12-18T10:36:46.512Z"
+    "tested_at": "2026-12-25T08:57:27.491Z"
   },
-  "scanned_at": "2026-12-18T10:36:49.250Z",
+  "scanned_at": "2026-12-25T10:28:26.760Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=narayana.im&hideResults=on",
-    "tested_at": "2026-12-11T21:14:38.894Z"
+    "tested_at": "2026-12-25T10:28:26.760Z"
   },
   "trackers": {
     "url": "https://narayana.im",
     "found": [],
-    "tested_at": "2026-11-03T01:39:46.604Z"
+    "tested_at": "2026-12-25T08:56:33.826Z"
   }
 }

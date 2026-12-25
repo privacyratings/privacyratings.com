@@ -3,9 +3,9 @@
     "repo": "labstack/echo",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-12-03T03:54:04.432Z"
+    "checked_at": "2026-12-25T08:56:29.926Z"
   },
-  "scanned_at": "2026-12-03T03:54:04.432Z",
+  "scanned_at": "2026-12-25T08:56:29.926Z",
   "trackers": {
     "url": "https://echo.labstack.com",
     "found": [

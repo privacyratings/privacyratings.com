@@ -13,14 +13,14 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.deepl.com",
-    "tested_at": "2026-12-22T11:42:08.165Z"
+    "tested_at": "2026-12-25T09:10:18.258Z"
   },
-  "scanned_at": "2026-12-22T11:42:08.642Z",
+  "scanned_at": "2026-12-25T11:36:53.978Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.deepl.com&hideResults=on",
-    "tested_at": "2026-12-16T00:41:25.335Z"
+    "tested_at": "2026-12-25T11:36:53.978Z"
   },
   "trackers": {
     "url": "https://www.deepl.com/en",

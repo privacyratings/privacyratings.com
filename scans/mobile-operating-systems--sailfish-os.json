@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-24T11:35:32.711Z",
+  "scanned_at": "2026-12-25T08:56:58.588Z",
   "trackers": {
     "url": "https://sailfishos.org",
     "found": [
@@ -10,6 +10,6 @@
         "analytics": true
       }
     ],
-    "tested_at": "2026-11-03T01:40:03.572Z"
+    "tested_at": "2026-12-25T08:56:58.588Z"
   }
 }

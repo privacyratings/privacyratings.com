@@ -13,14 +13,14 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.nccgroup.com",
-    "tested_at": "2026-12-17T10:59:57.890Z"
+    "tested_at": "2026-12-25T08:57:07.431Z"
   },
-  "scanned_at": "2026-12-17T10:59:59.872Z",
+  "scanned_at": "2026-12-25T10:07:19.912Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.nccgroup.com&hideResults=on",
-    "tested_at": "2026-12-12T19:45:54.942Z"
+    "tested_at": "2026-12-25T10:07:19.912Z"
   },
   "trackers": {
     "url": "https://www.nccgroup.com",
@@ -34,6 +34,6 @@
         "host": "www.googletagmanager.com"
       }
     ],
-    "tested_at": "2026-11-03T01:39:32.982Z"
+    "tested_at": "2026-12-25T08:56:19.580Z"
   }
 }

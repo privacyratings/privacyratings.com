@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.fortimailcloud.com",
-    "tested_at": "2026-12-14T20:59:23.038Z"
+    "tested_at": "2026-12-25T08:56:00.447Z"
   },
-  "scanned_at": "2026-12-22T11:47:14.154Z",
+  "scanned_at": "2026-12-25T09:24:05.222Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
@@ -25,6 +25,6 @@
   "trackers": {
     "url": "https://www.fortinet.com/products/email-security",
     "found": [],
-    "tested_at": "2026-10-03T09:53:54.844Z"
+    "tested_at": "2026-12-25T08:55:47.370Z"
   }
 }

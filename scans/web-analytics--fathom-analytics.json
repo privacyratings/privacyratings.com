@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=usefathom.com",
-    "tested_at": "2026-12-24T11:35:37.478Z"
+    "tested_at": "2026-12-25T09:10:36.145Z"
   },
-  "scanned_at": "2026-12-24T11:35:37.732Z",
+  "scanned_at": "2026-12-25T11:55:43.530Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

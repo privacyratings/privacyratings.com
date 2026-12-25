@@ -13,18 +13,18 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.exifremove.com",
-    "tested_at": "2026-12-16T15:26:42.325Z"
+    "tested_at": "2026-12-25T08:56:58.365Z"
   },
-  "scanned_at": "2026-12-16T15:26:42.772Z",
+  "scanned_at": "2026-12-25T09:57:42.527Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.exifremove.com&hideResults=on",
-    "tested_at": "2026-12-10T19:51:09.808Z"
+    "tested_at": "2026-12-25T09:57:42.527Z"
   },
   "trackers": {
     "url": "https://www.exifremove.com",
     "found": [],
-    "tested_at": "2026-11-03T01:39:29.577Z"
+    "tested_at": "2026-12-25T08:56:17.369Z"
   }
 }

@@ -3,12 +3,19 @@
     "repo": "LadybirdBrowser/ladybird",
     "license": "BSD-2-Clause",
     "archived": false,
-    "checked_at": "2026-12-16T00:27:17.270Z"
+    "checked_at": "2026-12-25T08:55:40.898Z"
   },
-  "scanned_at": "2026-12-16T00:27:17.270Z",
+  "scanned_at": "2026-12-25T08:55:53.995Z",
   "trackers": {
     "url": "https://ladybird.org",
-    "found": [],
-    "tested_at": "2026-10-01T07:02:37.737Z"
+    "found": [
+      {
+        "name": "Cloudflare Web Analytics",
+        "host": "static.cloudflareinsights.com",
+        "soft": true,
+        "analytics": true
+      }
+    ],
+    "tested_at": "2026-12-25T08:55:53.995Z"
   }
 }

@@ -3,9 +3,9 @@
     "repo": "mastodon/mastodon",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-09T17:57:58.895Z"
+    "checked_at": "2026-12-25T08:56:39.606Z"
   },
-  "scanned_at": "2026-12-09T17:57:58.895Z",
+  "scanned_at": "2026-12-25T08:56:39.606Z",
   "trackers": {
     "url": "https://joinmastodon.org",
     "found": [],

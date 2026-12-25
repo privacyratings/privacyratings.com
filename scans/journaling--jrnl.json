@@ -3,9 +3,9 @@
     "repo": "jrnl-org/jrnl",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-11-20T12:59:21.280Z"
+    "checked_at": "2026-12-25T08:56:08.258Z"
   },
-  "scanned_at": "2026-11-20T12:59:21.280Z",
+  "scanned_at": "2026-12-25T08:57:05.965Z",
   "trackers": {
     "url": "https://jrnl.sh/en/stable/",
     "found": [
@@ -21,6 +21,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-10-01T07:02:21.752Z"
+    "tested_at": "2026-12-25T08:57:05.965Z"
   }
 }

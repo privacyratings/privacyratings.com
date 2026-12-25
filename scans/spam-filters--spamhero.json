@@ -13,14 +13,14 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.spamhero.com",
-    "tested_at": "2026-12-14T20:59:29.074Z"
+    "tested_at": "2026-12-25T08:56:06.229Z"
   },
-  "scanned_at": "2026-12-23T11:39:05.725Z",
+  "scanned_at": "2026-12-25T09:26:18.564Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.spamhero.com&hideResults=on",
-    "tested_at": "2026-12-23T11:39:05.725Z"
+    "tested_at": "2026-12-25T09:26:18.564Z"
   },
   "trackers": {
     "url": "https://www.spamhero.com",
@@ -46,6 +46,6 @@
         "host": "embed.tawk.to"
       }
     ],
-    "tested_at": "2026-11-03T01:39:06.520Z"
+    "tested_at": "2026-12-25T08:55:49.055Z"
   }
 }

@@ -4,7 +4,7 @@
     "repo": "Peergos/Peergos",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-11-25T14:29:15.183Z"
+    "checked_at": "2026-12-25T08:56:16.580Z"
   },
   "internetnl": {
     "web": {
@@ -19,14 +19,14 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=peergos.org",
-    "tested_at": "2026-12-23T11:33:25.566Z"
+    "tested_at": "2026-12-25T09:10:30.856Z"
   },
-  "scanned_at": "2026-12-23T11:33:26.872Z",
+  "scanned_at": "2026-12-25T11:51:22.013Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=peergos.org&hideResults=on",
-    "tested_at": "2026-12-18T10:51:38.112Z"
+    "tested_at": "2026-12-25T11:51:22.013Z"
   },
   "trackers": {
     "url": "https://peergos.org",

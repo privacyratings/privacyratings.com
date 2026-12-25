@@ -1,22 +1,13 @@
 {
-  "scanned_at": "2026-10-01T07:02:33.995Z",
+  "scanned_at": "2026-12-25T08:57:10.759Z",
   "trackers": {
     "url": "https://www.livehome3d.com",
     "found": [
-      {
-        "name": "Google Analytics",
-        "host": "www.google-analytics.com"
-      },
-      {
-        "name": "Google Fonts",
-        "host": "fonts.gstatic.com",
-        "soft": true
-      },
       {
         "name": "Google Tag Manager",
         "host": "www.googletagmanager.com"
       }
     ],
-    "tested_at": "2026-10-01T07:02:33.995Z"
+    "tested_at": "2026-12-25T08:57:10.759Z"
   }
 }

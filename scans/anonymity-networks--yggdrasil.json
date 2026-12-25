@@ -3,12 +3,12 @@
     "repo": "yggdrasil-network/yggdrasil-go",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-24T11:35:32.531Z"
+    "checked_at": "2026-12-25T08:55:57.849Z"
   },
-  "scanned_at": "2026-12-24T11:35:32.531Z",
+  "scanned_at": "2026-12-25T08:56:53.716Z",
   "trackers": {
     "url": "https://yggdrasil-network.github.io",
     "found": [],
-    "tested_at": "2026-11-03T01:39:58.183Z"
+    "tested_at": "2026-12-25T08:56:53.716Z"
   }
 }

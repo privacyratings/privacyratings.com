@@ -13,14 +13,14 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=wormhole.app",
-    "tested_at": "2026-12-23T11:33:27.017Z"
+    "tested_at": "2026-12-25T09:10:33.526Z"
   },
-  "scanned_at": "2026-12-23T11:33:27.429Z",
+  "scanned_at": "2026-12-25T11:51:22.353Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 6,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=wormhole.app&hideResults=on",
-    "tested_at": "2026-12-16T15:36:50.000Z"
+    "tested_at": "2026-12-25T11:51:22.353Z"
   },
   "trackers": {
     "url": "https://wormhole.app",

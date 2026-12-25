@@ -13,18 +13,18 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.infomaniak.com",
-    "tested_at": "2026-12-20T10:12:05.508Z"
+    "tested_at": "2026-12-25T09:03:59.165Z"
   },
-  "scanned_at": "2026-12-20T10:12:08.580Z",
+  "scanned_at": "2026-12-25T11:03:12.676Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.infomaniak.com&hideResults=on",
-    "tested_at": "2026-12-14T21:05:57.701Z"
+    "tested_at": "2026-12-25T11:03:12.676Z"
   },
   "trackers": {
     "url": "https://www.infomaniak.com/en",
     "found": [],
-    "tested_at": "2026-11-03T01:39:53.793Z"
+    "tested_at": "2026-12-25T08:56:45.578Z"
   }
 }

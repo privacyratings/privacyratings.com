@@ -13,14 +13,14 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=redirectdetective.com",
-    "tested_at": "2026-12-16T15:26:45.545Z"
+    "tested_at": "2026-12-25T08:57:01.593Z"
   },
-  "scanned_at": "2026-12-19T10:09:00.030Z",
+  "scanned_at": "2026-12-25T10:00:50.929Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=redirectdetective.com&hideResults=on",
-    "tested_at": "2026-12-19T10:09:00.030Z"
+    "tested_at": "2026-12-25T10:00:50.929Z"
   },
   "trackers": {
     "url": "https://redirectdetective.com",
@@ -31,6 +31,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:31.538Z"
+    "tested_at": "2026-12-25T08:56:18.686Z"
   }
 }

@@ -1,8 +1,13 @@
 {
-  "scanned_at": "2026-10-01T07:02:28.072Z",
+  "scanned_at": "2026-12-25T08:57:06.868Z",
   "trackers": {
     "url": "https://basecamp.com",
-    "found": [],
-    "tested_at": "2026-10-01T07:02:28.072Z"
+    "found": [
+      {
+        "name": "PostHog",
+        "host": "inline code"
+      }
+    ],
+    "tested_at": "2026-12-25T08:57:06.868Z"
   }
 }

@@ -13,18 +13,18 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=console.aws.amazon.com",
-    "tested_at": "2026-12-19T10:06:38.253Z"
+    "tested_at": "2026-12-25T09:03:45.840Z"
   },
-  "scanned_at": "2026-12-19T10:06:42.859Z",
+  "scanned_at": "2026-12-25T10:56:49.361Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=console.aws.amazon.com&hideResults=on",
-    "tested_at": "2026-12-13T19:21:41.142Z"
+    "tested_at": "2026-12-25T10:56:49.361Z"
   },
   "trackers": {
     "url": "https://aws.amazon.com",
     "found": [],
-    "tested_at": "2026-11-03T01:39:51.966Z"
+    "tested_at": "2026-12-25T08:56:43.193Z"
   }
 }

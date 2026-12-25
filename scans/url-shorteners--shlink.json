@@ -1,11 +1,11 @@
 {
   "github": {
-    "repo": "shlinkio/shlink",
+    "repo": "getshlink/shlink",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-12-06T13:36:30.795Z"
+    "checked_at": "2026-12-25T08:56:35.241Z"
   },
-  "scanned_at": "2026-12-06T13:36:30.795Z",
+  "scanned_at": "2026-12-25T08:56:35.241Z",
   "trackers": {
     "url": "https://shlink.io",
     "found": [

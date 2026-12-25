@@ -3,12 +3,12 @@
     "repo": "beemdevelopment/Aegis",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-18T10:36:37.067Z"
+    "checked_at": "2026-12-25T08:55:46.746Z"
   },
-  "scanned_at": "2026-12-18T10:36:37.068Z",
+  "scanned_at": "2026-12-25T08:56:09.084Z",
   "trackers": {
     "url": "https://getaegis.app",
     "found": [],
-    "tested_at": "2026-11-03T01:39:19.340Z"
+    "tested_at": "2026-12-25T08:56:09.084Z"
   }
 }

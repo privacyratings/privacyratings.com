@@ -3,12 +3,12 @@
     "repo": "virt-manager/virt-manager",
     "license": "GPL-2.0",
     "archived": false,
-    "checked_at": "2026-11-19T13:18:23.702Z"
+    "checked_at": "2026-12-25T08:56:05.824Z"
   },
-  "scanned_at": "2026-11-19T13:18:23.702Z",
+  "scanned_at": "2026-12-25T08:57:05.978Z",
   "trackers": {
     "url": "https://virt-manager.org",
     "found": [],
-    "tested_at": "2026-11-03T01:40:08.941Z"
+    "tested_at": "2026-12-25T08:57:05.978Z"
   }
 }

@@ -3,9 +3,9 @@
     "repo": "gleam-wisp/wisp",
     "license": "Apache-2.0",
     "archived": false,
-    "checked_at": "2026-12-05T13:25:50.167Z"
+    "checked_at": "2026-12-25T08:56:33.051Z"
   },
-  "scanned_at": "2026-12-14T20:59:18.063Z",
+  "scanned_at": "2026-12-25T08:56:33.051Z",
   "trackers": {
     "url": "https://gleam-wisp.github.io/wisp/",
     "found": [],

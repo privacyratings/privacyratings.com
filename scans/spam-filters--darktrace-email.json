@@ -13,14 +13,14 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=customerportal.darktrace.com",
-    "tested_at": "2026-12-14T20:59:19.781Z"
+    "tested_at": "2026-12-25T08:55:58.931Z"
   },
-  "scanned_at": "2026-12-20T10:17:32.595Z",
+  "scanned_at": "2026-12-25T09:21:04.356Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=customerportal.darktrace.com&hideResults=on",
-    "tested_at": "2026-12-20T10:17:32.595Z"
+    "tested_at": "2026-12-25T09:21:04.356Z"
   },
   "trackers": {
     "url": "https://www.darktrace.com/products/email",
@@ -30,6 +30,6 @@
         "host": "www.googletagmanager.com"
       }
     ],
-    "tested_at": "2026-10-03T09:53:54.860Z"
+    "tested_at": "2026-12-25T08:55:47.039Z"
   }
 }

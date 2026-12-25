@@ -3,12 +3,12 @@
     "repo": "WebKit/WebKit",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-16T00:27:17.299Z"
+    "checked_at": "2026-12-25T08:55:41.161Z"
   },
-  "scanned_at": "2026-12-16T00:27:17.299Z",
+  "scanned_at": "2026-12-25T08:55:56.005Z",
   "trackers": {
     "url": "https://www.apple.com/safari/",
     "found": [],
-    "tested_at": "2026-11-03T01:39:09.392Z"
+    "tested_at": "2026-12-25T08:55:56.005Z"
   }
 }

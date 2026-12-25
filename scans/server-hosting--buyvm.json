@@ -13,14 +13,14 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=my.frantech.ca",
-    "tested_at": "2026-12-13T19:10:24.524Z"
+    "tested_at": "2026-12-25T09:03:55.849Z"
   },
-  "scanned_at": "2026-12-13T19:24:21.695Z",
+  "scanned_at": "2026-12-25T11:00:01.744Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=my.frantech.ca&hideResults=on",
-    "tested_at": "2026-12-13T19:24:21.695Z"
+    "tested_at": "2026-12-25T11:00:01.744Z"
   },
   "trackers": {
     "url": "https://buyvm.net",
@@ -43,6 +43,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:52.608Z"
+    "tested_at": "2026-12-25T08:56:43.670Z"
   }
 }

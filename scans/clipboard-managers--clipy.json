@@ -1,11 +1,11 @@
 {
   "github": {
     "repo": "Clipy/Clipy",
-    "license": "MIT",
+    "license": null,
     "archived": false,
-    "checked_at": "2026-11-18T13:08:23.098Z"
+    "checked_at": "2026-12-25T08:56:04.076Z"
   },
-  "scanned_at": "2026-11-18T13:08:23.098Z",
+  "scanned_at": "2026-12-25T08:57:04.208Z",
   "trackers": {
     "url": "https://clipy-app.com",
     "found": [
@@ -24,6 +24,6 @@
         "host": "www.googletagmanager.com"
       }
     ],
-    "tested_at": "2026-11-03T01:40:06.736Z"
+    "tested_at": "2026-12-25T08:57:04.208Z"
   }
 }

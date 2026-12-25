@@ -3,12 +3,12 @@
     "repo": "GAM-team/got-your-back",
     "license": "Apache-2.0",
     "archived": false,
-    "checked_at": "2026-12-14T20:59:15.330Z"
+    "checked_at": "2026-12-25T08:55:39.012Z"
   },
-  "scanned_at": "2026-12-14T20:59:15.330Z",
+  "scanned_at": "2026-12-25T08:55:49.398Z",
   "trackers": {
     "url": "https://github.com/GAM-team/got-your-back",
     "skipped": "The website is a code host or app store page, not a site run by the project.",
-    "tested_at": "2026-11-03T01:39:06.588Z"
+    "tested_at": "2026-12-25T08:55:49.398Z"
   }
 }

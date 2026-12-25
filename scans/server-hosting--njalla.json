@@ -13,18 +13,18 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=njal.la",
-    "tested_at": "2026-12-20T10:11:56.801Z"
+    "tested_at": "2026-12-25T09:03:53.786Z"
   },
-  "scanned_at": "2026-12-20T10:12:08.773Z",
+  "scanned_at": "2026-12-25T11:04:59.804Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=njal.la&hideResults=on",
-    "tested_at": "2026-12-16T15:26:27.317Z"
+    "tested_at": "2026-12-25T11:04:59.804Z"
   },
   "trackers": {
     "url": "https://njal.la/servers/",
     "found": [],
-    "tested_at": "2026-11-03T01:39:53.379Z"
+    "tested_at": "2026-12-25T08:56:46.010Z"
   }
 }

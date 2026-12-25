@@ -3,12 +3,12 @@
     "repo": "windirstat/windirstat",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-11-18T13:08:22.573Z"
+    "checked_at": "2026-12-25T08:56:03.574Z"
   },
-  "scanned_at": "2026-11-18T13:08:22.573Z",
+  "scanned_at": "2026-12-25T08:57:03.516Z",
   "trackers": {
     "url": "https://windirstat.net",
     "found": [],
-    "tested_at": "2026-10-01T07:02:27.708Z"
+    "tested_at": "2026-12-25T08:57:03.516Z"
   }
 }

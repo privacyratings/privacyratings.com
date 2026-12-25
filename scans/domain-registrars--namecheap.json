@@ -13,17 +13,17 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.namecheap.com",
-    "tested_at": "2026-12-20T10:11:56.050Z"
+    "tested_at": "2026-12-25T09:03:52.894Z"
   },
-  "scanned_at": "2026-12-20T10:11:56.192Z",
+  "scanned_at": "2026-12-25T10:57:17.218Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.namecheap.com&hideResults=on",
-    "tested_at": "2026-12-13T19:21:50.564Z"
+    "tested_at": "2026-12-25T10:57:17.218Z"
   },
   "trackers": {
     "error": "HTTP 403",
-    "tested_at": "2026-11-03T01:39:51.062Z"
+    "tested_at": "2026-12-25T08:56:42.184Z"
   }
 }

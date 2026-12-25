@@ -3,12 +3,12 @@
     "repo": "wallabag/wallabag",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-12-17T10:59:57.199Z"
+    "checked_at": "2026-12-25T08:55:44.558Z"
   },
-  "scanned_at": "2026-12-17T10:59:57.199Z",
+  "scanned_at": "2026-12-25T08:56:03.864Z",
   "trackers": {
     "url": "https://wallabag.org",
     "found": [],
-    "tested_at": "2026-11-03T01:39:16.190Z"
+    "tested_at": "2026-12-25T08:56:03.864Z"
   }
 }

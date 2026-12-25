@@ -3,9 +3,9 @@
     "repo": "Foundry376/Mailspring",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-13T19:10:13.663Z"
+    "checked_at": "2026-12-25T08:55:37.508Z"
   },
-  "scanned_at": "2026-12-13T19:10:13.663Z",
+  "scanned_at": "2026-12-25T08:55:44.826Z",
   "trackers": {
     "url": "https://www.getmailspring.com",
     "found": [
@@ -19,6 +19,6 @@
         "host": "static.ads-twitter.com"
       }
     ],
-    "tested_at": "2026-10-01T07:02:35.346Z"
+    "tested_at": "2026-12-25T08:55:44.825Z"
   }
 }

@@ -1,27 +1,8 @@
 {
-  "scanned_at": "2026-11-03T01:39:41.583Z",
+  "scanned_at": "2026-12-25T08:56:26.251Z",
   "trackers": {
-    "url": "https://www.viber.com/en/",
-    "found": [
-      {
-        "name": "Google Fonts",
-        "host": "fonts.googleapis.com",
-        "soft": true
-      },
-      {
-        "name": "Google Tag Manager",
-        "host": "www.googletagmanager.com"
-      },
-      {
-        "name": "Mixpanel",
-        "host": "inline code"
-      },
-      {
-        "name": "OneTrust",
-        "host": "cdn.cookielaw.org",
-        "soft": true
-      }
-    ],
-    "tested_at": "2026-11-03T01:39:41.583Z"
+    "url": "https://www.viber.com",
+    "found": [],
+    "tested_at": "2026-12-25T08:56:26.251Z"
   }
 }

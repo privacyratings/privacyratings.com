@@ -1,15 +1,15 @@
 {
-  "scanned_at": "2026-11-03T01:40:06.886Z",
+  "scanned_at": "2026-12-25T08:57:04.442Z",
   "trackers": {
     "url": "https://pasteapp.io",
     "found": [
       {
-        "name": "Plausible",
-        "host": "plausible.io",
+        "name": "Cloudflare Web Analytics",
+        "host": "static.cloudflareinsights.com",
         "soft": true,
         "analytics": true
       }
     ],
-    "tested_at": "2026-11-03T01:40:06.886Z"
+    "tested_at": "2026-12-25T08:57:04.442Z"
   }
 }

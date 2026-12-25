@@ -4,7 +4,7 @@
     "repo": "eventure/hide.client.linux",
     "license": "GPL-2.0",
     "archived": false,
-    "checked_at": "2026-12-22T11:41:54.794Z"
+    "checked_at": "2026-12-25T08:55:54.341Z"
   },
   "internetnl": {
     "web": {
@@ -19,9 +19,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=hide.me",
-    "tested_at": "2026-12-18T10:37:04.325Z"
+    "tested_at": "2026-12-25T08:57:34.555Z"
   },
-  "scanned_at": "2026-12-22T11:41:54.794Z",
+  "scanned_at": "2026-12-25T10:38:50.902Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
@@ -31,6 +31,6 @@
   "trackers": {
     "url": "https://hide.me/en/",
     "found": [],
-    "tested_at": "2026-11-03T01:39:46.425Z"
+    "tested_at": "2026-12-25T08:56:35.671Z"
   }
 }

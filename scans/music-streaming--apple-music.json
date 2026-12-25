@@ -13,14 +13,14 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=music.apple.com",
-    "tested_at": "2026-12-12T19:44:27.936Z"
+    "tested_at": "2026-12-25T09:10:47.855Z"
   },
-  "scanned_at": "2026-12-17T11:12:19.860Z",
+  "scanned_at": "2026-12-25T12:07:31.042Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=music.apple.com&hideResults=on",
-    "tested_at": "2026-12-17T11:12:19.860Z"
+    "tested_at": "2026-12-25T12:07:31.042Z"
   },
   "trackers": {
     "url": "https://www.apple.com/apple-music/",

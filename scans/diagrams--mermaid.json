@@ -3,12 +3,12 @@
     "repo": "mermaid-js/mermaid",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-11-21T12:43:16.877Z"
+    "checked_at": "2026-12-25T08:56:08.855Z"
   },
-  "scanned_at": "2026-11-21T12:43:16.877Z",
+  "scanned_at": "2026-12-25T08:57:06.069Z",
   "trackers": {
     "url": "https://mermaid.js.org",
     "found": [],
-    "tested_at": "2026-10-01T07:02:21.734Z"
+    "tested_at": "2026-12-25T08:57:06.069Z"
   }
 }

@@ -13,13 +13,13 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=dns.google",
-    "tested_at": "2026-12-19T10:06:28.100Z"
+    "tested_at": "2026-12-25T09:03:38.959Z"
   },
-  "scanned_at": "2026-12-20T10:19:03.811Z",
+  "scanned_at": "2026-12-25T10:48:05.739Z",
   "ssllabs": {
     "error": "No endpoint could be graded",
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=dns.google&hideResults=on",
-    "tested_at": "2026-12-20T10:19:03.811Z"
+    "tested_at": "2026-12-25T10:48:05.739Z"
   },
   "trackers": {
     "url": "https://developers.google.com/speed/public-dns",
@@ -38,6 +38,6 @@
         "host": "inline code"
       }
     ],
-    "tested_at": "2026-11-03T01:39:49.548Z"
+    "tested_at": "2026-12-25T08:56:39.017Z"
   }
 }

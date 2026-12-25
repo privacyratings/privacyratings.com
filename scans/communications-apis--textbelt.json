@@ -4,7 +4,7 @@
     "repo": "typpo/textbelt",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-12-22T11:41:54.541Z"
+    "checked_at": "2026-12-25T08:55:54.058Z"
   },
   "internetnl": {
     "web": {
@@ -19,9 +19,9 @@
     "tests_passed": 7,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=textbelt.com",
-    "tested_at": "2026-12-18T10:36:55.928Z"
+    "tested_at": "2026-12-25T08:57:31.426Z"
   },
-  "scanned_at": "2026-12-22T11:41:54.541Z",
+  "scanned_at": "2026-12-25T10:35:50.108Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,
@@ -38,6 +38,6 @@
         "analytics": true
       }
     ],
-    "tested_at": "2026-10-01T07:02:24.953Z"
+    "tested_at": "2026-12-25T08:56:34.306Z"
   }
 }

@@ -13,18 +13,18 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=riseup.net",
-    "tested_at": "2026-12-19T10:06:19.862Z"
+    "tested_at": "2026-12-25T09:03:35.811Z"
   },
-  "scanned_at": "2026-12-19T10:06:20.308Z",
+  "scanned_at": "2026-12-25T10:41:41.725Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=riseup.net&hideResults=on",
-    "tested_at": "2026-12-12T19:59:14.609Z"
+    "tested_at": "2026-12-25T10:41:41.725Z"
   },
   "trackers": {
     "url": "https://riseup.net/en/vpn",
     "found": [],
-    "tested_at": "2026-11-03T01:39:47.362Z"
+    "tested_at": "2026-12-25T08:56:37.551Z"
   }
 }

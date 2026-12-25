@@ -13,49 +13,29 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=porkbun.com",
-    "tested_at": "2026-12-20T10:11:58.398Z"
+    "tested_at": "2026-12-25T09:03:53.911Z"
   },
-  "scanned_at": "2026-12-20T10:11:58.761Z",
+  "scanned_at": "2026-12-25T10:56:32.189Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 6,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=porkbun.com&hideResults=on",
-    "tested_at": "2026-12-13T19:21:40.861Z"
+    "tested_at": "2026-12-25T10:56:32.189Z"
   },
   "trackers": {
     "url": "https://porkbun.com",
     "found": [
-      {
-        "name": "Google Analytics",
-        "host": "inline code"
-      },
       {
         "name": "Google Fonts",
         "host": "fonts.googleapis.com",
         "soft": true
       },
       {
-        "name": "Google Tag Manager",
-        "host": "www.googletagmanager.com"
-      },
-      {
-        "name": "LinkedIn Insight",
-        "host": "snap.licdn.com"
-      },
-      {
-        "name": "Meta Pixel",
-        "host": "www.facebook.com"
-      },
-      {
-        "name": "Reddit Pixel",
-        "host": "www.redditstatic.com"
-      },
-      {
         "name": "Trustpilot",
-        "host": "widget.trustpilot.com",
+        "host": "www.trustpilot.com",
         "soft": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:52.049Z"
+    "tested_at": "2026-12-25T08:56:43.260Z"
   }
 }

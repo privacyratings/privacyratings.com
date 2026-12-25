@@ -13,18 +13,18 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=dns.sb",
-    "tested_at": "2026-12-19T10:06:26.150Z"
+    "tested_at": "2026-12-25T09:03:38.627Z"
   },
-  "scanned_at": "2026-12-19T10:06:26.449Z",
+  "scanned_at": "2026-12-25T10:45:46.342Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=dns.sb&hideResults=on",
-    "tested_at": "2026-12-13T19:15:54.383Z"
+    "tested_at": "2026-12-25T10:45:46.342Z"
   },
   "trackers": {
     "url": "https://dns.sb",
     "found": [],
-    "tested_at": "2026-11-03T01:39:49.386Z"
+    "tested_at": "2026-12-25T08:56:39.603Z"
   }
 }

@@ -3,12 +3,12 @@
     "repo": "tailscale/tailscale",
     "license": "BSD-3-Clause",
     "archived": false,
-    "checked_at": "2026-11-16T12:50:00.855Z"
+    "checked_at": "2026-12-25T08:55:59.771Z"
   },
-  "scanned_at": "2026-11-16T12:50:00.855Z",
+  "scanned_at": "2026-12-25T08:56:55.730Z",
   "trackers": {
     "url": "https://tailscale.com",
     "found": [],
-    "tested_at": "2026-11-03T01:40:00.422Z"
+    "tested_at": "2026-12-25T08:56:55.730Z"
   }
 }

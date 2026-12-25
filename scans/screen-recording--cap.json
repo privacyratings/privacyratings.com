@@ -3,12 +3,12 @@
     "repo": "CapSoftware/Cap",
     "license": null,
     "archived": false,
-    "checked_at": "2026-11-23T14:45:43.720Z"
+    "checked_at": "2026-12-25T08:56:13.175Z"
   },
-  "scanned_at": "2026-11-23T14:45:43.720Z",
+  "scanned_at": "2026-12-25T08:57:07.530Z",
   "trackers": {
     "url": "https://cap.so",
     "found": [],
-    "tested_at": "2026-10-01T07:02:33.215Z"
+    "tested_at": "2026-12-25T08:57:07.530Z"
   }
 }

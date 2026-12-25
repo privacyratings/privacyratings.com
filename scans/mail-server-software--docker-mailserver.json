@@ -3,18 +3,12 @@
     "repo": "docker-mailserver/docker-mailserver",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-12-14T20:59:15.789Z"
+    "checked_at": "2026-12-25T08:55:39.485Z"
   },
-  "scanned_at": "2026-12-14T20:59:15.789Z",
+  "scanned_at": "2026-12-25T08:55:50.350Z",
   "trackers": {
     "url": "https://docker-mailserver.github.io/docker-mailserver/latest/",
-    "found": [
-      {
-        "name": "Google Fonts",
-        "host": "fonts.gstatic.com",
-        "soft": true
-      }
-    ],
-    "tested_at": "2026-11-03T01:39:07.334Z"
+    "found": [],
+    "tested_at": "2026-12-25T08:55:50.350Z"
   }
 }

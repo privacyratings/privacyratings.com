@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.linode.com",
-    "tested_at": "2026-12-20T10:12:05.807Z"
+    "tested_at": "2026-12-25T09:03:58.964Z"
   },
-  "scanned_at": "2026-12-20T10:12:06.512Z",
+  "scanned_at": "2026-12-25T11:04:20.979Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
@@ -24,6 +24,6 @@
   },
   "trackers": {
     "error": "HTTP 403",
-    "tested_at": "2026-11-03T01:39:52.810Z"
+    "tested_at": "2026-12-25T08:56:44.770Z"
   }
 }

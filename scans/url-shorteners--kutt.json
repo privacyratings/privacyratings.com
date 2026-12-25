@@ -4,7 +4,7 @@
     "repo": "thedevs-network/kutt",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-12-06T13:36:30.747Z"
+    "checked_at": "2026-12-25T08:56:34.995Z"
   },
   "internetnl": {
     "web": {
@@ -19,9 +19,9 @@
     "tests_passed": 7,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=kutt.to",
-    "tested_at": "2026-12-24T11:35:53.011Z"
+    "tested_at": "2026-12-25T09:10:41.625Z"
   },
-  "scanned_at": "2026-12-24T11:35:53.758Z",
+  "scanned_at": "2026-12-25T12:02:51.538Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,

@@ -13,14 +13,14 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=brevo.com",
-    "tested_at": "2026-12-14T20:59:17.601Z"
+    "tested_at": "2026-12-25T08:56:08.121Z"
   },
-  "scanned_at": "2026-12-23T11:36:20.321Z",
+  "scanned_at": "2026-12-25T09:42:36.091Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 8,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=brevo.com&hideResults=on",
-    "tested_at": "2026-12-23T11:36:20.321Z"
+    "tested_at": "2026-12-25T09:42:36.091Z"
   },
   "trackers": {
     "url": "https://www.brevo.com",
@@ -32,6 +32,6 @@
         "analytics": true
       }
     ],
-    "tested_at": "2026-10-01T07:02:23.080Z"
+    "tested_at": "2026-12-25T08:55:51.914Z"
   }
 }

@@ -3,12 +3,12 @@
     "repo": "pivpn/pivpn",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-11-15T11:59:10.804Z"
+    "checked_at": "2026-12-25T08:55:58.784Z"
   },
-  "scanned_at": "2026-11-15T11:59:10.804Z",
+  "scanned_at": "2026-12-25T08:56:54.680Z",
   "trackers": {
     "url": "https://www.pivpn.io/",
     "found": [],
-    "tested_at": "2026-11-03T01:39:59.498Z"
+    "tested_at": "2026-12-25T08:56:54.680Z"
   }
 }

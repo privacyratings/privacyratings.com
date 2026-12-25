@@ -3,12 +3,12 @@
     "repo": "GrapheneOS/Vanadium",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-16T00:27:17.620Z"
+    "checked_at": "2026-12-25T08:55:41.347Z"
   },
-  "scanned_at": "2026-12-16T00:27:17.620Z",
+  "scanned_at": "2026-12-25T08:55:56.995Z",
   "trackers": {
     "url": "https://grapheneos.org/features#vanadium",
     "found": [],
-    "tested_at": "2026-11-03T01:39:09.633Z"
+    "tested_at": "2026-12-25T08:55:56.995Z"
   }
 }

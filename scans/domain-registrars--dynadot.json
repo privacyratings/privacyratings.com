@@ -8,19 +8,19 @@
     }
   },
   "observatory": {
-    "grade": "C",
-    "score": 50,
-    "tests_passed": 9,
+    "grade": "C+",
+    "score": 60,
+    "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.dynadot.com",
-    "tested_at": "2026-12-20T10:11:50.690Z"
+    "tested_at": "2026-12-25T09:03:50.324Z"
   },
-  "scanned_at": "2026-12-20T10:11:51.088Z",
+  "scanned_at": "2026-12-25T10:54:13.135Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.dynadot.com&hideResults=on",
-    "tested_at": "2026-12-13T19:19:14.907Z"
+    "tested_at": "2026-12-25T10:54:13.135Z"
   },
   "trackers": {
     "url": "https://www.dynadot.com",
@@ -35,6 +35,7 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:50.852Z"
+    "tested_at": "2026-11-03T01:39:50.852Z",
+    "last_error": "HTTP 403"
   }
 }

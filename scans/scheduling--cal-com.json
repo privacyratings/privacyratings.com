@@ -13,14 +13,14 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.cal.com",
-    "tested_at": "2026-12-21T11:54:38.069Z"
+    "tested_at": "2026-12-25T09:04:06.978Z"
   },
-  "scanned_at": "2026-12-21T11:54:39.168Z",
+  "scanned_at": "2026-12-25T11:17:39.945Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=app.cal.com&hideResults=on",
-    "tested_at": "2026-12-16T00:34:33.517Z"
+    "tested_at": "2026-12-25T11:17:39.944Z"
   },
   "trackers": {
     "url": "https://cal.com",

@@ -13,14 +13,14 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=customer.io",
-    "tested_at": "2026-12-13T19:10:22.889Z"
+    "tested_at": "2026-12-25T08:56:08.488Z"
   },
-  "scanned_at": "2026-12-23T11:37:15.840Z",
+  "scanned_at": "2026-12-25T09:29:29.748Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=customer.io&hideResults=on",
-    "tested_at": "2026-12-23T11:37:15.840Z"
+    "tested_at": "2026-12-25T09:29:29.748Z"
   },
   "trackers": {
     "url": "https://customer.io",
@@ -30,6 +30,6 @@
         "host": "www.googletagmanager.com"
       }
     ],
-    "tested_at": "2026-10-03T09:53:55.330Z"
+    "tested_at": "2026-12-25T08:55:52.046Z"
   }
 }

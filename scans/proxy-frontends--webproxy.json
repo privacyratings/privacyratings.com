@@ -13,14 +13,14 @@
     "tests_passed": 6,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=weboproxy.com",
-    "tested_at": "2026-12-16T00:27:32.668Z"
+    "tested_at": "2026-12-25T08:56:39.923Z"
   },
-  "scanned_at": "2026-12-23T11:47:13.639Z",
+  "scanned_at": "2026-12-25T09:45:17.524Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=weboproxy.com&hideResults=on",
-    "tested_at": "2026-12-23T11:47:13.639Z"
+    "tested_at": "2026-12-25T09:45:17.524Z"
   },
   "trackers": {
     "url": "https://weboproxy.com",
@@ -43,6 +43,6 @@
         "host": "www.googletagmanager.com"
       }
     ],
-    "tested_at": "2026-11-03T01:39:17.195Z"
+    "tested_at": "2026-12-25T08:56:05.233Z"
   }
 }

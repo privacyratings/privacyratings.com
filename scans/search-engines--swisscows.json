@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=swisscows.com",
-    "tested_at": "2026-12-16T00:27:26.461Z"
+    "tested_at": "2026-12-25T08:56:25.959Z"
   },
-  "scanned_at": "2026-12-24T11:41:02.118Z",
+  "scanned_at": "2026-12-25T09:44:35.213Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
@@ -25,6 +25,6 @@
   "trackers": {
     "url": "https://swisscows.com/en",
     "found": [],
-    "tested_at": "2026-11-03T01:39:15.263Z"
+    "tested_at": "2026-12-25T08:56:02.333Z"
   }
 }

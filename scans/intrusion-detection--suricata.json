@@ -3,9 +3,9 @@
     "repo": "OISF/suricata",
     "license": "GPL-2.0",
     "archived": false,
-    "checked_at": "2026-11-16T12:50:04.613Z"
+    "checked_at": "2026-12-25T08:56:01.297Z"
   },
-  "scanned_at": "2026-11-16T12:50:04.613Z",
+  "scanned_at": "2026-12-25T08:56:57.463Z",
   "trackers": {
     "url": "https://suricata.io",
     "found": [
@@ -24,6 +24,7 @@
         "host": "stats.wp.com"
       }
     ],
-    "tested_at": "2026-11-03T01:40:02.195Z"
+    "tested_at": "2026-11-03T01:40:02.195Z",
+    "last_error": "socket hang up"
   }
 }

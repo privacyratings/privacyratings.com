@@ -13,14 +13,14 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=codeberg.org",
-    "tested_at": "2026-12-23T11:33:27.410Z"
+    "tested_at": "2026-12-25T09:10:33.977Z"
   },
-  "scanned_at": "2026-12-24T11:35:32.524Z",
+  "scanned_at": "2026-12-25T11:51:23.160Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=codeberg.org&hideResults=on",
-    "tested_at": "2026-12-17T11:08:52.452Z"
+    "tested_at": "2026-12-25T11:51:23.160Z"
   },
   "trackers": {
     "url": "https://codeberg.org",

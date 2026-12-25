@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mxtoolbox.com",
-    "tested_at": "2026-12-16T15:26:44.529Z"
+    "tested_at": "2026-12-25T08:57:00.409Z"
   },
-  "scanned_at": "2026-12-16T15:26:45.078Z",
+  "scanned_at": "2026-12-25T10:00:43.762Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,
@@ -30,6 +30,6 @@
         "host": "www.googletagmanager.com"
       }
     ],
-    "tested_at": "2026-11-03T01:39:30.448Z"
+    "tested_at": "2026-12-25T08:56:17.585Z"
   }
 }

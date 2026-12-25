@@ -3,12 +3,12 @@
     "repo": "FedoraQt/MediaWriter",
     "license": "GPL-2.0",
     "archived": false,
-    "checked_at": "2026-11-17T13:31:39.338Z"
+    "checked_at": "2026-12-25T08:56:02.272Z"
   },
-  "scanned_at": "2026-11-17T13:31:39.338Z",
+  "scanned_at": "2026-12-25T08:57:00.922Z",
   "trackers": {
     "url": "https://github.com/FedoraQt/MediaWriter",
     "skipped": "The website is a code host or app store page, not a site run by the project.",
-    "tested_at": "2026-11-03T01:40:05.402Z"
+    "tested_at": "2026-12-25T08:57:00.922Z"
   }
 }

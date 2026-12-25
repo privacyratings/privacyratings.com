@@ -4,7 +4,7 @@
     "repo": "Aster-Privacy/Aster-Mail",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-12T19:44:13.626Z"
+    "checked_at": "2026-12-25T08:55:36.428Z"
   },
   "internetnl": {
     "mail": {
@@ -39,7 +39,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-24T11:35:32.530Z",
+    "tested_at": "2026-12-25T08:55:37.568Z",
     "imap": {
       "offered": false
     },
@@ -58,9 +58,9 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=astermail.org",
-    "tested_at": "2026-12-24T11:35:30.783Z"
+    "tested_at": "2026-12-25T08:55:36.572Z"
   },
-  "scanned_at": "2026-12-24T11:35:32.530Z",
+  "scanned_at": "2026-12-25T08:58:38.289Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 6,
@@ -69,7 +69,13 @@
   },
   "trackers": {
     "url": "https://astermail.org",
-    "found": [],
-    "tested_at": "2026-11-03T01:38:56.033Z"
+    "found": [
+      {
+        "name": "Trustpilot",
+        "host": "www.trustpilot.com",
+        "soft": true
+      }
+    ],
+    "tested_at": "2026-12-25T08:55:36.541Z"
   }
 }

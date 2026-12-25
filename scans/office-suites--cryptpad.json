@@ -4,7 +4,7 @@
     "repo": "cryptpad/cryptpad",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-11-23T14:45:42.705Z"
+    "checked_at": "2026-12-25T08:56:12.350Z"
   },
   "internetnl": {
     "web": {
@@ -19,14 +19,14 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=cryptpad.org",
-    "tested_at": "2026-12-21T11:54:46.372Z"
+    "tested_at": "2026-12-25T09:04:11.147Z"
   },
-  "scanned_at": "2026-12-21T12:09:59.054Z",
+  "scanned_at": "2026-12-25T11:23:13.934Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=cryptpad.org&hideResults=on",
-    "tested_at": "2026-12-21T12:09:59.054Z"
+    "tested_at": "2026-12-25T11:23:13.934Z"
   },
   "trackers": {
     "url": "https://cryptpad.org",

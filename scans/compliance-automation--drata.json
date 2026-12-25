@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.drata.com",
-    "tested_at": "2026-12-17T11:00:06.152Z"
+    "tested_at": "2026-12-25T08:57:12.779Z"
   },
-  "scanned_at": "2026-12-24T11:35:31.703Z",
+  "scanned_at": "2026-12-25T10:12:48.926Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

@@ -4,7 +4,7 @@
     "repo": "ProtonMail/WebClients",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-11-24T14:55:35.106Z"
+    "checked_at": "2026-12-25T08:56:15.954Z"
   },
   "internetnl": {
     "web": {
@@ -19,14 +19,14 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=lumo.proton.me",
-    "tested_at": "2026-12-23T11:32:55.972Z"
+    "tested_at": "2026-12-25T09:10:21.614Z"
   },
-  "scanned_at": "2026-12-23T11:32:57.501Z",
+  "scanned_at": "2026-12-25T11:43:53.874Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=lumo.proton.me&hideResults=on",
-    "tested_at": "2026-12-16T15:33:54.740Z"
+    "tested_at": "2026-12-25T11:43:53.873Z"
   },
   "trackers": {
     "url": "https://proton.me/lumo",

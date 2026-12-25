@@ -4,7 +4,7 @@
     "repo": "getprobo/probo",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-12-20T10:11:48.128Z"
+    "checked_at": "2026-12-25T08:55:49.463Z"
   },
   "internetnl": {
     "web": {
@@ -19,9 +19,9 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=us.probo.com",
-    "tested_at": "2026-12-17T11:00:06.583Z"
+    "tested_at": "2026-12-25T08:57:13.207Z"
   },
-  "scanned_at": "2026-12-20T10:11:48.128Z",
+  "scanned_at": "2026-12-25T10:13:24.112Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 12,
@@ -37,6 +37,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:33.811Z"
+    "tested_at": "2026-12-25T08:56:20.231Z"
   }
 }

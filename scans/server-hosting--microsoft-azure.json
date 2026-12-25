@@ -13,18 +13,18 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=portal.azure.com",
-    "tested_at": "2026-12-13T19:10:25.491Z"
+    "tested_at": "2026-12-25T09:03:59.503Z"
   },
-  "scanned_at": "2026-12-13T19:24:06.326Z",
+  "scanned_at": "2026-12-25T11:02:20.882Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=portal.azure.com&hideResults=on",
-    "tested_at": "2026-12-13T19:24:06.326Z"
+    "tested_at": "2026-12-25T11:02:20.882Z"
   },
   "trackers": {
     "url": "https://azure.microsoft.com/en-us",
     "found": [],
-    "tested_at": "2026-11-03T01:40:01.150Z"
+    "tested_at": "2026-12-25T08:56:53.053Z"
   }
 }

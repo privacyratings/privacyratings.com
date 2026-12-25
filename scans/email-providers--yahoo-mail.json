@@ -17,9 +17,9 @@
       "domain": "yahoo.com",
       "dnssec": false,
       "mx": [
-        "mta5.am0.yahoodns.net",
         "mta6.am0.yahoodns.net",
-        "mta7.am0.yahoodns.net"
+        "mta7.am0.yahoodns.net",
+        "mta5.am0.yahoodns.net"
       ],
       "spf": true,
       "dmarc": "reject",
@@ -35,7 +35,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-24T11:36:37.489Z",
+    "tested_at": "2026-12-25T08:56:33.749Z",
     "imap": {
       "host": "imap.mail.yahoo.com",
       "port": 993,
@@ -103,9 +103,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mail.yahoo.com",
-    "tested_at": "2026-12-14T20:59:15.044Z"
+    "tested_at": "2026-12-25T08:55:52.538Z"
   },
-  "scanned_at": "2026-12-24T11:36:38.716Z",
+  "scanned_at": "2026-12-25T09:12:41.153Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
@@ -120,6 +120,6 @@
         "host": "inline code"
       }
     ],
-    "tested_at": "2026-11-03T01:39:00.618Z"
+    "tested_at": "2026-12-25T08:55:42.768Z"
   }
 }

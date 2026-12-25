@@ -4,7 +4,7 @@
     "repo": "umami-software/umami",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-12-06T13:36:30.546Z"
+    "checked_at": "2026-12-25T08:56:34.757Z"
   },
   "internetnl": {
     "web": {
@@ -19,14 +19,14 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=umami.is",
-    "tested_at": "2026-12-24T11:35:51.151Z"
+    "tested_at": "2026-12-25T09:10:40.377Z"
   },
-  "scanned_at": "2026-12-24T11:35:51.652Z",
+  "scanned_at": "2026-12-25T11:59:11.021Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 6,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=umami.is&hideResults=on",
-    "tested_at": "2026-12-20T10:23:35.848Z"
+    "tested_at": "2026-12-25T11:59:11.021Z"
   },
   "trackers": {
     "url": "https://umami.is",

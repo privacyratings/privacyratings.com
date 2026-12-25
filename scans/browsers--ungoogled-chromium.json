@@ -3,12 +3,12 @@
     "repo": "ungoogled-software/ungoogled-chromium",
     "license": "BSD-3-Clause",
     "archived": false,
-    "checked_at": "2026-12-16T00:27:17.606Z"
+    "checked_at": "2026-12-25T08:55:41.181Z"
   },
-  "scanned_at": "2026-12-16T00:27:17.606Z",
+  "scanned_at": "2026-12-25T08:55:56.766Z",
   "trackers": {
     "url": "https://github.com/ungoogled-software/ungoogled-chromium",
     "skipped": "The website is a code host or app store page, not a site run by the project.",
-    "tested_at": "2026-11-03T01:39:09.396Z"
+    "tested_at": "2026-12-25T08:55:56.766Z"
   }
 }

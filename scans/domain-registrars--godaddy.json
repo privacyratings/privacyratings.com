@@ -13,17 +13,17 @@
     "tests_passed": 7,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.godaddy.com",
-    "tested_at": "2026-12-20T10:11:51.124Z"
+    "tested_at": "2026-12-25T09:03:50.708Z"
   },
-  "scanned_at": "2026-12-20T10:11:52.204Z",
+  "scanned_at": "2026-12-25T10:51:41.248Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 3,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.godaddy.com&hideResults=on",
-    "tested_at": "2026-12-13T19:23:21.800Z"
+    "tested_at": "2026-12-25T10:51:41.248Z"
   },
   "trackers": {
     "error": "HTTP 403",
-    "tested_at": "2026-11-03T01:39:50.854Z"
+    "tested_at": "2026-12-25T08:56:41.552Z"
   }
 }

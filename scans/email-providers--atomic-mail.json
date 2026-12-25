@@ -33,7 +33,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-24T11:35:33.260Z",
+    "tested_at": "2026-12-25T08:55:38.522Z",
     "imap": {
       "offered": false
     },
@@ -51,14 +51,14 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=atomicmail.io",
-    "tested_at": "2026-12-24T11:35:31.698Z"
+    "tested_at": "2026-12-25T08:55:37.699Z"
   },
-  "scanned_at": "2026-12-24T11:35:33.345Z",
+  "scanned_at": "2026-12-25T09:02:16.133Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=atomicmail.io&hideResults=on",
-    "tested_at": "2026-12-18T10:41:46.438Z"
+    "tested_at": "2026-12-25T09:02:16.133Z"
   },
   "trackers": {
     "url": "https://atomicmail.io",
@@ -78,6 +78,7 @@
         "host": "inline code"
       }
     ],
-    "tested_at": "2026-11-03T01:38:56.381Z"
+    "tested_at": "2026-11-03T01:38:56.381Z",
+    "last_error": "HTTP 403"
   }
 }

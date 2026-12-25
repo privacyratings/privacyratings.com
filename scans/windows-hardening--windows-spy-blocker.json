@@ -3,12 +3,12 @@
     "repo": "crazy-max/WindowsSpyBlocker",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-11-19T13:18:23.064Z"
+    "checked_at": "2026-12-25T08:56:05.348Z"
   },
-  "scanned_at": "2026-11-19T13:18:23.064Z",
+  "scanned_at": "2026-12-25T08:57:05.155Z",
   "trackers": {
     "url": "https://github.com/crazy-max/WindowsSpyBlocker",
     "skipped": "The website is a code host or app store page, not a site run by the project.",
-    "tested_at": "2026-11-03T01:40:07.995Z"
+    "tested_at": "2026-12-25T08:57:05.155Z"
   }
 }

@@ -4,7 +4,7 @@
     "repo": "mwmbl/mwmbl",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-17T10:59:56.091Z"
+    "checked_at": "2026-12-25T08:55:43.723Z"
   },
   "internetnl": {
     "web": {
@@ -19,18 +19,18 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mwmbl.org",
-    "tested_at": "2026-12-16T00:27:23.688Z"
+    "tested_at": "2026-12-25T08:56:20.027Z"
   },
-  "scanned_at": "2026-12-19T10:07:30.031Z",
+  "scanned_at": "2026-12-25T09:42:01.058Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=mwmbl.org&hideResults=on",
-    "tested_at": "2026-12-19T10:07:30.031Z"
+    "tested_at": "2026-12-25T09:42:01.058Z"
   },
   "trackers": {
     "url": "https://mwmbl.org",
     "found": [],
-    "tested_at": "2026-11-03T01:39:14.026Z"
+    "tested_at": "2026-12-25T08:56:01.240Z"
   }
 }

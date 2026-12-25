@@ -3,9 +3,9 @@
     "repo": "encode/django-rest-framework",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-01T22:44:35.457Z"
+    "checked_at": "2026-12-25T08:56:27.187Z"
   },
-  "scanned_at": "2026-12-01T22:44:35.457Z",
+  "scanned_at": "2026-12-25T08:56:27.187Z",
   "trackers": {
     "url": "https://www.django-rest-framework.org",
     "found": [

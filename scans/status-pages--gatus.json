@@ -3,9 +3,9 @@
     "repo": "TwiN/gatus",
     "license": "Apache-2.0",
     "archived": false,
-    "checked_at": "2026-12-23T11:32:54.763Z"
+    "checked_at": "2026-12-25T08:55:56.056Z"
   },
-  "scanned_at": "2026-12-23T11:32:54.763Z",
+  "scanned_at": "2026-12-25T08:56:48.634Z",
   "trackers": {
     "url": "https://gatus.io",
     "found": [
@@ -16,6 +16,6 @@
         "analytics": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:55.206Z"
+    "tested_at": "2026-12-25T08:56:48.634Z"
   }
 }

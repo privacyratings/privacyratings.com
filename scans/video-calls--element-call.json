@@ -3,12 +3,12 @@
     "repo": "element-hq/element-call",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-22T11:41:53.338Z"
+    "checked_at": "2026-12-25T08:55:53.154Z"
   },
-  "scanned_at": "2026-12-22T11:41:53.338Z",
+  "scanned_at": "2026-12-25T08:56:27.886Z",
   "trackers": {
     "url": "https://call.element.io",
     "found": [],
-    "tested_at": "2026-11-03T01:39:42.485Z"
+    "tested_at": "2026-12-25T08:56:27.886Z"
   }
 }

@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.signnow.com",
-    "tested_at": "2026-12-22T11:41:56.970Z"
+    "tested_at": "2026-12-25T09:04:13.800Z"
   },
-  "scanned_at": "2026-12-22T11:41:57.594Z",
+  "scanned_at": "2026-12-25T11:27:41.363Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
@@ -40,6 +40,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-10-01T07:02:29.110Z"
+    "tested_at": "2026-12-25T08:57:08.458Z"
   }
 }

@@ -3,9 +3,9 @@
     "repo": "SagerNet/sing-box",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-24T11:35:33.025Z"
+    "checked_at": "2026-12-25T08:55:58.192Z"
   },
-  "scanned_at": "2026-12-24T11:35:33.025Z",
+  "scanned_at": "2026-12-25T08:56:54.171Z",
   "trackers": {
     "url": "https://sing-box.sagernet.org",
     "found": [
@@ -14,13 +14,8 @@
         "host": "static.cloudflareinsights.com",
         "soft": true,
         "analytics": true
-      },
-      {
-        "name": "Google Fonts",
-        "host": "fonts.gstatic.com",
-        "soft": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:58.878Z"
+    "tested_at": "2026-12-25T08:56:54.171Z"
   }
 }

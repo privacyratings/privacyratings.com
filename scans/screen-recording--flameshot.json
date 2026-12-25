@@ -3,9 +3,9 @@
     "repo": "flameshot-org/flameshot",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-11-23T14:45:43.878Z"
+    "checked_at": "2026-12-25T08:56:13.422Z"
   },
-  "scanned_at": "2026-11-23T14:45:43.878Z",
+  "scanned_at": "2026-12-25T08:57:07.569Z",
   "trackers": {
     "url": "https://flameshot.org",
     "found": [
@@ -15,6 +15,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-10-01T07:02:30.521Z"
+    "tested_at": "2026-12-25T08:57:07.569Z"
   }
 }

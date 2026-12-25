@@ -4,7 +4,7 @@
     "repo": "expressvpn/lightway",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-22T11:41:54.604Z"
+    "checked_at": "2026-12-25T08:55:54.311Z"
   },
   "internetnl": {
     "web": {
@@ -19,14 +19,14 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.expressvpn.com",
-    "tested_at": "2026-12-18T10:37:03.896Z"
+    "tested_at": "2026-12-25T08:57:34.504Z"
   },
-  "scanned_at": "2026-12-22T11:41:54.604Z",
+  "scanned_at": "2026-12-25T10:40:14.501Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.expressvpn.com&hideResults=on",
-    "tested_at": "2026-12-12T19:54:13.417Z"
+    "tested_at": "2026-12-25T10:40:14.501Z"
   },
   "trackers": {
     "url": "https://www.expressvpn.com",
@@ -39,8 +39,12 @@
       {
         "name": "Google Tag Manager",
         "host": "www.googletagmanager.com"
+      },
+      {
+        "name": "Microsoft Clarity",
+        "host": "www.clarity.ms"
       }
     ],
-    "tested_at": "2026-11-03T01:39:45.406Z"
+    "tested_at": "2026-12-25T08:56:35.184Z"
   }
 }

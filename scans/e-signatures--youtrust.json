@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=yousign.app",
     "tested_at": "2026-12-22T11:41:58.026Z"
   },
-  "scanned_at": "2026-12-22T11:41:59.362Z",
+  "scanned_at": "2026-12-25T11:27:53.369Z",
   "ssllabs": {
-    "grade": "A-",
+    "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=yousign.app&hideResults=on",
-    "tested_at": "2026-12-16T00:39:40.781Z"
+    "tested_at": "2026-12-25T11:27:53.369Z"
   },
   "trackers": {
     "url": "https://youtrust.com",
@@ -30,6 +30,6 @@
         "host": "inline code"
       }
     ],
-    "tested_at": "2026-10-01T07:02:30.075Z"
+    "tested_at": "2026-12-25T08:57:08.996Z"
   }
 }

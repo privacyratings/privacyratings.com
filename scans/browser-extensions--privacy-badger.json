@@ -3,12 +3,12 @@
     "repo": "EFForg/privacybadger",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-16T15:26:27.246Z"
+    "checked_at": "2026-12-25T08:55:42.883Z"
   },
-  "scanned_at": "2026-12-16T15:26:27.246Z",
+  "scanned_at": "2026-12-25T08:56:00.337Z",
   "trackers": {
     "url": "https://privacybadger.org",
     "found": [],
-    "tested_at": "2026-11-03T01:39:13.231Z"
+    "tested_at": "2026-12-25T08:56:00.337Z"
   }
 }

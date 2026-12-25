@@ -3,12 +3,12 @@
     "repo": "Betterbird/thunderbird-patches",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-13T19:10:13.304Z"
+    "checked_at": "2026-12-25T08:55:37.218Z"
   },
-  "scanned_at": "2026-12-13T19:10:13.304Z",
+  "scanned_at": "2026-12-25T08:55:44.472Z",
   "trackers": {
     "url": "https://www.betterbird.eu",
     "found": [],
-    "tested_at": "2026-10-01T07:02:30.693Z"
+    "tested_at": "2026-12-25T08:55:44.472Z"
   }
 }

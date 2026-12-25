@@ -3,12 +3,12 @@
     "repo": "tosdr/browser-extensions",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-16T15:26:27.844Z"
+    "checked_at": "2026-12-25T08:55:43.476Z"
   },
-  "scanned_at": "2026-12-16T15:26:27.844Z",
+  "scanned_at": "2026-12-25T08:56:00.904Z",
   "trackers": {
     "url": "https://tosdr.org/en",
     "found": [],
-    "tested_at": "2026-11-03T01:39:14.070Z"
+    "tested_at": "2026-12-25T08:56:00.904Z"
   }
 }

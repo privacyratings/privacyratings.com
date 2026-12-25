@@ -3,12 +3,12 @@
     "repo": "adileo/squirreldisk",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-11-18T13:08:22.505Z"
+    "checked_at": "2026-12-25T08:56:03.458Z"
   },
-  "scanned_at": "2026-11-18T13:08:22.505Z",
+  "scanned_at": "2026-12-25T08:57:03.372Z",
   "trackers": {
     "url": "https://www.squirreldisk.com",
     "found": [],
-    "tested_at": "2026-10-01T07:02:27.529Z"
+    "tested_at": "2026-12-25T08:57:03.372Z"
   }
 }

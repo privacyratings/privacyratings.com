@@ -1,8 +1,16 @@
 {
-  "scanned_at": "2026-10-01T07:02:32.817Z",
+  "scanned_at": "2026-12-25T08:57:08.178Z",
   "trackers": {
     "url": "https://www.techsmith.com/snagit/",
     "found": [
+      {
+        "name": "Facebook SDK",
+        "host": "connect.facebook.net"
+      },
+      {
+        "name": "G2",
+        "host": "tracking.g2crowd.com"
+      },
       {
         "name": "Google Fonts",
         "host": "fonts.googleapis.com",
@@ -11,8 +19,34 @@
       {
         "name": "Google Tag Manager",
         "host": "www.googletagmanager.com"
+      },
+      {
+        "name": "Hotjar",
+        "host": "static.hotjar.com"
+      },
+      {
+        "name": "Impact",
+        "host": "d.impactradius-event.com"
+      },
+      {
+        "name": "LinkedIn Insight",
+        "host": "snap.licdn.com"
+      },
+      {
+        "name": "Microsoft Ads",
+        "host": "bat.bing.com"
+      },
+      {
+        "name": "OneTrust",
+        "host": "cdn.cookielaw.org",
+        "soft": true
+      },
+      {
+        "name": "Sentry",
+        "host": "browser.sentry-cdn.com",
+        "soft": true
       }
     ],
-    "tested_at": "2026-10-01T07:02:32.817Z"
+    "tested_at": "2026-12-25T08:57:08.178Z"
   }
 }

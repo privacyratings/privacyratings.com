@@ -8,19 +8,19 @@
     }
   },
   "observatory": {
-    "grade": "B",
-    "score": 70,
-    "tests_passed": 9,
+    "grade": "A+",
+    "score": 105,
+    "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=infobip.com",
-    "tested_at": "2026-12-18T10:36:51.672Z"
+    "tested_at": "2026-12-25T08:57:29.455Z"
   },
-  "scanned_at": "2026-12-18T10:36:55.291Z",
+  "scanned_at": "2026-12-25T10:31:15.005Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=infobip.com&hideResults=on",
-    "tested_at": "2026-12-13T19:10:13.130Z"
+    "tested_at": "2026-12-25T10:31:15.005Z"
   },
   "trackers": {
     "url": "https://www.infobip.com",
@@ -54,6 +54,6 @@
         "host": "www.googletagmanager.com"
       }
     ],
-    "tested_at": "2026-10-01T07:02:24.700Z"
+    "tested_at": "2026-12-25T08:56:33.794Z"
   }
 }

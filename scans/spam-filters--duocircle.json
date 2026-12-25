@@ -13,14 +13,14 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=portal.duocircle.com",
-    "tested_at": "2026-12-14T20:59:19.900Z"
+    "tested_at": "2026-12-25T08:55:59.120Z"
   },
-  "scanned_at": "2026-12-24T11:37:59.602Z",
+  "scanned_at": "2026-12-25T09:21:21.246Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=portal.duocircle.com&hideResults=on",
-    "tested_at": "2026-12-24T11:37:59.602Z"
+    "tested_at": "2026-12-25T09:21:21.245Z"
   },
   "trackers": {
     "url": "https://www.duocircle.com",
@@ -30,6 +30,6 @@
         "host": "www.googletagmanager.com"
       }
     ],
-    "tested_at": "2026-11-03T01:39:04.922Z"
+    "tested_at": "2026-12-25T08:55:47.084Z"
   }
 }

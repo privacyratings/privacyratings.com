@@ -3,9 +3,9 @@
     "repo": "nostr-protocol/nips",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-09T17:57:59.238Z"
+    "checked_at": "2026-12-25T08:56:39.898Z"
   },
-  "scanned_at": "2026-12-09T17:57:59.238Z",
+  "scanned_at": "2026-12-25T08:56:39.898Z",
   "trackers": {
     "url": "https://github.com/nostr-protocol/nostr",
     "skipped": "The website is a code host or app store page, not a site run by the project.",

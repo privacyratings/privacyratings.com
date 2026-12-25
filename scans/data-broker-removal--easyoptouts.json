@@ -13,18 +13,18 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=easyoptouts.com",
-    "tested_at": "2026-12-17T11:00:11.933Z"
+    "tested_at": "2026-12-25T08:57:15.579Z"
   },
-  "scanned_at": "2026-12-17T11:00:12.253Z",
+  "scanned_at": "2026-12-25T10:28:29.885Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 8,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=easyoptouts.com&hideResults=on",
-    "tested_at": "2026-12-11T21:04:03.670Z"
+    "tested_at": "2026-12-25T10:28:29.885Z"
   },
   "trackers": {
     "url": "https://easyoptouts.com",
     "found": [],
-    "tested_at": "2026-11-03T01:39:34.507Z"
+    "tested_at": "2026-12-25T08:56:20.736Z"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-11-03T01:39:55.944Z",
+  "scanned_at": "2026-12-25T08:56:50.317Z",
   "trackers": {
     "url": "https://www.glasswire.com",
     "found": [
@@ -13,6 +13,6 @@
         "host": "www.googletagmanager.com"
       }
     ],
-    "tested_at": "2026-11-03T01:39:55.944Z"
+    "tested_at": "2026-12-25T08:56:50.317Z"
   }
 }

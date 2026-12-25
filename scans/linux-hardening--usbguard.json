@@ -3,12 +3,12 @@
     "repo": "USBGuard/usbguard",
     "license": "GPL-2.0",
     "archived": false,
-    "checked_at": "2026-11-18T13:08:24.068Z"
+    "checked_at": "2026-12-25T08:56:05.071Z"
   },
-  "scanned_at": "2026-11-18T13:08:24.068Z",
+  "scanned_at": "2026-12-25T08:57:04.816Z",
   "trackers": {
     "url": "https://usbguard.github.io",
     "found": [],
-    "tested_at": "2026-11-03T01:40:07.629Z"
+    "tested_at": "2026-12-25T08:57:04.816Z"
   }
 }

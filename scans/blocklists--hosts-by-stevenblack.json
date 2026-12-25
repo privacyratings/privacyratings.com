@@ -3,12 +3,12 @@
     "repo": "StevenBlack/hosts",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-12-24T11:35:32.169Z"
+    "checked_at": "2026-12-25T08:55:57.451Z"
   },
-  "scanned_at": "2026-12-24T11:35:32.169Z",
+  "scanned_at": "2026-12-25T08:56:53.007Z",
   "trackers": {
     "url": "https://github.com/StevenBlack/hosts",
     "skipped": "The website is a code host or app store page, not a site run by the project.",
-    "tested_at": "2026-11-03T01:39:57.215Z"
+    "tested_at": "2026-12-25T08:56:53.007Z"
   }
 }

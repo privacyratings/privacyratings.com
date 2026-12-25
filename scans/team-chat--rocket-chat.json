@@ -3,12 +3,18 @@
     "repo": "RocketChat/Rocket.Chat",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-21T11:54:33.019Z"
+    "checked_at": "2026-12-25T08:55:52.660Z"
   },
-  "scanned_at": "2026-12-21T11:54:33.019Z",
+  "scanned_at": "2026-12-25T08:56:27.166Z",
   "trackers": {
-    "url": "https://www.rocket.chat",
+    "url": "https://rocketchat.com/",
     "found": [
+      {
+        "name": "Cloudflare Web Analytics",
+        "host": "static.cloudflareinsights.com",
+        "soft": true,
+        "analytics": true
+      },
       {
         "name": "Google Fonts",
         "host": "fonts.googleapis.com",
@@ -31,6 +37,6 @@
         "host": "www.redditstatic.com"
       }
     ],
-    "tested_at": "2026-11-03T01:39:41.792Z"
+    "tested_at": "2026-12-25T08:56:27.166Z"
   }
 }

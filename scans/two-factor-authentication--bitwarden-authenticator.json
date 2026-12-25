@@ -3,9 +3,9 @@
     "repo": "bitwarden/ios",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-18T10:36:37.398Z"
+    "checked_at": "2026-12-25T08:55:46.975Z"
   },
-  "scanned_at": "2026-12-18T10:36:37.398Z",
+  "scanned_at": "2026-12-25T08:56:09.105Z",
   "trackers": {
     "url": "https://bitwarden.com/products/authenticator/",
     "found": [
@@ -14,6 +14,6 @@
         "host": "www.googletagmanager.com"
       }
     ],
-    "tested_at": "2026-11-03T01:39:19.530Z"
+    "tested_at": "2026-12-25T08:56:09.105Z"
   }
 }

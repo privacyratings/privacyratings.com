@@ -13,14 +13,14 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=miro.com",
-    "tested_at": "2026-12-21T11:54:35.950Z"
+    "tested_at": "2026-12-25T09:04:06.115Z"
   },
-  "scanned_at": "2026-12-21T11:54:37.013Z",
+  "scanned_at": "2026-12-25T11:11:50.163Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=miro.com&hideResults=on",
-    "tested_at": "2026-12-19T10:16:50.943Z"
+    "tested_at": "2026-12-25T11:11:50.163Z"
   },
   "trackers": {
     "url": "https://miro.com",
@@ -45,6 +45,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-10-01T07:02:22.504Z"
+    "tested_at": "2026-12-25T08:57:06.341Z"
   }
 }

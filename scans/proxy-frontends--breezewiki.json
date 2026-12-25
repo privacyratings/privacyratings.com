@@ -13,18 +13,18 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=breezewiki.com",
-    "tested_at": "2026-12-16T00:27:29.621Z"
+    "tested_at": "2026-12-25T08:56:34.336Z"
   },
-  "scanned_at": "2026-12-16T00:27:31.131Z",
+  "scanned_at": "2026-12-25T09:45:00.061Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=breezewiki.com&hideResults=on",
-    "tested_at": "2026-12-10T19:48:00.034Z"
+    "tested_at": "2026-12-25T09:45:00.061Z"
   },
   "trackers": {
     "url": "https://breezewiki.com",
     "found": [],
-    "tested_at": "2026-11-03T01:39:16.889Z"
+    "tested_at": "2026-12-25T08:56:04.838Z"
   }
 }

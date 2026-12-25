@@ -4,7 +4,7 @@
     "repo": "pia-foss/desktop",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-23T11:32:53.266Z"
+    "checked_at": "2026-12-25T08:55:54.931Z"
   },
   "internetnl": {
     "web": {
@@ -19,14 +19,14 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.privateinternetaccess.com",
-    "tested_at": "2026-12-19T10:06:18.061Z"
+    "tested_at": "2026-12-25T09:03:35.669Z"
   },
-  "scanned_at": "2026-12-23T11:32:53.266Z",
+  "scanned_at": "2026-12-25T10:44:30.093Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.privateinternetaccess.com&hideResults=on",
-    "tested_at": "2026-12-21T12:02:10.106Z"
+    "tested_at": "2026-12-25T10:44:30.093Z"
   },
   "trackers": {
     "url": "https://www.privateinternetaccess.com",
@@ -56,6 +56,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:46.702Z"
+    "tested_at": "2026-12-25T08:56:36.856Z"
   }
 }

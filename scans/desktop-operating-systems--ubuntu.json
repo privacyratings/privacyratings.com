@@ -1,17 +1,13 @@
 {
-  "scanned_at": "2026-11-03T01:40:05.401Z",
+  "scanned_at": "2026-12-25T08:57:00.921Z",
   "trackers": {
     "url": "https://ubuntu.com",
     "found": [
-      {
-        "name": "Google AdSense",
-        "host": "pagead2.googlesyndication.com"
-      },
       {
         "name": "Google Tag Manager",
         "host": "www.googletagmanager.com"
       }
     ],
-    "tested_at": "2026-11-03T01:40:05.401Z"
+    "tested_at": "2026-12-25T08:57:00.921Z"
   }
 }

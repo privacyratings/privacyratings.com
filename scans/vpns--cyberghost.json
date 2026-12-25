@@ -8,19 +8,19 @@
     }
   },
   "observatory": {
-    "grade": "D-",
-    "score": 25,
-    "tests_passed": 7,
+    "grade": "C-",
+    "score": 45,
+    "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.cyberghostvpn.com",
-    "tested_at": "2026-12-18T10:37:03.187Z"
+    "tested_at": "2026-12-25T08:57:33.926Z"
   },
-  "scanned_at": "2026-12-20T10:24:01.496Z",
+  "scanned_at": "2026-12-25T10:42:28.854Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.cyberghostvpn.com&hideResults=on",
-    "tested_at": "2026-12-20T10:24:01.496Z"
+    "tested_at": "2026-12-25T10:42:28.854Z"
   },
   "trackers": {
     "url": "https://www.cyberghostvpn.com",
@@ -46,6 +46,6 @@
         "host": "www.googletagmanager.com"
       }
     ],
-    "tested_at": "2026-11-03T01:39:45.397Z"
+    "tested_at": "2026-12-25T08:56:35.003Z"
   }
 }

@@ -13,18 +13,18 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.northflank.com",
-    "tested_at": "2026-12-21T11:54:32.759Z"
+    "tested_at": "2026-12-25T09:04:04.173Z"
   },
-  "scanned_at": "2026-12-21T11:54:34.294Z",
+  "scanned_at": "2026-12-25T11:11:33.518Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=app.northflank.com&hideResults=on",
-    "tested_at": "2026-12-20T10:22:04.031Z"
+    "tested_at": "2026-12-25T11:11:33.517Z"
   },
   "trackers": {
     "url": "https://northflank.com",
     "found": [],
-    "tested_at": "2026-11-03T01:39:54.785Z"
+    "tested_at": "2026-12-25T08:56:48.018Z"
   }
 }

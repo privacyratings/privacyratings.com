@@ -3,12 +3,12 @@
     "repo": "firezone/firezone",
     "license": "Apache-2.0",
     "archived": false,
-    "checked_at": "2026-11-15T11:59:10.979Z"
+    "checked_at": "2026-12-25T08:55:59.163Z"
   },
-  "scanned_at": "2026-11-15T11:59:10.979Z",
+  "scanned_at": "2026-12-25T08:56:55.219Z",
   "trackers": {
     "url": "https://www.firezone.dev",
     "found": [],
-    "tested_at": "2026-11-03T01:40:00.174Z"
+    "tested_at": "2026-12-25T08:56:55.219Z"
   }
 }

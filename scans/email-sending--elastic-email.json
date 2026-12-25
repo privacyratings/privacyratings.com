@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=elasticemail.com",
-    "tested_at": "2026-12-14T20:59:31.853Z"
+    "tested_at": "2026-12-25T08:56:09.095Z"
   },
-  "scanned_at": "2026-12-23T11:38:41.577Z",
+  "scanned_at": "2026-12-25T09:31:38.386Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
@@ -30,6 +30,6 @@
         "host": "inline code"
       }
     ],
-    "tested_at": "2026-10-01T07:02:23.746Z"
+    "tested_at": "2026-12-25T08:55:52.290Z"
   }
 }

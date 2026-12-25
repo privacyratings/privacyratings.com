@@ -3,12 +3,12 @@
     "repo": "ggml-org/whisper.cpp",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-11-24T14:55:34.353Z"
+    "checked_at": "2026-12-25T08:56:15.386Z"
   },
-  "scanned_at": "2026-11-24T14:55:34.353Z",
+  "scanned_at": "2026-12-25T08:57:09.494Z",
   "trackers": {
     "url": "https://github.com/ggml-org/whisper.cpp",
     "skipped": "The website is a code host or app store page, not a site run by the project.",
-    "tested_at": "2026-10-01T07:02:33.216Z"
+    "tested_at": "2026-12-25T08:57:09.494Z"
   }
 }

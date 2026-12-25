@@ -3,12 +3,12 @@
     "repo": "plaperdr/amiunique-webextension-firefox",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-12-16T15:26:26.303Z"
+    "checked_at": "2026-12-25T08:55:42.004Z"
   },
-  "scanned_at": "2026-12-16T15:26:26.303Z",
+  "scanned_at": "2026-12-25T08:55:59.391Z",
   "trackers": {
     "url": "https://amiunique.org/timeline",
     "found": [],
-    "tested_at": "2026-11-03T01:39:11.825Z"
+    "tested_at": "2026-12-25T08:55:59.391Z"
   }
 }

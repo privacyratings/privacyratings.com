@@ -3,9 +3,9 @@
     "repo": "OneUptime/oneuptime",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-23T11:32:54.779Z"
+    "checked_at": "2026-12-25T08:55:56.269Z"
   },
-  "scanned_at": "2026-12-23T11:32:54.779Z",
+  "scanned_at": "2026-12-25T08:56:49.194Z",
   "trackers": {
     "url": "https://oneuptime.com",
     "found": [
@@ -29,6 +29,6 @@
         "host": "eu.posthog.com"
       }
     ],
-    "tested_at": "2026-11-03T01:39:55.526Z"
+    "tested_at": "2026-12-25T08:56:49.194Z"
   }
 }

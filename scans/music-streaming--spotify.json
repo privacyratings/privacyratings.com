@@ -13,14 +13,14 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=open.spotify.com",
-    "tested_at": "2026-12-12T19:44:32.407Z"
+    "tested_at": "2026-12-25T09:10:49.833Z"
   },
-  "scanned_at": "2026-12-17T11:12:19.990Z",
+  "scanned_at": "2026-12-25T12:07:42.834Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=open.spotify.com&hideResults=on",
-    "tested_at": "2026-12-17T11:12:19.990Z"
+    "tested_at": "2026-12-25T12:07:42.834Z"
   },
   "trackers": {
     "url": "https://open.spotify.com",

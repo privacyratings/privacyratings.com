@@ -3,25 +3,17 @@
     "repo": "serverpod/serverpod",
     "license": "BSD-3-Clause",
     "archived": false,
-    "checked_at": "2026-12-06T13:36:29.858Z"
+    "checked_at": "2026-12-25T08:56:34.140Z"
   },
-  "scanned_at": "2026-12-06T13:36:29.858Z",
+  "scanned_at": "2026-12-25T08:57:10.694Z",
   "trackers": {
     "url": "https://serverpod.dev/",
     "found": [
       {
-        "name": "Google Analytics",
-        "host": "inline code"
-      },
-      {
         "name": "Google Tag Manager",
         "host": "www.googletagmanager.com"
-      },
-      {
-        "name": "PostHog",
-        "host": "inline code"
       }
     ],
-    "tested_at": "2026-10-01T07:02:21.496Z"
+    "tested_at": "2026-12-25T08:57:10.694Z"
   }
 }

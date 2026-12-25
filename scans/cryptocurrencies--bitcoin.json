@@ -3,9 +3,9 @@
     "repo": "bitcoin/bitcoin",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-12-07T15:30:42.029Z"
+    "checked_at": "2026-12-25T08:56:36.533Z"
   },
-  "scanned_at": "2026-12-07T15:30:42.029Z",
+  "scanned_at": "2026-12-25T08:56:36.533Z",
   "trackers": {
     "url": "https://bitcoin.org/en/",
     "found": [

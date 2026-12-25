@@ -3,12 +3,12 @@
     "repo": "fail2ban/fail2ban",
     "license": null,
     "archived": false,
-    "checked_at": "2026-11-18T13:08:23.724Z"
+    "checked_at": "2026-12-25T08:56:04.693Z"
   },
-  "scanned_at": "2026-11-18T13:08:23.724Z",
+  "scanned_at": "2026-12-25T08:57:04.442Z",
   "trackers": {
     "url": "https://github.com/fail2ban/fail2ban",
     "skipped": "The website is a code host or app store page, not a site run by the project.",
-    "tested_at": "2026-11-03T01:40:07.231Z"
+    "tested_at": "2026-12-25T08:57:04.442Z"
   }
 }

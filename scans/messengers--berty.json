@@ -3,9 +3,9 @@
     "repo": "berty/berty",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-21T11:54:31.403Z"
+    "checked_at": "2026-12-25T08:55:51.466Z"
   },
-  "scanned_at": "2026-12-21T11:54:31.403Z",
+  "scanned_at": "2026-12-25T08:56:24.275Z",
   "trackers": {
     "url": "https://berty.tech",
     "found": [
@@ -16,6 +16,6 @@
         "analytics": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:39.053Z"
+    "tested_at": "2026-12-25T08:56:24.275Z"
   }
 }

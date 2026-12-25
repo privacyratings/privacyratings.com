@@ -4,7 +4,7 @@
     "repo": "FreeTubeApp/FreeTube",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-17T10:59:57.545Z"
+    "checked_at": "2026-12-25T08:55:44.866Z"
   },
   "observatory": {
     "grade": "B",
@@ -14,10 +14,10 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=freetubeapp.io",
     "tested_at": "2026-09-29T17:55:04.548Z"
   },
-  "scanned_at": "2026-12-17T10:59:57.545Z",
+  "scanned_at": "2026-12-25T08:56:04.531Z",
   "trackers": {
     "url": "https://freetubeapp.io",
     "found": [],
-    "tested_at": "2026-11-03T01:39:17.129Z"
+    "tested_at": "2026-12-25T08:56:04.531Z"
   }
 }

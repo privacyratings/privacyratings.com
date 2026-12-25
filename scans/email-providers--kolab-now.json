@@ -47,7 +47,7 @@
         }
       }
     },
-    "tested_at": "2026-12-24T11:35:58.829Z",
+    "tested_at": "2026-12-25T08:56:00.342Z",
     "imap": {
       "host": "imap.kolabnow.com",
       "port": 993,
@@ -157,18 +157,18 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=kolabnow.com",
-    "tested_at": "2026-12-13T19:10:14.026Z"
+    "tested_at": "2026-12-25T08:55:41.695Z"
   },
-  "scanned_at": "2026-12-24T11:36:01.981Z",
+  "scanned_at": "2026-12-25T09:04:42.470Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=kolabnow.com&hideResults=on",
-    "tested_at": "2026-12-22T11:41:55.630Z"
+    "tested_at": "2026-12-25T09:04:42.470Z"
   },
   "trackers": {
     "url": "https://kolabnow.com",
     "found": [],
-    "tested_at": "2026-11-03T01:38:57.496Z"
+    "tested_at": "2026-12-25T08:55:37.794Z"
   }
 }

@@ -13,18 +13,18 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=leastauthority.com",
-    "tested_at": "2026-12-17T10:59:57.719Z"
+    "tested_at": "2026-12-25T08:57:07.325Z"
   },
-  "scanned_at": "2026-12-18T10:45:57.677Z",
+  "scanned_at": "2026-12-25T10:07:29.902Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=leastauthority.com&hideResults=on",
-    "tested_at": "2026-12-18T10:45:57.676Z"
+    "tested_at": "2026-12-25T10:07:29.902Z"
   },
   "trackers": {
     "url": "https://leastauthority.com",
     "found": [],
-    "tested_at": "2026-11-03T01:39:32.674Z"
+    "tested_at": "2026-12-25T08:56:19.316Z"
   }
 }

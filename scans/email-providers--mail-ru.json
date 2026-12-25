@@ -32,7 +32,7 @@
         },
         "submission": {
           "host": "smtp.mail.ru",
-          "port": 2525
+          "port": 587
         },
         "imaps": {
           "host": "imap.mail.ru",
@@ -48,7 +48,7 @@
         }
       }
     },
-    "tested_at": "2026-12-24T11:36:08.580Z",
+    "tested_at": "2026-12-25T08:56:09.499Z",
     "imap": {
       "host": "imap.mail.ru",
       "port": 993,
@@ -101,18 +101,18 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mail.ru",
-    "tested_at": "2026-12-13T19:10:15.555Z"
+    "tested_at": "2026-12-25T08:55:43.208Z"
   },
-  "scanned_at": "2026-12-24T11:36:12.907Z",
+  "scanned_at": "2026-12-25T09:21:51.526Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 6,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=mail.ru&hideResults=on",
-    "tested_at": "2026-12-22T11:41:55.755Z"
+    "tested_at": "2026-12-25T09:21:51.526Z"
   },
   "trackers": {
-    "url": "https://account.mail.ru/login?autologin_exp=v22&autologin_project=home&errorCode=11300&errorText=invalid+user&page=https%3A%2F%2Fmail.ru%2F%3Fautologin%3D1793669937&state=493161a316ae47a5ad4950b1b5024522",
+    "url": "https://account.mail.ru/login?autologin_exp=v22&autologin_project=home&errorCode=11300&errorText=invalid+user&page=https%3A%2F%2Fmail.ru%2F%3Fautologin%3D1798188938&state=690a525d33b9404ca43c37e6c7a292fc",
     "found": [],
-    "tested_at": "2026-11-03T01:39:00.166Z"
+    "tested_at": "2026-12-25T08:55:41.814Z"
   }
 }

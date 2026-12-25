@@ -39,11 +39,11 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-23T11:33:37.483Z",
+    "tested_at": "2026-12-25T08:56:36.338Z",
     "imap": {
       "host": "imap.yandex.com",
-      "port": 143,
-      "tls": "starttls",
+      "port": 993,
+      "tls": "implicit",
       "capabilities": [
         "IMAP4REV1",
         "CHILDREN",
@@ -100,23 +100,23 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mail.yandex.com",
-    "tested_at": "2026-12-14T20:59:17.807Z"
+    "tested_at": "2026-12-25T08:55:53.375Z"
   },
-  "scanned_at": "2026-12-23T11:34:40.283Z",
+  "scanned_at": "2026-12-25T09:16:23.890Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=mail.yandex.com&hideResults=on",
-    "tested_at": "2026-12-21T12:02:09.859Z"
+    "tested_at": "2026-12-25T09:16:23.890Z"
   },
   "trackers": {
-    "url": "https://360.yandex.com/showcaptcha?cc=1&form-fb-hint=2.73&mt=6122572FE016F25BE4DCDAFB205BE87A8791099E9DF71685E6094298E71D1C02325C20839BE43666127E7047EBFB0A3ABE8FA0E51A2EF0CDFB426F3CEE27AA00DE701592A28CD9CE771C3DF9A16D266E7567317F0B4A6D72D1B97FEA43B824829B8C45BBF741009F41F7A02F35F319DAFF4641F35FF39110D1322A71172340738416E6605F4E8C2F&retpath=aHR0cHM6Ly8zNjAueWFuZGV4LmNvbS9tYWls_746322ffdc3908937d0ff4e4a18dd82e&t=2%252F1793669941%252F8bb949d479bc11bfb31328e9f55affeb&u=9690687695575206894&s=7194c9abb9d1c5a89220e8fdf0cdff69",
+    "url": "https://360.yandex.com/showcaptcha?cc=1&form-fb-hint=2.73.9790b856552131db882415373ba87422c0695b139e70d65b9b7170a72c1689690f9f5bf8f3619f54fa127663fbe70f07df89ae734277977affc5c5&mt=2E6CFABB6B0728358CF4700F617D4B7143954DB1476019468A7EFE6484B0D96185E9F32152CEA9A22AC66758E0288336D40368502120E75EE3963EE3F66DB4051EC7C476D53F958523C44F440EB3CC2ABC1F482301FC5E209737F2B56015AFE5E21685397923624A42CE2586D7737C27C1774A7356691D62900585FE913845BC7B52336052F6BE228CA198326BCD34D82555432C17A5E368&retpath=aHR0cHM6Ly8zNjAueWFuZGV4LmNvbS9tYWls_5c6812effac2acdd0958956ed2f637d1&t=2%252F1798188943%252F25798775ecb12bba1689583ba8b6de24&u=9993952782391056785&s=0f69e383d2c5670a26556f9a8b482b9c",
     "found": [
       {
         "name": "Yandex Metrica",
         "host": "mc.yandex.ru"
       }
     ],
-    "tested_at": "2026-11-03T01:39:01.635Z"
+    "tested_at": "2026-12-25T08:55:43.562Z"
   }
 }

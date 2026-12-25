@@ -3,12 +3,12 @@
     "repo": "wulkano/Kap",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-11-23T14:45:44.038Z"
+    "checked_at": "2026-12-25T08:56:13.487Z"
   },
-  "scanned_at": "2026-11-23T14:45:44.038Z",
+  "scanned_at": "2026-12-25T08:57:07.624Z",
   "trackers": {
     "url": "https://getkap.co",
     "found": [],
-    "tested_at": "2026-10-01T07:02:30.536Z"
+    "tested_at": "2026-12-25T08:57:07.624Z"
   }
 }

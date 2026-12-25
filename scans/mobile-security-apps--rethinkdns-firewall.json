@@ -3,12 +3,12 @@
     "repo": "celzero/rethink-app",
     "license": "Apache-2.0",
     "archived": false,
-    "checked_at": "2026-12-20T10:11:49.094Z"
+    "checked_at": "2026-12-25T08:55:50.315Z"
   },
-  "scanned_at": "2026-12-20T10:11:49.094Z",
+  "scanned_at": "2026-12-25T08:56:22.189Z",
   "trackers": {
     "url": "https://rethinkdns.com",
     "found": [],
-    "tested_at": "2026-11-03T01:39:36.229Z"
+    "tested_at": "2026-12-25T08:56:22.189Z"
   }
 }

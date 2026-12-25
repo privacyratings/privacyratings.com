@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.inwx.com",
-    "tested_at": "2026-12-20T10:11:53.449Z"
+    "tested_at": "2026-12-25T09:03:51.244Z"
   },
-  "scanned_at": "2026-12-21T12:07:16.931Z",
+  "scanned_at": "2026-12-25T10:56:20.355Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
@@ -25,6 +25,6 @@
   "trackers": {
     "url": "https://www.inwx.com/en",
     "found": [],
-    "tested_at": "2026-11-03T01:39:51.487Z"
+    "tested_at": "2026-12-25T08:56:42.138Z"
   }
 }

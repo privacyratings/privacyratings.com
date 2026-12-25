@@ -3,9 +3,9 @@
     "repo": "zen-browser/desktop",
     "license": "MPL-2.0",
     "archived": false,
-    "checked_at": "2026-12-16T00:27:17.618Z"
+    "checked_at": "2026-12-25T08:55:41.417Z"
   },
-  "scanned_at": "2026-12-16T00:27:17.618Z",
+  "scanned_at": "2026-12-25T08:55:57.160Z",
   "trackers": {
     "url": "https://zen-browser.app",
     "found": [
@@ -16,6 +16,6 @@
         "analytics": true
       }
     ],
-    "tested_at": "2026-10-01T07:02:38.195Z"
+    "tested_at": "2026-12-25T08:55:57.160Z"
   }
 }

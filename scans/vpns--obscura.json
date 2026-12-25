@@ -4,7 +4,7 @@
     "repo": "Sovereign-Engineering/obscuravpn-client",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-23T11:32:53.332Z"
+    "checked_at": "2026-12-25T08:55:54.823Z"
   },
   "internetnl": {
     "web": {
@@ -21,16 +21,16 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=obscura.com",
     "tested_at": "2026-12-19T10:06:15.867Z"
   },
-  "scanned_at": "2026-12-23T11:32:53.332Z",
+  "scanned_at": "2026-12-25T10:41:41.381Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=obscura.com&hideResults=on",
-    "tested_at": "2026-12-14T21:01:37.846Z"
+    "tested_at": "2026-12-25T10:41:41.380Z"
   },
   "trackers": {
     "url": "https://obscura.com",
     "found": [],
-    "tested_at": "2026-11-03T01:39:46.274Z"
+    "tested_at": "2026-12-25T08:56:35.811Z"
   }
 }

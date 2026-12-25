@@ -3,12 +3,12 @@
     "repo": "wslyvh/paperweight",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-12-14T20:59:14.647Z"
+    "checked_at": "2026-12-25T08:55:38.599Z"
   },
-  "scanned_at": "2026-12-14T20:59:14.647Z",
+  "scanned_at": "2026-12-25T08:55:46.493Z",
   "trackers": {
     "url": "https://www.paperweight.email",
     "found": [],
-    "tested_at": "2026-11-03T01:39:04.431Z"
+    "tested_at": "2026-12-25T08:55:46.492Z"
   }
 }

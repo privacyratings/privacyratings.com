@@ -13,14 +13,14 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=telegra.ph",
-    "tested_at": "2026-12-12T19:44:42.132Z"
+    "tested_at": "2026-12-25T09:10:52.184Z"
   },
-  "scanned_at": "2026-12-18T10:55:13.829Z",
+  "scanned_at": "2026-12-25T12:11:07.930Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=telegra.ph&hideResults=on",
-    "tested_at": "2026-12-18T10:55:13.829Z"
+    "tested_at": "2026-12-25T12:11:07.929Z"
   },
   "trackers": {
     "url": "https://telegra.ph",

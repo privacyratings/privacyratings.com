@@ -3,9 +3,9 @@
     "repo": "mitmproxy/mitmproxy",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-11-16T12:50:03.034Z"
+    "checked_at": "2026-12-25T08:56:00.668Z"
   },
-  "scanned_at": "2026-11-16T12:50:03.034Z",
+  "scanned_at": "2026-12-25T08:56:56.887Z",
   "trackers": {
     "url": "https://www.mitmproxy.org",
     "found": [
@@ -16,6 +16,6 @@
         "analytics": true
       }
     ],
-    "tested_at": "2026-11-03T01:40:01.570Z"
+    "tested_at": "2026-12-25T08:56:56.887Z"
   }
 }

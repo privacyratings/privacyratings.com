@@ -13,14 +13,14 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=bandcamp.com",
-    "tested_at": "2026-12-12T19:44:28.731Z"
+    "tested_at": "2026-12-25T09:10:48.294Z"
   },
-  "scanned_at": "2026-12-17T11:12:19.891Z",
+  "scanned_at": "2026-12-25T12:07:31.216Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=bandcamp.com&hideResults=on",
-    "tested_at": "2026-12-17T11:12:19.891Z"
+    "tested_at": "2026-12-25T12:07:31.216Z"
   },
   "trackers": {
     "url": "https://bandcamp.com",

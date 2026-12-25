@@ -3,12 +3,12 @@
     "repo": "ghostery/ghostery-extension",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-16T00:27:17.928Z"
+    "checked_at": "2026-12-25T08:55:41.662Z"
   },
-  "scanned_at": "2026-12-16T00:27:17.928Z",
+  "scanned_at": "2026-12-25T08:55:58.070Z",
   "trackers": {
     "url": "https://www.ghostery.com",
     "found": [],
-    "tested_at": "2026-11-03T01:39:10.791Z"
+    "tested_at": "2026-12-25T08:55:58.070Z"
   }
 }

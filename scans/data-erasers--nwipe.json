@@ -3,12 +3,12 @@
     "repo": "martijnvanbrummelen/nwipe",
     "license": "GPL-2.0",
     "archived": false,
-    "checked_at": "2026-12-20T10:11:49.757Z"
+    "checked_at": "2026-12-25T08:55:50.890Z"
   },
-  "scanned_at": "2026-12-20T10:11:49.757Z",
+  "scanned_at": "2026-12-25T08:56:23.181Z",
   "trackers": {
     "url": "https://github.com/martijnvanbrummelen/nwipe",
     "skipped": "The website is a code host or app store page, not a site run by the project.",
-    "tested_at": "2026-11-03T01:39:36.652Z"
+    "tested_at": "2026-12-25T08:56:23.181Z"
   }
 }

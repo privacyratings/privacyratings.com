@@ -13,14 +13,14 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=tinyurl.com",
-    "tested_at": "2026-12-24T11:35:54.001Z"
+    "tested_at": "2026-12-25T09:10:41.962Z"
   },
-  "scanned_at": "2026-12-24T11:35:54.264Z",
+  "scanned_at": "2026-12-25T12:07:41.001Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=tinyurl.com&hideResults=on",
-    "tested_at": "2026-12-19T10:17:59.185Z"
+    "tested_at": "2026-12-25T12:07:41.001Z"
   },
   "trackers": {
     "url": "https://tinyurl.com",

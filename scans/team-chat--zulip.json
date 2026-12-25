@@ -3,12 +3,12 @@
     "repo": "zulip/zulip",
     "license": "Apache-2.0",
     "archived": false,
-    "checked_at": "2026-12-22T11:41:53.375Z"
+    "checked_at": "2026-12-25T08:55:52.950Z"
   },
-  "scanned_at": "2026-12-22T11:41:53.375Z",
+  "scanned_at": "2026-12-25T08:56:27.715Z",
   "trackers": {
     "url": "https://zulip.com",
     "found": [],
-    "tested_at": "2026-11-03T01:39:42.039Z"
+    "tested_at": "2026-12-25T08:56:27.715Z"
   }
 }

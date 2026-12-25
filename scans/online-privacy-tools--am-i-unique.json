@@ -4,7 +4,7 @@
     "repo": "DIVERSIFY-project/amiunique",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-12-19T10:06:15.600Z"
+    "checked_at": "2026-12-25T08:55:49.159Z"
   },
   "internetnl": {
     "web": {
@@ -19,9 +19,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=amiunique.org",
-    "tested_at": "2026-12-16T15:26:37.724Z"
+    "tested_at": "2026-12-25T08:56:55.582Z"
   },
-  "scanned_at": "2026-12-19T10:06:15.600Z",
+  "scanned_at": "2026-12-25T09:57:09.990Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,
@@ -31,6 +31,6 @@
   "trackers": {
     "url": "https://amiunique.org",
     "found": [],
-    "tested_at": "2026-11-03T01:39:27.395Z"
+    "tested_at": "2026-12-25T08:56:17.630Z"
   }
 }

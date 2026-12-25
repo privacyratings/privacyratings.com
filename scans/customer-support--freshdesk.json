@@ -13,14 +13,14 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.freshworks.com",
-    "tested_at": "2026-12-18T10:36:36.676Z"
+    "tested_at": "2026-12-25T08:57:23.312Z"
   },
-  "scanned_at": "2026-12-18T10:36:36.868Z",
+  "scanned_at": "2026-12-25T10:26:27.747Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.freshworks.com&hideResults=on",
-    "tested_at": "2026-12-12T19:50:21.838Z"
+    "tested_at": "2026-12-25T10:26:27.747Z"
   },
   "trackers": {
     "url": "https://www.freshworks.com/freshdesk/",
@@ -39,6 +39,6 @@
         "host": "cdn.optimizely.com"
       }
     ],
-    "tested_at": "2026-11-03T01:39:43.426Z"
+    "tested_at": "2026-12-25T08:56:29.675Z"
   }
 }

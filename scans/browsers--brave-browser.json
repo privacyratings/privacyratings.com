@@ -3,12 +3,12 @@
     "repo": "brave/brave-browser",
     "license": "MPL-2.0",
     "archived": false,
-    "checked_at": "2026-12-16T00:27:16.600Z"
+    "checked_at": "2026-12-25T08:55:40.500Z"
   },
-  "scanned_at": "2026-12-16T00:27:16.600Z",
+  "scanned_at": "2026-12-25T08:55:53.080Z",
   "trackers": {
     "url": "https://brave.com",
     "found": [],
-    "tested_at": "2026-11-03T01:39:08.108Z"
+    "tested_at": "2026-12-25T08:55:53.079Z"
   }
 }

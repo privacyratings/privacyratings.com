@@ -13,14 +13,14 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=planner5d.com",
-    "tested_at": "2026-12-24T11:36:00.002Z"
+    "tested_at": "2026-12-25T09:10:44.075Z"
   },
-  "scanned_at": "2026-12-24T11:36:03.419Z",
+  "scanned_at": "2026-12-25T12:07:29.843Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=planner5d.com&hideResults=on",
-    "tested_at": "2026-12-20T10:27:42.674Z"
+    "tested_at": "2026-12-25T12:07:29.843Z"
   },
   "trackers": {
     "url": "https://planner5d.com",
@@ -34,8 +34,12 @@
       {
         "name": "Google Tag Manager",
         "host": "inline code"
+      },
+      {
+        "name": "LinkedIn Insight",
+        "host": "snap.licdn.com"
       }
     ],
-    "tested_at": "2026-10-01T07:02:36.697Z"
+    "tested_at": "2026-12-25T08:57:12.100Z"
   }
 }

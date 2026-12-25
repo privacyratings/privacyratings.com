@@ -33,7 +33,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-24T11:36:27.519Z",
+    "tested_at": "2026-12-25T08:56:25.691Z",
     "imap": {
       "offered": false
     },
@@ -46,14 +46,14 @@
   },
   "mail_domain": "secria.me",
   "observatory": {
-    "grade": "A+",
-    "score": 115,
-    "tests_passed": 12,
+    "grade": "B+",
+    "score": 80,
+    "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=secria.me",
-    "tested_at": "2026-12-13T19:10:21.176Z"
+    "tested_at": "2026-12-25T08:55:49.190Z"
   },
-  "scanned_at": "2026-12-24T11:36:27.519Z",
+  "scanned_at": "2026-12-25T09:10:45.658Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
@@ -63,6 +63,6 @@
   "trackers": {
     "url": "https://secria.me",
     "found": [],
-    "tested_at": "2026-11-03T01:39:00.072Z"
+    "tested_at": "2026-12-25T08:55:42.063Z"
   }
 }

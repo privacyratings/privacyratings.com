@@ -39,7 +39,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-23T11:33:36.143Z",
+    "tested_at": "2026-12-25T08:56:37.785Z",
     "imap": {
       "offered": false
     },
@@ -57,9 +57,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.33mail.com",
-    "tested_at": "2026-12-14T20:59:16.432Z"
+    "tested_at": "2026-12-25T08:55:54.799Z"
   },
-  "scanned_at": "2026-12-23T11:33:36.143Z",
+  "scanned_at": "2026-12-25T09:14:21.598Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 2,
@@ -87,6 +87,6 @@
         "host": "www.facebook.com"
       }
     ],
-    "tested_at": "2026-11-03T01:39:00.843Z"
+    "tested_at": "2026-12-25T08:55:42.967Z"
   }
 }

@@ -3,12 +3,12 @@
     "repo": "FiloSottile/age",
     "license": "BSD-3-Clause",
     "archived": false,
-    "checked_at": "2026-12-19T10:06:13.835Z"
+    "checked_at": "2026-12-25T08:55:47.619Z"
   },
-  "scanned_at": "2026-12-19T10:06:13.835Z",
+  "scanned_at": "2026-12-25T08:56:11.956Z",
   "trackers": {
     "url": "https://github.com/FiloSottile/age",
     "found": [],
-    "tested_at": "2026-11-03T01:39:21.125Z"
+    "tested_at": "2026-12-25T08:56:11.956Z"
   }
 }

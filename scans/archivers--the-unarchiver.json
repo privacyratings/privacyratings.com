@@ -3,9 +3,9 @@
     "repo": "MacPaw/XADMaster",
     "license": "LGPL-2.1",
     "archived": false,
-    "checked_at": "2026-11-22T12:38:55.908Z"
+    "checked_at": "2026-12-25T08:56:12.263Z"
   },
-  "scanned_at": "2026-11-22T12:38:55.908Z",
+  "scanned_at": "2026-12-25T08:57:07.456Z",
   "trackers": {
     "url": "https://theunarchiver.com",
     "found": [
@@ -18,6 +18,6 @@
         "host": "www.googletagmanager.com"
       }
     ],
-    "tested_at": "2026-10-01T07:02:30.231Z"
+    "tested_at": "2026-12-25T08:57:07.456Z"
   }
 }

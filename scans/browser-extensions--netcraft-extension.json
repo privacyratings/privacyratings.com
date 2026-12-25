@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-11-03T01:39:12.960Z",
+  "scanned_at": "2026-12-25T08:55:59.796Z",
   "trackers": {
     "url": "https://www.netcraft.com/resources/apps-and-extensions/browser-extension",
     "found": [
@@ -13,6 +13,6 @@
         "host": "js-eu1.hs-scripts.com"
       }
     ],
-    "tested_at": "2026-11-03T01:39:12.960Z"
+    "tested_at": "2026-12-25T08:55:59.796Z"
   }
 }

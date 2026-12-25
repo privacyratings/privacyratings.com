@@ -13,17 +13,17 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.spaceship.com",
-    "tested_at": "2026-12-20T10:11:58.920Z"
+    "tested_at": "2026-12-25T09:03:54.428Z"
   },
-  "scanned_at": "2026-12-20T10:11:59.058Z",
+  "scanned_at": "2026-12-25T10:56:32.502Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.spaceship.com&hideResults=on",
-    "tested_at": "2026-12-14T21:09:24.525Z"
+    "tested_at": "2026-12-25T10:56:32.502Z"
   },
   "trackers": {
     "error": "HTTP 403",
-    "tested_at": "2026-11-03T01:39:51.575Z"
+    "tested_at": "2026-12-25T08:56:42.926Z"
   }
 }

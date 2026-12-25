@@ -4,7 +4,7 @@
     "repo": "Infomaniak/android-kMail",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-12T19:44:13.617Z"
+    "checked_at": "2026-12-25T08:55:36.432Z"
   },
   "internetnl": {
     "web": {
@@ -54,7 +54,7 @@
         }
       }
     },
-    "tested_at": "2026-12-24T11:35:53.922Z",
+    "tested_at": "2026-12-25T08:55:53.859Z",
     "imap": {
       "host": "mail.infomaniak.com",
       "port": 993,
@@ -105,9 +105,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=ksuite.infomaniak.com",
-    "tested_at": "2026-12-13T19:10:14.340Z"
+    "tested_at": "2026-12-25T08:55:41.613Z"
   },
-  "scanned_at": "2026-12-24T11:35:57.188Z",
+  "scanned_at": "2026-12-25T09:03:46.884Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
@@ -117,6 +117,6 @@
   "trackers": {
     "url": "https://www.infomaniak.com/en/ksuite/service-mail",
     "found": [],
-    "tested_at": "2026-11-03T01:38:57.715Z"
+    "tested_at": "2026-12-25T08:55:38.386Z"
   }
 }

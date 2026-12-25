@@ -13,14 +13,14 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=hubspot.com",
-    "tested_at": "2026-12-17T11:00:18.809Z"
+    "tested_at": "2026-12-25T08:57:19.693Z"
   },
-  "scanned_at": "2026-12-17T11:00:21.865Z",
+  "scanned_at": "2026-12-25T10:19:34.765Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=hubspot.com&hideResults=on",
-    "tested_at": "2026-12-11T21:07:06.667Z"
+    "tested_at": "2026-12-25T10:19:34.765Z"
   },
   "trackers": {
     "url": "https://www.hubspot.com",
@@ -44,6 +44,6 @@
         "host": "js.hs-analytics.net"
       }
     ],
-    "tested_at": "2026-10-03T09:53:56.630Z"
+    "tested_at": "2026-12-25T08:56:31.884Z"
   }
 }

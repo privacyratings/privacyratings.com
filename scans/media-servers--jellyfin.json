@@ -3,9 +3,9 @@
     "repo": "jellyfin/jellyfin",
     "license": "GPL-2.0",
     "archived": false,
-    "checked_at": "2026-12-10T19:46:34.069Z"
+    "checked_at": "2026-12-25T08:56:42.494Z"
   },
-  "scanned_at": "2026-12-10T19:46:34.069Z",
+  "scanned_at": "2026-12-25T08:56:42.494Z",
   "trackers": {
     "url": "https://jellyfin.org",
     "found": [],

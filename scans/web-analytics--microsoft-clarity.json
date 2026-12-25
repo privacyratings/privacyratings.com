@@ -13,14 +13,14 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=clarity.microsoft.com",
-    "tested_at": "2026-12-24T11:35:42.906Z"
+    "tested_at": "2026-12-25T09:10:37.822Z"
   },
-  "scanned_at": "2026-12-24T11:35:43.262Z",
+  "scanned_at": "2026-12-25T11:56:48.452Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=clarity.microsoft.com&hideResults=on",
-    "tested_at": "2026-12-20T10:24:04.411Z"
+    "tested_at": "2026-12-25T11:56:48.452Z"
   },
   "trackers": {
     "url": "https://clarity.microsoft.com",

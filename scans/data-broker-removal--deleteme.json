@@ -13,14 +13,14 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=joindeleteme.com",
-    "tested_at": "2026-12-17T11:00:10.971Z"
+    "tested_at": "2026-12-25T08:57:15.269Z"
   },
-  "scanned_at": "2026-12-17T11:00:11.740Z",
+  "scanned_at": "2026-12-25T10:17:43.827Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=joindeleteme.com&hideResults=on",
-    "tested_at": "2026-12-13T19:10:13.156Z"
+    "tested_at": "2026-12-25T10:17:43.827Z"
   },
   "trackers": {
     "url": "https://joindeleteme.com",
@@ -39,6 +39,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:34.414Z"
+    "tested_at": "2026-12-25T08:56:20.718Z"
   }
 }

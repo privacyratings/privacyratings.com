@@ -13,26 +13,22 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mailtrap.io",
-    "tested_at": "2026-12-16T00:27:16.381Z"
+    "tested_at": "2026-12-25T08:56:11.629Z"
   },
-  "scanned_at": "2026-12-24T11:39:08.898Z",
+  "scanned_at": "2026-12-25T09:31:39.084Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=mailtrap.io&hideResults=on",
-    "tested_at": "2026-12-24T11:39:08.897Z"
+    "tested_at": "2026-12-25T09:31:39.084Z"
   },
   "trackers": {
     "url": "https://mailtrap.io",
     "found": [
       {
         "name": "Cookiebot",
-        "host": "consentcdn.cookiebot.com",
+        "host": "consent.cookiebot.com",
         "soft": true
-      },
-      {
-        "name": "Facebook SDK",
-        "host": "connect.facebook.net"
       },
       {
         "name": "Google Fonts",
@@ -42,20 +38,8 @@
       {
         "name": "Google Tag Manager",
         "host": "www.googletagmanager.com"
-      },
-      {
-        "name": "LinkedIn Insight",
-        "host": "snap.licdn.com"
-      },
-      {
-        "name": "Microsoft Clarity",
-        "host": "scripts.clarity.ms"
-      },
-      {
-        "name": "X (Twitter) Pixel",
-        "host": "static.ads-twitter.com"
       }
     ],
-    "tested_at": "2026-10-01T07:02:23.788Z"
+    "tested_at": "2026-12-25T08:55:52.567Z"
   }
 }

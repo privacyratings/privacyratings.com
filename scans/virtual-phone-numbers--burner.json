@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.burnerapp.com",
-    "tested_at": "2026-12-18T10:36:38.180Z"
+    "tested_at": "2026-12-25T08:57:23.888Z"
   },
-  "scanned_at": "2026-12-18T10:36:38.926Z",
+  "scanned_at": "2026-12-25T10:26:50.971Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
@@ -47,6 +47,6 @@
         "host": "inline code"
       }
     ],
-    "tested_at": "2026-11-03T01:39:44.121Z"
+    "tested_at": "2026-12-25T08:56:31.135Z"
   }
 }

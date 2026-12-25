@@ -13,18 +13,18 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=kagi.com",
-    "tested_at": "2026-12-16T00:27:21.359Z"
+    "tested_at": "2026-12-25T08:56:17.909Z"
   },
-  "scanned_at": "2026-12-24T11:38:00.250Z",
+  "scanned_at": "2026-12-25T09:40:53.885Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=kagi.com&hideResults=on",
-    "tested_at": "2026-12-24T11:38:00.250Z"
+    "tested_at": "2026-12-25T09:40:53.885Z"
   },
   "trackers": {
-    "url": "https://kagi.com",
+    "url": "https://kagi.com/welcome",
     "found": [],
-    "tested_at": "2026-11-03T01:39:13.574Z"
+    "tested_at": "2026-12-25T08:56:00.825Z"
   }
 }

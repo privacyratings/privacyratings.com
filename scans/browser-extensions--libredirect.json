@@ -3,12 +3,12 @@
     "repo": "libredirect/browser_extension",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-16T15:26:27.205Z"
+    "checked_at": "2026-12-25T08:55:42.642Z"
   },
-  "scanned_at": "2026-12-16T15:26:27.206Z",
+  "scanned_at": "2026-12-25T08:55:59.605Z",
   "trackers": {
     "url": "https://libredirect.manerakai.com",
     "found": [],
-    "tested_at": "2026-11-03T01:39:12.831Z"
+    "tested_at": "2026-12-25T08:55:59.605Z"
   }
 }

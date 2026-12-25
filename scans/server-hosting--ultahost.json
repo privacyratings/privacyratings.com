@@ -8,19 +8,19 @@
     }
   },
   "observatory": {
-    "grade": "F",
-    "score": 10,
-    "tests_passed": 9,
+    "grade": "B+",
+    "score": 80,
+    "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=ultahost.com",
-    "tested_at": "2026-12-13T19:10:27.562Z"
+    "tested_at": "2026-12-25T09:04:02.085Z"
   },
-  "scanned_at": "2026-12-16T00:40:24.527Z",
+  "scanned_at": "2026-12-25T11:14:23.923Z",
   "ssllabs": {
-    "grade": "B",
+    "grade": "A+",
     "endpoints": 6,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=ultahost.com&hideResults=on",
-    "tested_at": "2026-12-16T00:40:24.527Z"
+    "tested_at": "2026-12-25T11:14:23.923Z"
   },
   "trackers": {
     "url": "https://ultahost.com",
@@ -31,18 +31,9 @@
       },
       {
         "name": "Google Tag Manager",
-        "host": "www.googletagmanager.com"
-      },
-      {
-        "name": "Hotjar",
         "host": "inline code"
-      },
-      {
-        "name": "YouTube embed",
-        "host": "www.youtube.com",
-        "soft": true
       }
     ],
-    "tested_at": "2026-10-04T10:36:40.706Z"
+    "tested_at": "2026-12-25T08:56:46.848Z"
   }
 }

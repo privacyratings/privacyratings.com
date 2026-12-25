@@ -3,12 +3,12 @@
     "repo": "emanuele-f/PCAPdroid",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-20T10:11:49.020Z"
+    "checked_at": "2026-12-25T08:55:50.258Z"
   },
-  "scanned_at": "2026-12-20T10:11:49.020Z",
+  "scanned_at": "2026-12-25T08:56:22.061Z",
   "trackers": {
     "url": "https://emanuele-f.github.io/PCAPdroid/",
     "found": [],
-    "tested_at": "2026-11-03T01:39:36.138Z"
+    "tested_at": "2026-12-25T08:56:22.061Z"
   }
 }

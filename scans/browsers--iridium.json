@@ -1,8 +1,9 @@
 {
-  "scanned_at": "2026-11-03T01:39:09.149Z",
+  "scanned_at": "2026-12-25T08:55:56.090Z",
   "trackers": {
     "url": "https://iridiumbrowser.de",
     "found": [],
-    "tested_at": "2026-11-03T01:39:09.148Z"
+    "tested_at": "2026-11-03T01:39:09.148Z",
+    "last_error": "iridiumbrowser.de does not resolve (EAI_AGAIN)"
   }
 }

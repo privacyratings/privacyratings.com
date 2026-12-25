@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.roomsketcher.com",
-    "tested_at": "2026-12-24T11:36:03.593Z"
+    "tested_at": "2026-12-25T09:10:44.427Z"
   },
-  "scanned_at": "2026-12-24T11:36:04.847Z",
+  "scanned_at": "2026-12-25T12:05:42.816Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 12,
@@ -31,15 +31,10 @@
       },
       {
         "name": "Trustpilot",
-        "host": "widget.trustpilot.com",
-        "soft": true
-      },
-      {
-        "name": "YouTube embed",
-        "host": "www.youtube.com",
+        "host": "www.trustpilot.com",
         "soft": true
       }
     ],
-    "tested_at": "2026-10-01T07:02:35.030Z"
+    "tested_at": "2026-12-25T08:57:11.077Z"
   }
 }

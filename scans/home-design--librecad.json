@@ -3,9 +3,9 @@
     "repo": "LibreCAD/LibreCAD",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-06T13:36:31.477Z"
+    "checked_at": "2026-12-25T08:56:35.705Z"
   },
-  "scanned_at": "2026-12-06T13:36:31.477Z",
+  "scanned_at": "2026-12-25T08:57:10.674Z",
   "trackers": {
     "url": "https://librecad.org",
     "found": [
@@ -15,6 +15,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-10-01T07:02:34.389Z"
+    "tested_at": "2026-12-25T08:57:10.674Z"
   }
 }

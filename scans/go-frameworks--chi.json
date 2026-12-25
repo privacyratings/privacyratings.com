@@ -3,9 +3,9 @@
     "repo": "go-chi/chi",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-12-03T03:54:04.303Z"
+    "checked_at": "2026-12-25T08:56:29.711Z"
   },
-  "scanned_at": "2026-12-03T03:54:04.303Z",
+  "scanned_at": "2026-12-25T08:56:29.711Z",
   "trackers": {
     "url": "https://go-chi.io",
     "found": [

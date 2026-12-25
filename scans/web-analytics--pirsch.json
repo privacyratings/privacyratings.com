@@ -4,7 +4,7 @@
     "repo": "pirsch-analytics/pirsch",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-06T13:36:30.157Z"
+    "checked_at": "2026-12-25T08:56:34.416Z"
   },
   "internetnl": {
     "web": {
@@ -19,14 +19,14 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=pirsch.io",
-    "tested_at": "2026-12-24T11:35:43.734Z"
+    "tested_at": "2026-12-25T09:10:38.414Z"
   },
-  "scanned_at": "2026-12-24T11:58:00.003Z",
+  "scanned_at": "2026-12-25T12:01:53.510Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=pirsch.io&hideResults=on",
-    "tested_at": "2026-12-24T11:58:00.003Z"
+    "tested_at": "2026-12-25T12:01:53.510Z"
   },
   "trackers": {
     "url": "https://pirsch.io",

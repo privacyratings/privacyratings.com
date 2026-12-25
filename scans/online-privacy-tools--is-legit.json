@@ -13,14 +13,14 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.islegitsite.com",
-    "tested_at": "2026-12-16T15:26:43.293Z"
+    "tested_at": "2026-12-25T08:56:59.973Z"
   },
-  "scanned_at": "2026-12-24T11:35:31.706Z",
+  "scanned_at": "2026-12-25T10:02:47.055Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.islegitsite.com&hideResults=on",
-    "tested_at": "2026-12-10T19:55:11.929Z"
+    "tested_at": "2026-12-25T10:02:47.055Z"
   },
   "trackers": {
     "url": "https://www.islegitsite.com",

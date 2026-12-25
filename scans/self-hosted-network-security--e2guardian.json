@@ -3,12 +3,12 @@
     "repo": "e2guardian/e2guardian",
     "license": "GPL-2.0",
     "archived": false,
-    "checked_at": "2026-11-15T11:59:10.527Z"
+    "checked_at": "2026-12-25T08:55:58.497Z"
   },
-  "scanned_at": "2026-11-15T11:59:10.527Z",
+  "scanned_at": "2026-12-25T08:56:54.288Z",
   "trackers": {
     "url": "https://github.com/e2guardian/e2guardian",
     "skipped": "The website is a code host or app store page, not a site run by the project.",
-    "tested_at": "2026-11-03T01:39:58.772Z"
+    "tested_at": "2026-12-25T08:56:54.288Z"
   }
 }

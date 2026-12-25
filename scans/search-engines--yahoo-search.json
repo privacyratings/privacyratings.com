@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=search.yahoo.com",
-    "tested_at": "2026-12-16T00:27:29.076Z"
+    "tested_at": "2026-12-25T08:56:30.772Z"
   },
-  "scanned_at": "2026-12-24T11:46:51.475Z",
+  "scanned_at": "2026-12-25T09:45:37.217Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 6,
@@ -25,6 +25,6 @@
   "trackers": {
     "url": "https://search.yahoo.com",
     "found": [],
-    "tested_at": "2026-10-02T10:32:55.510Z"
+    "tested_at": "2026-12-25T08:56:02.095Z"
   }
 }

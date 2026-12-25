@@ -3,9 +3,9 @@
     "repo": "shadowsocks/shadowsocks-rust",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-12-24T11:35:32.870Z"
+    "checked_at": "2026-12-25T08:55:58.142Z"
   },
-  "scanned_at": "2026-12-24T11:35:32.870Z",
+  "scanned_at": "2026-12-25T08:56:54.192Z",
   "trackers": {
     "url": "https://shadowsocks.org",
     "found": [
@@ -24,6 +24,6 @@
         "host": "www.googletagmanager.com"
       }
     ],
-    "tested_at": "2026-11-03T01:39:58.673Z"
+    "tested_at": "2026-12-25T08:56:54.192Z"
   }
 }

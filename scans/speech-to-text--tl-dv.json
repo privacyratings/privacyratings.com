@@ -13,23 +13,25 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=tldv.io",
-    "tested_at": "2026-12-22T11:42:12.096Z"
+    "tested_at": "2026-12-25T09:10:19.967Z"
   },
-  "scanned_at": "2026-12-22T11:42:13.033Z",
+  "scanned_at": "2026-12-25T11:46:20.828Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=tldv.io&hideResults=on",
-    "tested_at": "2026-12-16T15:31:44.150Z"
+    "tested_at": "2026-12-25T11:46:20.828Z"
   },
   "trackers": {
     "url": "https://tldv.io",
     "found": [
       {
-        "name": "Google Tag Manager",
-        "host": "www.googletagmanager.com"
+        "name": "Cloudflare Web Analytics",
+        "host": "static.cloudflareinsights.com",
+        "soft": true,
+        "analytics": true
       }
     ],
-    "tested_at": "2026-10-01T07:02:33.443Z"
+    "tested_at": "2026-12-25T08:57:09.575Z"
   }
 }

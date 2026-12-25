@@ -3,18 +3,12 @@
     "repo": "basecamp/kamal",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-12-23T11:32:54.544Z"
+    "checked_at": "2026-12-25T08:55:55.761Z"
   },
-  "scanned_at": "2026-12-23T11:32:54.544Z",
+  "scanned_at": "2026-12-25T08:56:47.735Z",
   "trackers": {
     "url": "https://kamal-deploy.org",
     "found": [
-      {
-        "name": "Cloudflare Web Analytics",
-        "host": "static.cloudflareinsights.com",
-        "soft": true,
-        "analytics": true
-      },
       {
         "name": "Plausible",
         "host": "plausible.io",
@@ -22,6 +16,6 @@
         "analytics": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:54.697Z"
+    "tested_at": "2026-12-25T08:56:47.735Z"
   }
 }

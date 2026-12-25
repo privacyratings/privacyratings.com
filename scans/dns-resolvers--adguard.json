@@ -4,7 +4,7 @@
     "repo": "AdguardTeam/AdGuardDNS",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-23T11:32:53.640Z"
+    "checked_at": "2026-12-25T08:55:55.110Z"
   },
   "internetnl": {
     "web": {
@@ -19,18 +19,18 @@
     "tests_passed": 6,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=adguard-dns.io",
-    "tested_at": "2026-12-19T10:06:21.468Z"
+    "tested_at": "2026-12-25T09:03:36.805Z"
   },
-  "scanned_at": "2026-12-23T11:32:53.640Z",
+  "scanned_at": "2026-12-25T10:45:45.377Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=adguard-dns.io&hideResults=on",
-    "tested_at": "2026-12-21T12:04:25.071Z"
+    "tested_at": "2026-12-25T10:45:45.377Z"
   },
   "trackers": {
     "url": "https://adguard-dns.io/en/welcome.html",
     "found": [],
-    "tested_at": "2026-11-03T01:39:49.362Z"
+    "tested_at": "2026-12-25T08:56:38.350Z"
   }
 }

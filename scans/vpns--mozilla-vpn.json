@@ -4,7 +4,7 @@
     "repo": "mozilla-mobile/mozilla-vpn-client",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-22T11:41:54.892Z"
+    "checked_at": "2026-12-25T08:55:54.515Z"
   },
   "internetnl": {
     "web": {
@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.mozilla.org",
     "tested_at": "2026-12-19T10:06:13.572Z"
   },
-  "scanned_at": "2026-12-22T11:41:54.892Z",
+  "scanned_at": "2026-12-25T10:41:22.943Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.mozilla.org&hideResults=on",
-    "tested_at": "2026-12-12T19:54:52.442Z"
+    "tested_at": "2026-12-25T10:41:22.942Z"
   },
   "trackers": {
     "url": "https://www.mozilla.org/en-US/products/vpn/",
@@ -36,6 +36,6 @@
         "host": "inline code"
       }
     ],
-    "tested_at": "2026-11-03T01:39:46.120Z"
+    "tested_at": "2026-12-25T08:56:35.605Z"
   }
 }

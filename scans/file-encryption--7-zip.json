@@ -3,12 +3,12 @@
     "repo": "ip7z/7zip",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-19T10:06:13.795Z"
+    "checked_at": "2026-12-25T08:55:47.620Z"
   },
-  "scanned_at": "2026-12-19T10:06:13.795Z",
+  "scanned_at": "2026-12-25T08:56:11.346Z",
   "trackers": {
     "url": "https://www.7-zip.org",
     "found": [],
-    "tested_at": "2026-11-03T01:39:30.416Z"
+    "tested_at": "2026-12-25T08:56:11.346Z"
   }
 }

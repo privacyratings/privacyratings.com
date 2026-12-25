@@ -4,7 +4,7 @@
     "repo": "picosh/pico",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-12-09T17:58:00.041Z"
+    "checked_at": "2026-12-25T08:56:40.468Z"
   },
   "internetnl": {
     "web": {
@@ -19,14 +19,14 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=pico.sh",
-    "tested_at": "2026-12-12T19:44:41.420Z"
+    "tested_at": "2026-12-25T09:10:51.796Z"
   },
-  "scanned_at": "2026-12-20T10:27:19.467Z",
+  "scanned_at": "2026-12-25T12:12:35.847Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=pico.sh&hideResults=on",
-    "tested_at": "2026-12-20T10:27:19.467Z"
+    "tested_at": "2026-12-25T12:12:35.847Z"
   },
   "trackers": {
     "url": "https://pico.sh",

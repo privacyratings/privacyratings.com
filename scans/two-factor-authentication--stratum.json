@@ -3,9 +3,9 @@
     "repo": "stratumauth/app",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-19T10:06:13.514Z"
+    "checked_at": "2026-12-25T08:55:47.345Z"
   },
-  "scanned_at": "2026-12-19T10:06:13.514Z",
+  "scanned_at": "2026-12-25T08:56:09.997Z",
   "trackers": {
     "url": "https://stratumauth.com",
     "found": [
@@ -16,6 +16,6 @@
         "analytics": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:20.007Z"
+    "tested_at": "2026-12-25T08:56:09.997Z"
   }
 }

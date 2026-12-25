@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-10-01T07:02:36.407Z",
+  "scanned_at": "2026-12-25T08:57:11.926Z",
   "trackers": {
     "url": "https://www.sweethome3d.com",
     "found": [
@@ -10,15 +10,10 @@
         "analytics": true
       },
       {
-        "name": "Google Fonts",
-        "host": "fonts.googleapis.com",
-        "soft": true
-      },
-      {
         "name": "Google Tag Manager",
         "host": "www.googletagmanager.com"
       }
     ],
-    "tested_at": "2026-10-01T07:02:36.407Z"
+    "tested_at": "2026-12-25T08:57:11.926Z"
   }
 }

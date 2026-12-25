@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.opendns.com",
-    "tested_at": "2026-12-19T10:06:34.719Z"
+    "tested_at": "2026-12-25T09:03:41.364Z"
   },
-  "scanned_at": "2026-12-19T10:06:35.423Z",
+  "scanned_at": "2026-12-25T10:50:46.275Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 1,
@@ -25,6 +25,6 @@
   "trackers": {
     "url": "https://www.opendns.com",
     "found": [],
-    "tested_at": "2026-11-03T01:39:49.632Z"
+    "tested_at": "2026-12-25T08:56:39.703Z"
   }
 }

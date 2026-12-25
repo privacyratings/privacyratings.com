@@ -3,12 +3,12 @@
     "repo": "mollyim/mollyim-android",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-21T11:54:31.813Z"
+    "checked_at": "2026-12-25T08:55:51.808Z"
   },
-  "scanned_at": "2026-12-21T11:54:31.813Z",
+  "scanned_at": "2026-12-25T08:56:25.682Z",
   "trackers": {
     "url": "https://molly.im",
     "found": [],
-    "tested_at": "2026-11-03T01:39:40.639Z"
+    "tested_at": "2026-12-25T08:56:25.682Z"
   }
 }

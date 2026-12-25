@@ -4,7 +4,7 @@
     "repo": "brave/brave-browser",
     "license": "MPL-2.0",
     "archived": false,
-    "checked_at": "2026-12-16T15:26:28.151Z"
+    "checked_at": "2026-12-25T08:55:43.646Z"
   },
   "internetnl": {
     "web": {
@@ -13,16 +13,16 @@
       "tested_at": "2026-12-24T12:23:46.552Z"
     }
   },
-  "scanned_at": "2026-12-24T11:36:06.235Z",
+  "scanned_at": "2026-12-25T09:37:17.372Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 12,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=search.brave.com&hideResults=on",
-    "tested_at": "2026-12-23T11:41:36.878Z"
+    "tested_at": "2026-12-25T09:37:17.371Z"
   },
   "trackers": {
     "url": "https://search.brave.com",
     "found": [],
-    "tested_at": "2026-11-03T01:39:13.401Z"
+    "tested_at": "2026-12-25T08:56:00.645Z"
   }
 }

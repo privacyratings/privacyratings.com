@@ -3,9 +3,9 @@
     "repo": "v2fly/v2ray-core",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-11-15T11:59:10.565Z"
+    "checked_at": "2026-12-25T08:55:58.255Z"
   },
-  "scanned_at": "2026-11-15T11:59:10.565Z",
+  "scanned_at": "2026-12-25T08:56:54.332Z",
   "trackers": {
     "url": "https://www.v2fly.org",
     "found": [
@@ -16,6 +16,6 @@
         "analytics": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:58.917Z"
+    "tested_at": "2026-12-25T08:56:54.332Z"
   }
 }

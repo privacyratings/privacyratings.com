@@ -3,12 +3,12 @@
     "repo": "szTheory/exifcleaner",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-12-20T10:11:49.375Z"
+    "checked_at": "2026-12-25T08:55:50.543Z"
   },
-  "scanned_at": "2026-12-20T10:11:49.375Z",
+  "scanned_at": "2026-12-25T08:56:22.515Z",
   "trackers": {
     "url": "https://exifcleaner.com",
     "found": [],
-    "tested_at": "2026-11-03T01:39:36.382Z"
+    "tested_at": "2026-12-25T08:56:22.514Z"
   }
 }

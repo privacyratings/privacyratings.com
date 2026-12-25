@@ -3,12 +3,12 @@
     "repo": "kkapsner/CanvasBlocker",
     "license": "MPL-2.0",
     "archived": false,
-    "checked_at": "2026-12-16T15:26:26.317Z"
+    "checked_at": "2026-12-25T08:55:42.033Z"
   },
-  "scanned_at": "2026-12-16T15:26:26.317Z",
+  "scanned_at": "2026-12-25T08:55:58.071Z",
   "trackers": {
     "url": "https://github.com/kkapsner/CanvasBlocker",
     "skipped": "The website is a code host or app store page, not a site run by the project.",
-    "tested_at": "2026-10-01T07:02:38.396Z"
+    "tested_at": "2026-12-25T08:55:58.071Z"
   }
 }

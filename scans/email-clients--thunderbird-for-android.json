@@ -3,12 +3,12 @@
     "repo": "thunderbird/thunderbird-android",
     "license": "Apache-2.0",
     "archived": false,
-    "checked_at": "2026-12-13T19:10:13.939Z"
+    "checked_at": "2026-12-25T08:55:37.736Z"
   },
-  "scanned_at": "2026-12-13T19:10:13.939Z",
+  "scanned_at": "2026-12-25T08:55:45.410Z",
   "trackers": {
     "url": "https://www.thunderbird.net/en-US/mobile/",
     "found": [],
-    "tested_at": "2026-11-03T01:39:03.299Z"
+    "tested_at": "2026-12-25T08:55:45.410Z"
   }
 }

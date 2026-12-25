@@ -13,14 +13,14 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=secure.acuityscheduling.com",
-    "tested_at": "2026-12-21T11:54:37.497Z"
+    "tested_at": "2026-12-25T09:04:06.947Z"
   },
-  "scanned_at": "2026-12-21T11:54:38.023Z",
+  "scanned_at": "2026-12-25T11:15:20.166Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=secure.acuityscheduling.com&hideResults=on",
-    "tested_at": "2026-12-14T21:15:21.061Z"
+    "tested_at": "2026-12-25T11:15:20.166Z"
   },
   "trackers": {
     "url": "https://acuityscheduling.com",
@@ -39,6 +39,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-10-01T07:02:22.546Z"
+    "tested_at": "2026-12-25T08:57:06.881Z"
   }
 }

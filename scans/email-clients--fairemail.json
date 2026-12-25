@@ -3,12 +3,12 @@
     "repo": "M66B/FairEmail",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-13T19:10:13.348Z"
+    "checked_at": "2026-12-25T08:55:37.203Z"
   },
-  "scanned_at": "2026-12-13T19:10:13.348Z",
+  "scanned_at": "2026-12-25T08:55:44.614Z",
   "trackers": {
     "url": "https://email.faircode.eu",
     "found": [],
-    "tested_at": "2026-11-03T01:39:02.833Z"
+    "tested_at": "2026-12-25T08:55:44.614Z"
   }
 }

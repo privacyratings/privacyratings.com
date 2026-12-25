@@ -3,12 +3,12 @@
     "repo": "MailScanner/v5",
     "license": "GPL-2.0",
     "archived": false,
-    "checked_at": "2026-12-14T20:59:15.045Z"
+    "checked_at": "2026-12-25T08:55:38.725Z"
   },
-  "scanned_at": "2026-12-14T20:59:15.045Z",
+  "scanned_at": "2026-12-25T08:55:47.222Z",
   "trackers": {
     "url": "https://github.com/MailScanner/v5",
     "skipped": "The website is a code host or app store page, not a site run by the project.",
-    "tested_at": "2026-11-03T01:39:05.072Z"
+    "tested_at": "2026-12-25T08:55:47.222Z"
   }
 }

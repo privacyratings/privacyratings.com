@@ -33,7 +33,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-24T11:35:43.036Z",
+    "tested_at": "2026-12-25T08:55:47.656Z",
     "imap": {
       "offered": false
     },
@@ -51,18 +51,18 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.hey.com",
-    "tested_at": "2026-12-13T19:10:12.796Z"
+    "tested_at": "2026-12-25T08:55:40.784Z"
   },
-  "scanned_at": "2026-12-24T11:35:43.036Z",
+  "scanned_at": "2026-12-25T09:01:41.386Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=app.hey.com&hideResults=on",
-    "tested_at": "2026-12-20T10:13:21.133Z"
+    "tested_at": "2026-12-25T09:01:41.386Z"
   },
   "trackers": {
     "url": "https://www.hey.com",
     "found": [],
-    "tested_at": "2026-11-03T01:38:56.764Z"
+    "tested_at": "2026-12-25T08:55:37.362Z"
   }
 }

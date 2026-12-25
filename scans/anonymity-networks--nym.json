@@ -3,12 +3,12 @@
     "repo": "nymtech/nym",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-24T11:35:32.472Z"
+    "checked_at": "2026-12-25T08:55:57.712Z"
   },
-  "scanned_at": "2026-12-24T11:35:32.472Z",
+  "scanned_at": "2026-12-25T08:56:54.395Z",
   "trackers": {
     "url": "https://nym.com/mixnet",
     "found": [],
-    "tested_at": "2026-11-03T01:39:58.772Z"
+    "tested_at": "2026-12-25T08:56:54.395Z"
   }
 }

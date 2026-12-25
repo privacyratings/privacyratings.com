@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-11-03T01:39:19.866Z",
+  "scanned_at": "2026-12-25T08:56:10.179Z",
   "trackers": {
     "url": "https://www.authy.com",
     "found": [
@@ -17,6 +17,6 @@
         "host": "dev.visualwebsiteoptimizer.com"
       }
     ],
-    "tested_at": "2026-11-03T01:39:19.866Z"
+    "tested_at": "2026-12-25T08:56:10.179Z"
   }
 }

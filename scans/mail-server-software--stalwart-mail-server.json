@@ -3,9 +3,9 @@
     "repo": "stalwartlabs/stalwart",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-16T00:27:16.271Z"
+    "checked_at": "2026-12-25T08:55:40.241Z"
   },
-  "scanned_at": "2026-12-16T00:27:16.271Z",
+  "scanned_at": "2026-12-25T08:55:51.832Z",
   "trackers": {
     "url": "https://stalw.art",
     "found": [
@@ -16,6 +16,6 @@
         "analytics": true
       }
     ],
-    "tested_at": "2026-10-01T07:02:36.766Z"
+    "tested_at": "2026-12-25T08:55:51.832Z"
   }
 }

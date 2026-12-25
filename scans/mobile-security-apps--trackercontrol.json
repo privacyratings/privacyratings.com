@@ -3,12 +3,12 @@
     "repo": "TrackerControl/tracker-control-android",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-20T10:11:49.348Z"
+    "checked_at": "2026-12-25T08:55:50.562Z"
   },
-  "scanned_at": "2026-12-20T10:11:49.348Z",
+  "scanned_at": "2026-12-25T08:56:22.397Z",
   "trackers": {
     "url": "https://trackercontrol.org",
     "found": [],
-    "tested_at": "2026-11-03T01:39:36.395Z"
+    "tested_at": "2026-12-25T08:56:22.397Z"
   }
 }

@@ -3,9 +3,9 @@
     "repo": "DiskCryptor/DiskCryptor",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-19T10:06:14.735Z"
+    "checked_at": "2026-12-25T08:55:48.045Z"
   },
-  "scanned_at": "2026-12-19T10:06:14.735Z",
+  "scanned_at": "2026-12-25T08:56:12.454Z",
   "trackers": {
     "url": "https://diskcryptor.org",
     "found": [
@@ -20,6 +20,6 @@
         "host": "pagead2.googlesyndication.com"
       }
     ],
-    "tested_at": "2026-11-03T01:39:21.324Z"
+    "tested_at": "2026-12-25T08:56:12.454Z"
   }
 }

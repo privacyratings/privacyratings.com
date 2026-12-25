@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.zendesk.com",
-    "tested_at": "2026-12-18T10:36:37.720Z"
+    "tested_at": "2026-12-25T08:57:23.559Z"
   },
-  "scanned_at": "2026-12-18T10:36:38.039Z",
+  "scanned_at": "2026-12-25T10:26:48.345Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 4,
@@ -30,11 +30,16 @@
         "host": "www.googletagmanager.com"
       },
       {
+        "name": "OneTrust",
+        "host": "cdn.cookielaw.org",
+        "soft": true
+      },
+      {
         "name": "Zendesk",
         "host": "static.zdassets.com",
         "soft": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:43.711Z"
+    "tested_at": "2026-12-25T08:56:30.214Z"
   }
 }

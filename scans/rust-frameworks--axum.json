@@ -3,9 +3,9 @@
     "repo": "tokio-rs/axum",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-12-04T05:17:23.320Z"
+    "checked_at": "2026-12-25T08:56:30.529Z"
   },
-  "scanned_at": "2026-12-04T05:17:23.320Z",
+  "scanned_at": "2026-12-25T08:56:30.529Z",
   "trackers": {
     "url": "https://github.com/tokio-rs/axum",
     "skipped": "The website is a code host or app store page, not a site run by the project.",

@@ -3,9 +3,9 @@
     "repo": "dotnet/aspnetcore",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-12-04T05:17:24.860Z"
+    "checked_at": "2026-12-25T08:56:32.259Z"
   },
-  "scanned_at": "2026-12-16T15:26:28.543Z",
+  "scanned_at": "2026-12-25T08:56:32.259Z",
   "trackers": {
     "url": "https://dotnet.microsoft.com/en-us/apps/aspnet",
     "found": [],

@@ -3,9 +3,9 @@
     "repo": "neomutt/neomutt",
     "license": "GPL-2.0",
     "archived": false,
-    "checked_at": "2026-12-13T19:10:13.728Z"
+    "checked_at": "2026-12-25T08:55:37.574Z"
   },
-  "scanned_at": "2026-12-13T19:10:13.728Z",
+  "scanned_at": "2026-12-25T08:55:45.032Z",
   "trackers": {
     "url": "https://neomutt.org",
     "found": [
@@ -15,6 +15,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-10-01T07:02:35.547Z"
+    "tested_at": "2026-12-25T08:55:45.032Z"
   }
 }

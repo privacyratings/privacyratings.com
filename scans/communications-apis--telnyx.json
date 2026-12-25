@@ -13,14 +13,14 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=telnyx.com",
-    "tested_at": "2026-12-18T10:36:55.437Z"
+    "tested_at": "2026-12-25T08:57:30.890Z"
   },
-  "scanned_at": "2026-12-18T10:36:55.821Z",
+  "scanned_at": "2026-12-25T10:35:36.117Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=telnyx.com&hideResults=on",
-    "tested_at": "2026-12-14T21:05:10.435Z"
+    "tested_at": "2026-12-25T10:35:36.117Z"
   },
   "trackers": {
     "url": "https://telnyx.com",
@@ -41,6 +41,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-10-01T07:02:24.901Z"
+    "tested_at": "2026-12-25T08:56:34.277Z"
   }
 }

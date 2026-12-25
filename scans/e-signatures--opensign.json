@@ -4,7 +4,7 @@
     "repo": "OpenSignLabs/OpenSign",
     "license": null,
     "archived": false,
-    "checked_at": "2026-11-23T14:45:44.582Z"
+    "checked_at": "2026-12-25T08:56:13.956Z"
   },
   "internetnl": {
     "web": {
@@ -19,9 +19,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.opensignlabs.com",
-    "tested_at": "2026-12-22T11:41:56.369Z"
+    "tested_at": "2026-12-25T09:04:13.401Z"
   },
-  "scanned_at": "2026-12-22T11:41:57.280Z",
+  "scanned_at": "2026-12-25T11:26:47.265Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,

@@ -3,12 +3,12 @@
     "repo": "dino/dino",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-21T11:54:31.509Z"
+    "checked_at": "2026-12-25T08:55:51.519Z"
   },
-  "scanned_at": "2026-12-21T11:54:31.509Z",
+  "scanned_at": "2026-12-25T08:56:25.463Z",
   "trackers": {
     "url": "https://dino.im",
     "found": [],
-    "tested_at": "2026-11-03T01:39:40.279Z"
+    "tested_at": "2026-12-25T08:56:25.463Z"
   }
 }

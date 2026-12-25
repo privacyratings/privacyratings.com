@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=securitum.com",
-    "tested_at": "2026-12-17T11:00:03.450Z"
+    "tested_at": "2026-12-25T08:57:10.260Z"
   },
-  "scanned_at": "2026-12-19T10:13:10.553Z",
+  "scanned_at": "2026-12-25T10:10:21.908Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,
@@ -31,6 +31,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:32.999Z"
+    "tested_at": "2026-12-25T08:56:19.642Z"
   }
 }

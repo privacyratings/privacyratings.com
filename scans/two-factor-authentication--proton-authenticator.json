@@ -3,12 +3,12 @@
     "repo": "protonpass/android-authenticator",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-18T10:36:37.885Z"
+    "checked_at": "2026-12-25T08:55:47.292Z"
   },
-  "scanned_at": "2026-12-18T10:36:37.885Z",
+  "scanned_at": "2026-12-25T08:56:09.950Z",
   "trackers": {
     "url": "https://proton.me/authenticator",
     "found": [],
-    "tested_at": "2026-11-03T01:39:20.219Z"
+    "tested_at": "2026-12-25T08:56:09.950Z"
   }
 }

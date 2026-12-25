@@ -3,12 +3,12 @@
     "repo": "Materialious/Materialious",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-17T10:59:57.780Z"
+    "checked_at": "2026-12-25T08:55:45.110Z"
   },
-  "scanned_at": "2026-12-17T10:59:57.780Z",
+  "scanned_at": "2026-12-25T08:56:05.559Z",
   "trackers": {
     "url": "https://materialio.us",
     "found": [],
-    "tested_at": "2026-11-03T01:39:17.889Z"
+    "tested_at": "2026-12-25T08:56:05.559Z"
   }
 }

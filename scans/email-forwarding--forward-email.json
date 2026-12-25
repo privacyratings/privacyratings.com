@@ -4,7 +4,7 @@
     "repo": "forwardemail/forwardemail.net",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-13T19:10:13.008Z"
+    "checked_at": "2026-12-25T08:55:36.949Z"
   },
   "internetnl": {
     "web": {
@@ -52,7 +52,7 @@
         }
       }
     },
-    "tested_at": "2026-12-23T11:33:38.311Z",
+    "tested_at": "2026-12-25T08:56:39.384Z",
     "imap": {
       "host": "imap.forwardemail.net",
       "port": 993,
@@ -116,14 +116,14 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=forwardemail.net",
-    "tested_at": "2026-12-23T11:32:53.057Z"
+    "tested_at": "2026-12-25T08:55:38.783Z"
   },
-  "scanned_at": "2026-12-23T11:33:39.242Z",
+  "scanned_at": "2026-12-25T09:13:25.757Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=forwardemail.net&hideResults=on",
-    "tested_at": "2026-12-22T11:41:57.325Z"
+    "tested_at": "2026-12-25T09:13:25.757Z"
   },
   "trackers": {
     "url": "https://forwardemail.net/en",
@@ -134,6 +134,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:01.814Z"
+    "tested_at": "2026-12-25T08:55:43.806Z"
   }
 }

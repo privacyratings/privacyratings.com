@@ -13,18 +13,18 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.assured.se",
-    "tested_at": "2026-12-16T15:26:50.159Z"
+    "tested_at": "2026-12-25T08:57:04.848Z"
   },
-  "scanned_at": "2026-12-16T15:26:51.090Z",
+  "scanned_at": "2026-12-25T10:03:32.050Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.assured.se&hideResults=on",
-    "tested_at": "2026-12-10T19:56:58.474Z"
+    "tested_at": "2026-12-25T10:03:32.050Z"
   },
   "trackers": {
     "url": "https://www.assured.se",
     "found": [],
-    "tested_at": "2026-11-03T01:39:31.648Z"
+    "tested_at": "2026-12-25T08:56:18.740Z"
   }
 }

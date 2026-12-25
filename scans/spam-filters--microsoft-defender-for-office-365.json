@@ -13,18 +13,18 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=security.microsoft.com",
-    "tested_at": "2026-12-14T20:59:25.211Z"
+    "tested_at": "2026-12-25T08:56:04.081Z"
   },
-  "scanned_at": "2026-12-17T10:59:56.646Z",
+  "scanned_at": "2026-12-25T09:22:34.600Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=security.microsoft.com&hideResults=on",
-    "tested_at": "2026-12-17T10:59:56.646Z"
+    "tested_at": "2026-12-25T09:22:34.600Z"
   },
   "trackers": {
     "url": "https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-defender-office-365",
     "found": [],
-    "tested_at": "2026-11-03T01:39:08.381Z"
+    "tested_at": "2026-12-25T08:55:49.158Z"
   }
 }

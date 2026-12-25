@@ -3,32 +3,17 @@
     "repo": "balena-io/etcher",
     "license": "Apache-2.0",
     "archived": false,
-    "checked_at": "2026-11-17T13:31:39.230Z"
+    "checked_at": "2026-12-25T08:56:02.283Z"
   },
-  "scanned_at": "2026-11-17T13:31:39.230Z",
+  "scanned_at": "2026-12-25T08:57:01.566Z",
   "trackers": {
-    "url": "https://etcher.balena.io",
+    "url": "https://etcher.io/",
     "found": [
-      {
-        "name": "Amplitude",
-        "host": "cdn.amplitude.com"
-      },
-      {
-        "name": "Cloudflare Web Analytics",
-        "host": "static.cloudflareinsights.com",
-        "soft": true,
-        "analytics": true
-      },
-      {
-        "name": "Google reCAPTCHA",
-        "host": "www.google.com",
-        "soft": true
-      },
       {
         "name": "Google Tag Manager",
         "host": "www.googletagmanager.com"
       }
     ],
-    "tested_at": "2026-11-03T01:40:05.461Z"
+    "tested_at": "2026-12-25T08:57:01.566Z"
   }
 }

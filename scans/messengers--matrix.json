@@ -3,9 +3,9 @@
     "repo": "matrix-org/matrix-spec",
     "license": "Apache-2.0",
     "archived": false,
-    "checked_at": "2026-12-21T11:54:31.817Z"
+    "checked_at": "2026-12-25T08:55:51.758Z"
   },
-  "scanned_at": "2026-12-21T11:54:31.817Z",
+  "scanned_at": "2026-12-25T08:56:25.645Z",
   "trackers": {
     "url": "https://matrix.org",
     "found": [
@@ -16,6 +16,6 @@
         "analytics": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:40.626Z"
+    "tested_at": "2026-12-25T08:56:25.645Z"
   }
 }

@@ -3,9 +3,9 @@
     "repo": "fastapi/fastapi",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-12-01T22:44:35.477Z"
+    "checked_at": "2026-12-25T08:56:27.337Z"
   },
-  "scanned_at": "2026-12-01T22:44:35.477Z",
+  "scanned_at": "2026-12-25T08:56:27.338Z",
   "trackers": {
     "url": "https://fastapi.tiangolo.com",
     "found": [

@@ -3,12 +3,12 @@
     "repo": "zapek/Xeres",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-21T11:54:33.262Z"
+    "checked_at": "2026-12-25T08:55:52.884Z"
   },
-  "scanned_at": "2026-12-21T11:54:33.262Z",
+  "scanned_at": "2026-12-25T08:56:28.155Z",
   "trackers": {
     "url": "https://xeres.io",
     "found": [],
-    "tested_at": "2026-11-03T01:39:42.754Z"
+    "tested_at": "2026-12-25T08:56:28.155Z"
   }
 }

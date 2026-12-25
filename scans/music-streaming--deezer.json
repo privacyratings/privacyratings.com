@@ -10,17 +10,17 @@
   "observatory": {
     "grade": "F",
     "score": 10,
-    "tests_passed": 7,
+    "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.deezer.com",
-    "tested_at": "2026-12-12T19:44:29.225Z"
+    "tested_at": "2026-12-25T09:10:48.508Z"
   },
-  "scanned_at": "2026-12-22T12:02:00.329Z",
+  "scanned_at": "2026-12-25T12:10:46.311Z",
   "ssllabs": {
     "grade": "A+",
-    "endpoints": 6,
+    "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.deezer.com&hideResults=on",
-    "tested_at": "2026-12-22T12:02:00.329Z"
+    "tested_at": "2026-12-25T12:10:46.311Z"
   },
   "trackers": {
     "url": "https://www.deezer.com/en/",

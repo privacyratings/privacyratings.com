@@ -3,9 +3,9 @@
     "repo": "louislam/uptime-kuma",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-12-24T11:35:31.071Z"
+    "checked_at": "2026-12-25T08:55:56.442Z"
   },
-  "scanned_at": "2026-12-24T11:35:31.071Z",
+  "scanned_at": "2026-12-25T08:56:49.334Z",
   "trackers": {
     "url": "https://uptime.kuma.pet",
     "found": [
@@ -16,6 +16,6 @@
         "analytics": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:55.613Z"
+    "tested_at": "2026-12-25T08:56:49.334Z"
   }
 }

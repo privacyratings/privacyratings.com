@@ -13,18 +13,18 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=metager.org",
-    "tested_at": "2026-12-16T00:27:22.041Z"
+    "tested_at": "2026-12-25T08:56:18.322Z"
   },
-  "scanned_at": "2026-12-23T11:45:03.964Z",
+  "scanned_at": "2026-12-25T09:41:26.310Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=metager.org&hideResults=on",
-    "tested_at": "2026-12-23T11:45:03.964Z"
+    "tested_at": "2026-12-25T09:41:26.310Z"
   },
   "trackers": {
     "url": "https://metager.org",
     "found": [],
-    "tested_at": "2026-11-03T01:39:14.099Z"
+    "tested_at": "2026-12-25T08:56:01.223Z"
   }
 }

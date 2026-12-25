@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-10-01T07:02:38.763Z",
+  "scanned_at": "2026-12-25T08:55:56.766Z",
   "trackers": {
     "url": "https://browser.samsung.com",
     "found": [
@@ -8,6 +8,6 @@
         "host": "www.googletagmanager.com"
       }
     ],
-    "tested_at": "2026-10-01T07:02:38.763Z"
+    "tested_at": "2026-12-25T08:55:56.766Z"
   }
 }

@@ -4,7 +4,7 @@
     "repo": "TeamNewPipe/NewPipe",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-17T10:59:57.816Z"
+    "checked_at": "2026-12-25T08:55:45.167Z"
   },
   "internetnl": {
     "web": {
@@ -19,9 +19,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=newpipe.net",
-    "tested_at": "2026-12-16T00:27:31.204Z"
+    "tested_at": "2026-12-25T08:56:38.034Z"
   },
-  "scanned_at": "2026-12-18T10:44:27.235Z",
+  "scanned_at": "2026-12-25T09:47:36.453Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
@@ -31,6 +31,6 @@
   "trackers": {
     "url": "https://newpipe.net",
     "found": [],
-    "tested_at": "2026-11-03T01:39:17.422Z"
+    "tested_at": "2026-12-25T08:56:05.228Z"
   }
 }

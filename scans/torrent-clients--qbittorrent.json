@@ -3,9 +3,9 @@
     "repo": "qbittorrent/qBittorrent",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-11T20:58:17.957Z"
+    "checked_at": "2026-12-25T08:56:43.567Z"
   },
-  "scanned_at": "2026-12-24T11:35:32.836Z",
+  "scanned_at": "2026-12-25T08:57:11.317Z",
   "trackers": {
     "url": "https://www.qbittorrent.org",
     "found": [

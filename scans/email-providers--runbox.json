@@ -4,7 +4,7 @@
     "repo": "runbox/runbox7",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-13T19:10:12.716Z"
+    "checked_at": "2026-12-25T08:55:36.691Z"
   },
   "internetnl": {
     "web": {
@@ -39,7 +39,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-24T11:36:31.476Z",
+    "tested_at": "2026-12-25T08:56:27.754Z",
     "imap": {
       "host": "mail.runbox.com",
       "port": 993,
@@ -91,17 +91,17 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=runbox.com",
-    "tested_at": "2026-12-13T19:10:21.061Z"
+    "tested_at": "2026-12-25T08:55:49.413Z"
   },
-  "scanned_at": "2026-12-24T11:36:35.796Z",
+  "scanned_at": "2026-12-25T09:09:22.750Z",
   "ssllabs": {
     "error": "No endpoint could be graded",
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=runbox.com&hideResults=on",
-    "tested_at": "2026-12-23T11:36:20.030Z"
+    "tested_at": "2026-12-25T09:09:22.750Z"
   },
   "trackers": {
     "url": "https://runbox.com",
     "found": [],
-    "tested_at": "2026-11-03T01:39:00.535Z"
+    "tested_at": "2026-12-25T08:55:42.757Z"
   }
 }

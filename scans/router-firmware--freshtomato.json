@@ -3,12 +3,19 @@
     "repo": "FreshTomato-Project/freshtomato-arm",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-11-16T12:50:02.691Z"
+    "checked_at": "2026-12-25T08:56:00.363Z"
   },
-  "scanned_at": "2026-11-16T12:50:02.691Z",
+  "scanned_at": "2026-12-25T08:56:56.889Z",
   "trackers": {
     "url": "https://freshtomato.org",
-    "found": [],
-    "tested_at": "2026-11-03T01:40:01.529Z"
+    "found": [
+      {
+        "name": "Cloudflare Web Analytics",
+        "host": "static.cloudflareinsights.com",
+        "soft": true,
+        "analytics": true
+      }
+    ],
+    "tested_at": "2026-12-25T08:56:56.889Z"
   }
 }

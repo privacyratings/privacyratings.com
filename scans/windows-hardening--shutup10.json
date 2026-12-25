@@ -1,17 +1,13 @@
 {
-  "scanned_at": "2026-11-03T01:40:08.643Z",
+  "scanned_at": "2026-12-25T08:57:05.602Z",
   "trackers": {
     "url": "https://www.oo-software.com/en/shutup10",
     "found": [
-      {
-        "name": "Google Analytics",
-        "host": "inline code"
-      },
       {
         "name": "Google Tag Manager",
         "host": "www.googletagmanager.com"
       }
     ],
-    "tested_at": "2026-11-03T01:40:08.643Z"
+    "tested_at": "2026-12-25T08:57:05.602Z"
   }
 }

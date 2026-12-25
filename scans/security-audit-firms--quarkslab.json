@@ -13,9 +13,9 @@
     "tests_passed": 7,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.quarkslab.com",
-    "tested_at": "2026-12-17T11:00:00.139Z"
+    "tested_at": "2026-12-25T08:57:07.688Z"
   },
-  "scanned_at": "2026-12-17T11:00:00.677Z",
+  "scanned_at": "2026-12-25T10:08:49.745Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 1,
@@ -39,6 +39,6 @@
         "host": "www.googletagmanager.com"
       }
     ],
-    "tested_at": "2026-11-03T01:39:32.679Z"
+    "tested_at": "2026-12-25T08:56:19.154Z"
   }
 }

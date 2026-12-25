@@ -3,12 +3,12 @@
     "repo": "Kicksecure/derivative-maker",
     "license": null,
     "archived": false,
-    "checked_at": "2026-11-17T13:31:38.875Z"
+    "checked_at": "2026-12-25T08:56:01.786Z"
   },
-  "scanned_at": "2026-11-17T13:31:38.875Z",
+  "scanned_at": "2026-12-25T08:56:59.958Z",
   "trackers": {
     "url": "https://www.kicksecure.com",
     "found": [],
-    "tested_at": "2026-11-03T01:40:04.426Z"
+    "tested_at": "2026-12-25T08:56:59.958Z"
   }
 }

@@ -4,7 +4,7 @@
     "repo": "Windscribe/Desktop-App",
     "license": "GPL-2.0",
     "archived": false,
-    "checked_at": "2026-12-23T11:32:53.570Z"
+    "checked_at": "2026-12-25T08:55:54.969Z"
   },
   "internetnl": {
     "web": {
@@ -19,18 +19,18 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=windscribe.com",
-    "tested_at": "2026-12-19T10:06:21.394Z"
+    "tested_at": "2026-12-25T09:03:36.402Z"
   },
-  "scanned_at": "2026-12-23T11:32:53.570Z",
+  "scanned_at": "2026-12-25T10:45:34.896Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=windscribe.com&hideResults=on",
-    "tested_at": "2026-12-12T19:57:29.804Z"
+    "tested_at": "2026-12-25T10:45:34.896Z"
   },
   "trackers": {
     "url": "https://windscribe.com",
     "found": [],
-    "tested_at": "2026-11-03T01:39:47.189Z"
+    "tested_at": "2026-12-25T08:56:37.326Z"
   }
 }

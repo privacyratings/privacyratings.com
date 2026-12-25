@@ -3,9 +3,9 @@
     "repo": "AdguardTeam/AdGuardHome",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-16T00:27:17.882Z"
+    "checked_at": "2026-12-25T08:55:41.480Z"
   },
-  "scanned_at": "2026-12-16T00:27:17.882Z",
+  "scanned_at": "2026-12-25T08:55:57.686Z",
   "trackers": {
     "url": "https://adguard.com/en/adguard-home/overview.html",
     "found": [
@@ -15,6 +15,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:10.433Z"
+    "tested_at": "2026-12-25T08:55:57.686Z"
   }
 }

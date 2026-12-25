@@ -13,18 +13,18 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=ipleak.net",
-    "tested_at": "2026-12-16T15:26:43.361Z"
+    "tested_at": "2026-12-25T08:56:59.253Z"
   },
-  "scanned_at": "2026-12-16T15:26:44.377Z",
+  "scanned_at": "2026-12-25T10:00:27.905Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=ipleak.net&hideResults=on",
-    "tested_at": "2026-12-12T19:44:14.199Z"
+    "tested_at": "2026-12-25T10:00:27.905Z"
   },
   "trackers": {
     "url": "https://ipleak.net",
     "found": [],
-    "tested_at": "2026-11-03T01:39:30.638Z"
+    "tested_at": "2026-12-25T08:56:17.916Z"
   }
 }

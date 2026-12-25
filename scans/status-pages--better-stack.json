@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-11-03T01:39:54.829Z",
+  "scanned_at": "2026-12-25T08:56:48.414Z",
   "trackers": {
     "url": "https://betterstack.com",
     "found": [
@@ -14,10 +14,6 @@
       {
         "name": "Google Tag Manager",
         "host": "www.googletagmanager.com"
-      },
-      {
-        "name": "HubSpot",
-        "host": "js.hsforms.net"
       },
       {
         "name": "LinkedIn Insight",
@@ -36,10 +32,14 @@
         "host": "www.redditstatic.com"
       },
       {
+        "name": "TikTok Pixel",
+        "host": "inline code"
+      },
+      {
         "name": "X (Twitter) Pixel",
         "host": "static.ads-twitter.com"
       }
     ],
-    "tested_at": "2026-11-03T01:39:54.829Z"
+    "tested_at": "2026-12-25T08:56:48.413Z"
   }
 }

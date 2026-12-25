@@ -3,12 +3,12 @@
     "repo": "kismetwireless/kismet",
     "license": null,
     "archived": false,
-    "checked_at": "2026-11-16T12:50:03.581Z"
+    "checked_at": "2026-12-25T08:56:00.977Z"
   },
-  "scanned_at": "2026-11-16T12:50:03.581Z",
+  "scanned_at": "2026-12-25T08:56:57.304Z",
   "trackers": {
     "url": "https://www.kismetwireless.net",
     "found": [],
-    "tested_at": "2026-11-03T01:40:01.933Z"
+    "tested_at": "2026-12-25T08:56:57.304Z"
   }
 }

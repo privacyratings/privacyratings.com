@@ -3,12 +3,12 @@
     "repo": "exiftool/exiftool",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-20T10:11:49.439Z"
+    "checked_at": "2026-12-25T08:55:50.639Z"
   },
-  "scanned_at": "2026-12-20T10:11:49.439Z",
+  "scanned_at": "2026-12-25T08:56:23.418Z",
   "trackers": {
     "url": "https://exiftool.org",
     "found": [],
-    "tested_at": "2026-11-03T01:39:36.705Z"
+    "tested_at": "2026-12-25T08:56:23.418Z"
   }
 }

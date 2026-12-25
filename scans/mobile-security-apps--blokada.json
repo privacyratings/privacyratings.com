@@ -3,9 +3,9 @@
     "repo": "blokadaorg/blokada",
     "license": "MPL-2.0",
     "archived": false,
-    "checked_at": "2026-12-20T10:11:48.437Z"
+    "checked_at": "2026-12-25T08:55:49.742Z"
   },
-  "scanned_at": "2026-12-20T10:11:48.437Z",
+  "scanned_at": "2026-12-25T08:56:21.092Z",
   "trackers": {
     "url": "https://blokada.org",
     "found": [
@@ -21,6 +21,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-11-03T01:39:34.911Z"
+    "tested_at": "2026-12-25T08:56:21.092Z"
   }
 }

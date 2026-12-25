@@ -3,9 +3,9 @@
     "repo": "elesiuta/picosnitch",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-11-16T12:50:03.790Z"
+    "checked_at": "2026-12-25T08:56:01.175Z"
   },
-  "scanned_at": "2026-11-16T12:50:03.790Z",
+  "scanned_at": "2026-12-25T08:56:57.389Z",
   "trackers": {
     "url": "https://elesiuta.github.io/picosnitch/",
     "found": [
@@ -15,6 +15,6 @@
         "soft": true
       }
     ],
-    "tested_at": "2026-11-03T01:40:02.230Z"
+    "tested_at": "2026-12-25T08:56:57.389Z"
   }
 }

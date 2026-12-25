@@ -4,7 +4,7 @@
     "repo": "Infomaniak/desktop-kDrive",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-11-25T14:29:14.815Z"
+    "checked_at": "2026-12-25T08:56:16.248Z"
   },
   "internetnl": {
     "web": {
@@ -19,14 +19,14 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=kdrive.infomaniak.com",
-    "tested_at": "2026-12-23T11:33:10.925Z"
+    "tested_at": "2026-12-25T09:10:25.630Z"
   },
-  "scanned_at": "2026-12-23T11:33:15.309Z",
+  "scanned_at": "2026-12-25T11:48:16.364Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=kdrive.infomaniak.com&hideResults=on",
-    "tested_at": "2026-12-19T10:17:43.641Z"
+    "tested_at": "2026-12-25T11:48:16.364Z"
   },
   "trackers": {
     "url": "https://www.infomaniak.com/en/ksuite/kdrive",

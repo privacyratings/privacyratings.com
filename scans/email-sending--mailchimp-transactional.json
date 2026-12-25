@@ -13,18 +13,23 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mandrillapp.com",
-    "tested_at": "2026-12-14T20:59:33.090Z"
+    "tested_at": "2026-12-25T08:56:10.199Z"
   },
-  "scanned_at": "2026-12-23T11:41:17.061Z",
+  "scanned_at": "2026-12-25T09:29:30.276Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=mandrillapp.com&hideResults=on",
-    "tested_at": "2026-12-23T11:41:17.061Z"
+    "tested_at": "2026-12-25T09:29:30.276Z"
   },
   "trackers": {
     "url": "https://mailchimp.com/features/transactional-email/",
     "found": [
+      {
+        "name": "Google reCAPTCHA",
+        "host": "www.google.com",
+        "soft": true
+      },
       {
         "name": "OneTrust",
         "host": "cdn.cookielaw.org",
@@ -35,6 +40,6 @@
         "host": "cdn.optimizely.com"
       }
     ],
-    "tested_at": "2026-10-01T07:02:23.355Z"
+    "tested_at": "2026-12-25T08:55:52.415Z"
   }
 }

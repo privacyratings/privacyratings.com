@@ -4,7 +4,7 @@
     "repo": "tutao/tutanota",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-13T19:10:12.661Z"
+    "checked_at": "2026-12-25T08:55:36.666Z"
   },
   "internetnl": {
     "web": {
@@ -39,7 +39,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-24T11:36:36.575Z",
+    "tested_at": "2026-12-25T08:56:32.723Z",
     "imap": {
       "offered": false
     },
@@ -57,17 +57,17 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=tuta.com",
-    "tested_at": "2026-12-14T20:59:15.092Z"
+    "tested_at": "2026-12-25T08:55:52.037Z"
   },
-  "scanned_at": "2026-12-24T11:36:36.576Z",
+  "scanned_at": "2026-12-25T09:09:39.878Z",
   "ssllabs": {
     "error": "No endpoint could be graded",
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=tuta.com&hideResults=on",
-    "tested_at": "2026-12-20T10:14:21.933Z"
+    "tested_at": "2026-12-25T09:09:39.878Z"
   },
   "trackers": {
     "url": "https://tuta.com",
     "found": [],
-    "tested_at": "2026-11-03T01:39:01.061Z"
+    "tested_at": "2026-12-25T08:55:43.024Z"
   }
 }
