@@ -34,7 +34,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-25T08:56:18.326Z",
+    "tested_at": "2026-12-26T11:01:58.287Z",
     "imap": {
       "host": null,
       "error": "No server found (set a host in the rating file or publish RFC 6186 SRV records)"
@@ -57,7 +57,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=privatemail.com",
     "tested_at": "2026-12-25T08:55:47.509Z"
   },
-  "scanned_at": "2026-12-25T09:08:19.684Z",
+  "scanned_at": "2026-12-26T11:01:58.287Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

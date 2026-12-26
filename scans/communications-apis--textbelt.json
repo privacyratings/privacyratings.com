@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=textbelt.com",
     "tested_at": "2026-12-25T08:57:31.426Z"
   },
-  "scanned_at": "2026-12-25T10:35:50.108Z",
+  "scanned_at": "2026-12-26T11:18:43.233Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=textbelt.com&hideResults=on",
-    "tested_at": "2026-12-12T19:56:11.420Z"
+    "tested_at": "2026-12-26T11:18:43.233Z"
   },
   "trackers": {
     "url": "https://textbelt.com",

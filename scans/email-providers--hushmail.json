@@ -30,7 +30,7 @@
         "submissions": null,
         "submission": {
           "host": "hosted-submission.hushmail.com",
-          "port": 465
+          "port": 587
         },
         "imaps": {
           "host": "hosted-imap.hushmail.com",
@@ -46,7 +46,7 @@
         }
       }
     },
-    "tested_at": "2026-12-25T08:55:48.085Z",
+    "tested_at": "2026-12-26T11:01:28.935Z",
     "imap": {
       "host": "imap.hushmail.com",
       "port": 993,
@@ -86,9 +86,9 @@
     "tests_passed": 7,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.hushmail.com",
-    "tested_at": "2026-12-25T08:55:40.849Z"
+    "tested_at": "2026-12-26T11:01:22.821Z"
   },
-  "scanned_at": "2026-12-25T09:00:29.251Z",
+  "scanned_at": "2026-12-26T11:01:30.067Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

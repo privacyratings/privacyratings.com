@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=build.fillout.com",
-    "tested_at": "2026-12-22T11:41:59.253Z"
+    "tested_at": "2026-12-26T11:01:31.722Z"
   },
-  "scanned_at": "2026-12-25T11:29:48.225Z",
+  "scanned_at": "2026-12-26T11:01:32.660Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 6,

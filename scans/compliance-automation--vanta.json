@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.vanta.com",
     "tested_at": "2026-12-25T08:57:15.082Z"
   },
-  "scanned_at": "2026-12-25T10:15:51.195Z",
+  "scanned_at": "2026-12-26T11:06:00.786Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=app.vanta.com&hideResults=on",
-    "tested_at": "2026-12-10T19:58:54.444Z"
+    "tested_at": "2026-12-26T11:06:00.786Z"
   },
   "trackers": {
     "url": "https://www.vanta.com",

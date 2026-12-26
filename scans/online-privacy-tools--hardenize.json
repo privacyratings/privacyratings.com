@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.hardenize.com",
     "tested_at": "2026-12-25T08:56:58.894Z"
   },
-  "scanned_at": "2026-12-25T09:59:21.848Z",
+  "scanned_at": "2026-12-26T11:04:19.362Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

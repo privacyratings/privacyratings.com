@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=framaforms.org",
-    "tested_at": "2026-12-22T11:42:00.709Z"
+    "tested_at": "2026-12-26T11:01:33.524Z"
   },
-  "scanned_at": "2026-12-25T11:30:50.103Z",
+  "scanned_at": "2026-12-26T11:01:35.870Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

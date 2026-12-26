@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=sign.zoho.com",
-    "tested_at": "2026-12-22T11:41:57.904Z"
+    "tested_at": "2026-12-26T11:01:31.356Z"
   },
-  "scanned_at": "2026-12-25T11:27:49.134Z",
+  "scanned_at": "2026-12-26T11:01:31.611Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

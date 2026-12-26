@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=substack.com",
     "tested_at": "2026-12-25T08:57:22.316Z"
   },
-  "scanned_at": "2026-12-25T10:23:48.842Z",
+  "scanned_at": "2026-12-26T11:14:41.758Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=substack.com&hideResults=on",
-    "tested_at": "2026-12-12T19:52:09.990Z"
+    "tested_at": "2026-12-26T11:14:41.758Z"
   },
   "trackers": {
     "url": "https://substack.com",

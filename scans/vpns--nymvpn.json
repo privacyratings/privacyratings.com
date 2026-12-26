@@ -19,9 +19,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=nym.com",
-    "tested_at": "2026-12-19T10:06:14.758Z"
+    "tested_at": "2026-12-26T11:01:25.688Z"
   },
-  "scanned_at": "2026-12-25T10:41:18.409Z",
+  "scanned_at": "2026-12-26T11:01:28.488Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

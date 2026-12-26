@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=bandwidth.com",
     "tested_at": "2026-12-25T08:57:28.810Z"
   },
-  "scanned_at": "2026-12-25T10:32:51.117Z",
+  "scanned_at": "2026-12-26T11:15:53.194Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=bandwidth.com&hideResults=on",
-    "tested_at": "2026-12-12T19:53:17.630Z"
+    "tested_at": "2026-12-26T11:15:53.194Z"
   },
   "trackers": {
     "url": "https://www.bandwidth.com",

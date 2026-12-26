@@ -4,7 +4,7 @@
     "repo": "simple-login/app",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-25T08:55:37.016Z"
+    "checked_at": "2026-12-26T11:01:18.552Z"
   },
   "internetnl": {
     "web": {
@@ -60,7 +60,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=simplelogin.io",
     "tested_at": "2026-12-25T08:55:57.334Z"
   },
-  "scanned_at": "2026-12-25T09:14:21.848Z",
+  "scanned_at": "2026-12-26T11:01:18.552Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

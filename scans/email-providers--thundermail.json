@@ -4,7 +4,7 @@
     "repo": "thunderbird/thunderbird-accounts",
     "license": "MPL-2.0",
     "archived": false,
-    "checked_at": "2026-12-25T08:55:36.658Z"
+    "checked_at": "2026-12-26T11:01:18.237Z"
   },
   "internetnl": {
     "mail": {
@@ -51,7 +51,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-25T08:56:31.716Z",
+    "tested_at": "2026-12-26T11:02:13.759Z",
     "imap": {
       "host": "mail.thundermail.com",
       "port": 993,
@@ -99,7 +99,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=tb.pro",
     "tested_at": "2026-12-25T08:55:51.827Z"
   },
-  "scanned_at": "2026-12-25T09:13:24.793Z",
+  "scanned_at": "2026-12-26T11:02:15.000Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,

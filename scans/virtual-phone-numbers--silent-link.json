@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=silent.link",
     "tested_at": "2026-12-25T08:57:27.508Z"
   },
-  "scanned_at": "2026-12-25T10:31:30.845Z",
+  "scanned_at": "2026-12-26T11:12:18.006Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=silent.link&hideResults=on",
-    "tested_at": "2026-12-12T19:50:51.653Z"
+    "tested_at": "2026-12-26T11:12:18.006Z"
   },
   "trackers": {
     "url": "https://silent.link",

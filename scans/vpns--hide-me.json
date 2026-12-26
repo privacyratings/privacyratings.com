@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=hide.me",
     "tested_at": "2026-12-25T08:57:34.555Z"
   },
-  "scanned_at": "2026-12-25T10:38:50.902Z",
+  "scanned_at": "2026-12-26T11:14:59.128Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=hide.me&hideResults=on",
-    "tested_at": "2026-12-12T19:57:24.511Z"
+    "tested_at": "2026-12-26T11:14:59.128Z"
   },
   "trackers": {
     "url": "https://hide.me/en/",

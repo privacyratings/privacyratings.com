@@ -4,7 +4,7 @@
     "repo": "forwardemail/forwardemail.net",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-25T08:55:36.424Z"
+    "checked_at": "2026-12-26T11:01:17.888Z"
   },
   "internetnl": {
     "web": {
@@ -52,7 +52,7 @@
         }
       }
     },
-    "tested_at": "2026-12-25T08:55:42.936Z",
+    "tested_at": "2026-12-26T11:01:23.070Z",
     "imap": {
       "host": "imap.forwardemail.net",
       "port": 993,
@@ -116,9 +116,9 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=forwardemail.net",
-    "tested_at": "2026-12-25T08:55:38.783Z"
+    "tested_at": "2026-12-26T11:01:21.288Z"
   },
-  "scanned_at": "2026-12-25T08:55:44.140Z",
+  "scanned_at": "2026-12-26T11:01:24.250Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.linode.com",
     "tested_at": "2026-12-25T09:03:58.964Z"
   },
-  "scanned_at": "2026-12-25T11:04:20.979Z",
+  "scanned_at": "2026-12-26T11:21:43.540Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

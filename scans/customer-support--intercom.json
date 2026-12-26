@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.intercom.com",
     "tested_at": "2026-12-25T08:57:23.381Z"
   },
-  "scanned_at": "2026-12-25T10:26:32.819Z",
+  "scanned_at": "2026-12-26T11:08:56.570Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.intercom.com&hideResults=on",
-    "tested_at": "2026-12-12T19:48:10.984Z"
+    "tested_at": "2026-12-26T11:08:56.570Z"
   },
   "trackers": {
     "url": "https://www.intercom.com",

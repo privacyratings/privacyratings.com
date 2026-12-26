@@ -3,9 +3,9 @@
     "repo": "mozilla/releases-comm-central",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-25T08:55:37.513Z"
+    "checked_at": "2026-12-26T11:01:19.185Z"
   },
-  "scanned_at": "2026-12-25T08:55:45.095Z",
+  "scanned_at": "2026-12-26T11:01:19.185Z",
   "trackers": {
     "url": "https://www.thunderbird.net/en-US/",
     "found": [],

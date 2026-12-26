@@ -4,7 +4,7 @@
     "repo": "lavabit/magma",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-25T08:55:36.426Z"
+    "checked_at": "2026-12-26T11:01:17.895Z"
   },
   "internetnl": {
     "mail": {
@@ -51,7 +51,7 @@
         }
       }
     },
-    "tested_at": "2026-12-25T08:56:03.680Z",
+    "tested_at": "2026-12-26T11:01:44.651Z",
     "imap": {
       "host": "lavabit.com",
       "port": 993,
@@ -102,7 +102,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=lavabit.com",
     "tested_at": "2026-12-25T08:55:41.964Z"
   },
-  "scanned_at": "2026-12-25T09:05:16.812Z",
+  "scanned_at": "2026-12-26T11:01:47.305Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

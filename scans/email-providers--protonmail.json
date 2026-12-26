@@ -4,7 +4,7 @@
     "repo": "ProtonMail/WebClients",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-25T08:55:36.725Z"
+    "checked_at": "2026-12-26T11:01:18.111Z"
   },
   "internetnl": {
     "web": {
@@ -40,7 +40,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-25T08:56:19.109Z",
+    "tested_at": "2026-12-26T11:02:03.923Z",
     "imap": {
       "offered": false
     },
@@ -60,7 +60,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=proton.me",
     "tested_at": "2026-12-25T08:55:48.062Z"
   },
-  "scanned_at": "2026-12-25T09:08:06.244Z",
+  "scanned_at": "2026-12-26T11:02:03.923Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
