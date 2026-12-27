@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=build.fillout.com",
     "tested_at": "2026-12-26T11:01:31.722Z"
   },
-  "scanned_at": "2026-12-26T11:01:32.660Z",
+  "scanned_at": "2026-12-27T11:26:57.507Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 6,

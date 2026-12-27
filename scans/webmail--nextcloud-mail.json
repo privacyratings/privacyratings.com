@@ -3,9 +3,9 @@
     "repo": "nextcloud/mail",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-25T08:55:38.094Z"
+    "checked_at": "2026-12-27T11:12:32.678Z"
   },
-  "scanned_at": "2026-12-25T08:55:47.139Z",
+  "scanned_at": "2026-12-27T11:12:32.678Z",
   "trackers": {
     "url": "https://apps.nextcloud.com/apps/mail",
     "found": [],

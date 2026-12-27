@@ -46,14 +46,14 @@
   },
   "mail_domain": "secria.me",
   "observatory": {
-    "grade": "B+",
-    "score": 80,
-    "tests_passed": 11,
+    "grade": "A+",
+    "score": 115,
+    "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=secria.me",
-    "tested_at": "2026-12-25T08:55:49.190Z"
+    "tested_at": "2026-12-27T11:12:40.517Z"
   },
-  "scanned_at": "2026-12-26T11:02:08.026Z",
+  "scanned_at": "2026-12-27T11:12:49.867Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

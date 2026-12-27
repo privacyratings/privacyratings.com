@@ -3,9 +3,9 @@
     "repo": "apache/spamassassin",
     "license": "Apache-2.0",
     "archived": false,
-    "checked_at": "2026-12-25T08:55:38.685Z"
+    "checked_at": "2026-12-27T11:12:33.437Z"
   },
-  "scanned_at": "2026-12-25T08:55:48.370Z",
+  "scanned_at": "2026-12-27T11:12:33.437Z",
   "trackers": {
     "url": "https://spamassassin.apache.org",
     "found": [],

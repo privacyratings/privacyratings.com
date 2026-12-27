@@ -3,9 +3,9 @@
     "repo": "dovecot/core",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-25T08:55:39.482Z"
+    "checked_at": "2026-12-27T11:12:34.297Z"
   },
-  "scanned_at": "2026-12-25T08:55:50.733Z",
+  "scanned_at": "2026-12-27T11:12:34.297Z",
   "trackers": {
     "url": "https://dovecot.org",
     "found": [],

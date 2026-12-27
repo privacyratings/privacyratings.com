@@ -3,9 +3,9 @@
     "repo": "rspamd/rspamd",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-25T08:55:38.644Z"
+    "checked_at": "2026-12-27T11:12:33.389Z"
   },
-  "scanned_at": "2026-12-25T08:55:49.339Z",
+  "scanned_at": "2026-12-27T11:12:33.389Z",
   "trackers": {
     "url": "https://rspamd.com",
     "found": [

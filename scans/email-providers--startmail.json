@@ -87,9 +87,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.startmail.com",
-    "tested_at": "2026-12-25T08:55:50.161Z"
+    "tested_at": "2026-12-27T11:12:41.492Z"
   },
-  "scanned_at": "2026-12-26T11:02:14.336Z",
+  "scanned_at": "2026-12-27T11:12:42.919Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

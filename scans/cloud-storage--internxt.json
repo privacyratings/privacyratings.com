@@ -21,7 +21,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=internxt.com",
     "tested_at": "2026-12-25T09:10:25.927Z"
   },
-  "scanned_at": "2026-12-25T11:49:16.267Z",
+  "scanned_at": "2026-12-27T11:28:18.050Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,

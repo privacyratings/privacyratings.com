@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=grc.strikegraph.com",
     "tested_at": "2026-12-25T08:57:14.519Z"
   },
-  "scanned_at": "2026-12-26T11:08:56.220Z",
+  "scanned_at": "2026-12-27T11:17:30.417Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=grc.strikegraph.com&hideResults=on",
-    "tested_at": "2026-12-11T21:05:12.614Z"
+    "tested_at": "2026-12-27T11:17:30.417Z"
   },
   "trackers": {
     "url": "https://www.strikegraph.com",

@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=framaforms.org",
     "tested_at": "2026-12-26T11:01:33.524Z"
   },
-  "scanned_at": "2026-12-26T11:01:35.870Z",
+  "scanned_at": "2026-12-27T11:24:22.305Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=framaforms.org&hideResults=on",
-    "tested_at": "2026-12-16T15:32:38.349Z"
+    "tested_at": "2026-12-27T11:24:22.305Z"
   },
   "trackers": {
     "url": "https://framaforms.org/abc/",

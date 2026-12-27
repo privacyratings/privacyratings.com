@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=jmp.chat",
     "tested_at": "2026-12-25T08:57:24.709Z"
   },
-  "scanned_at": "2026-12-26T11:13:57.257Z",
+  "scanned_at": "2026-12-27T11:19:21.490Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=jmp.chat&hideResults=on",
-    "tested_at": "2026-12-11T21:14:22.319Z"
+    "tested_at": "2026-12-27T11:19:21.490Z"
   },
   "trackers": {
     "url": "https://jmp.chat",

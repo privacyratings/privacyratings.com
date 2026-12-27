@@ -34,7 +34,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-25T08:56:36.708Z",
+    "tested_at": "2026-12-27T11:13:24.840Z",
     "imap": {
       "host": "imap.web.de",
       "port": 993,
@@ -93,9 +93,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=web.de",
-    "tested_at": "2026-12-25T08:55:52.478Z"
+    "tested_at": "2026-12-27T11:11:52.062Z"
   },
-  "scanned_at": "2026-12-25T09:09:40.283Z",
+  "scanned_at": "2026-12-27T11:13:27.291Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

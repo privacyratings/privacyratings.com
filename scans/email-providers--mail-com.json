@@ -34,7 +34,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-26T11:01:48.611Z",
+    "tested_at": "2026-12-27T11:13:03.721Z",
     "imap": {
       "host": "imap.mail.com",
       "port": 993,
@@ -92,9 +92,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.mail.com",
-    "tested_at": "2026-12-25T08:55:42.200Z"
+    "tested_at": "2026-12-27T11:12:34.701Z"
   },
-  "scanned_at": "2026-12-26T11:01:49.138Z",
+  "scanned_at": "2026-12-27T11:13:04.788Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

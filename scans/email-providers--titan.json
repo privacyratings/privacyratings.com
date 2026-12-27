@@ -88,9 +88,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.titan.email",
-    "tested_at": "2026-12-25T08:55:52.085Z"
+    "tested_at": "2026-12-27T11:12:43.322Z"
   },
-  "scanned_at": "2026-12-26T11:02:14.628Z",
+  "scanned_at": "2026-12-27T11:12:43.828Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

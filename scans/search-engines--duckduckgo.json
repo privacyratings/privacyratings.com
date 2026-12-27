@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=duckduckgo.com",
-    "tested_at": "2026-12-25T08:55:56.157Z"
+    "tested_at": "2026-12-27T11:12:45.940Z"
   },
-  "scanned_at": "2026-12-26T11:01:19.399Z",
+  "scanned_at": "2026-12-27T11:12:48.588Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

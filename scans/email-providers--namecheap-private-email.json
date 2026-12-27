@@ -49,7 +49,7 @@
         }
       }
     },
-    "tested_at": "2026-12-26T11:01:57.018Z",
+    "tested_at": "2026-12-27T11:13:16.940Z",
     "imap": {
       "host": "mail.privateemail.com",
       "port": 993,
@@ -105,14 +105,14 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=privateemail.com",
-    "tested_at": "2026-12-25T08:55:45.446Z"
+    "tested_at": "2026-12-27T11:12:37.824Z"
   },
-  "scanned_at": "2026-12-26T11:01:57.956Z",
+  "scanned_at": "2026-12-27T11:16:14.900Z",
   "ssllabs": {
     "grade": "A+",
-    "endpoints": 1,
+    "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=privateemail.com&hideResults=on",
-    "tested_at": "2026-12-18T10:36:36.128Z"
+    "tested_at": "2026-12-27T11:16:14.900Z"
   },
   "trackers": {
     "error": "HTTP 403",

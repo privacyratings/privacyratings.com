@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=newpipe.net",
     "tested_at": "2026-12-25T08:56:38.034Z"
   },
-  "scanned_at": "2026-12-25T09:47:36.453Z",
+  "scanned_at": "2026-12-27T11:12:34.273Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=newpipe.net&hideResults=on",
-    "tested_at": "2026-12-18T10:44:27.235Z"
+    "tested_at": "2026-12-27T11:12:34.273Z"
   },
   "trackers": {
     "url": "https://newpipe.net",

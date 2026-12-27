@@ -57,9 +57,9 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=tuta.com",
-    "tested_at": "2026-12-25T08:55:52.037Z"
+    "tested_at": "2026-12-27T11:12:43.616Z"
   },
-  "scanned_at": "2026-12-26T11:02:15.123Z",
+  "scanned_at": "2026-12-27T11:12:45.651Z",
   "ssllabs": {
     "error": "No endpoint could be graded",
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=tuta.com&hideResults=on",

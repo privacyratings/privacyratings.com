@@ -1,9 +1,8 @@
 {
-  "scanned_at": "2026-12-26T11:01:47.492Z",
+  "scanned_at": "2026-12-27T11:12:33.886Z",
   "trackers": {
     "url": "https://www.gnu.org/software/gnuzilla/",
     "found": [],
-    "tested_at": "2026-10-01T10:59:35.808Z",
-    "last_error": "The operation was aborted"
+    "tested_at": "2026-12-27T11:12:33.886Z"
   }
 }

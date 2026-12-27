@@ -17,9 +17,9 @@
       "domain": "zohomail.com",
       "dnssec": false,
       "mx": [
-        "smtpin3.zoho.com",
+        "smtpin.zoho.com",
         "smtpin2.zoho.com",
-        "smtpin.zoho.com"
+        "smtpin3.zoho.com"
       ],
       "spf": true,
       "dmarc": "reject",
@@ -35,7 +35,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-25T08:56:36.337Z",
+    "tested_at": "2026-12-27T11:13:27.699Z",
     "imap": {
       "host": "imap.zoho.com",
       "port": 993,
@@ -91,9 +91,9 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mail.zoho.com",
-    "tested_at": "2026-12-25T08:55:54.682Z"
+    "tested_at": "2026-12-27T11:12:44.290Z"
   },
-  "scanned_at": "2026-12-25T09:13:23.093Z",
+  "scanned_at": "2026-12-27T11:13:28.048Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

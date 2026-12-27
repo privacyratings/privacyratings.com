@@ -13,9 +13,9 @@
     "tests_passed": 7,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.improvmx.com",
-    "tested_at": "2026-12-25T08:55:56.956Z"
+    "tested_at": "2026-12-27T11:12:46.862Z"
   },
-  "scanned_at": "2026-12-25T09:16:27.964Z",
+  "scanned_at": "2026-12-27T11:12:47.206Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
