@@ -8,14 +8,14 @@
     }
   },
   "observatory": {
-    "grade": "B",
-    "score": 75,
-    "tests_passed": 10,
+    "grade": "B+",
+    "score": 80,
+    "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=elasticemail.com",
-    "tested_at": "2026-12-25T08:56:09.095Z"
+    "tested_at": "2026-12-28T13:15:25.178Z"
   },
-  "scanned_at": "2026-12-25T09:31:38.386Z",
+  "scanned_at": "2026-12-28T13:15:26.828Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=hub.upcloud.com",
     "tested_at": "2026-12-25T09:04:02.640Z"
   },
-  "scanned_at": "2026-12-27T11:25:02.814Z",
+  "scanned_at": "2026-12-28T13:15:16.068Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

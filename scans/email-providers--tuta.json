@@ -39,7 +39,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-26T11:02:15.123Z",
+    "tested_at": "2026-12-28T13:16:12.112Z",
     "imap": {
       "offered": false
     },
@@ -59,7 +59,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=tuta.com",
     "tested_at": "2026-12-27T11:12:43.616Z"
   },
-  "scanned_at": "2026-12-27T11:12:45.651Z",
+  "scanned_at": "2026-12-28T13:16:12.112Z",
   "ssllabs": {
     "error": "No endpoint could be graded",
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=tuta.com&hideResults=on",

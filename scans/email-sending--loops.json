@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=loops.so",
-    "tested_at": "2026-12-25T08:56:10.130Z"
+    "tested_at": "2026-12-28T13:15:25.894Z"
   },
-  "scanned_at": "2026-12-25T09:33:44.041Z",
+  "scanned_at": "2026-12-28T13:15:26.421Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

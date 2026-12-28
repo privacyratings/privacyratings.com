@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=admin.proofpoint.com",
-    "tested_at": "2026-12-25T08:56:05.624Z"
+    "tested_at": "2026-12-28T13:15:21.376Z"
   },
-  "scanned_at": "2026-12-25T09:24:05.656Z",
+  "scanned_at": "2026-12-28T13:15:22.077Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 3,

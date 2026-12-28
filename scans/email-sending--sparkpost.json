@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=sparkpost.com",
-    "tested_at": "2026-12-25T08:56:16.269Z"
+    "tested_at": "2026-12-28T13:15:31.161Z"
   },
-  "scanned_at": "2026-12-25T09:41:33.197Z",
+  "scanned_at": "2026-12-28T13:15:31.764Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

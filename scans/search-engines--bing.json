@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.bing.com",
-    "tested_at": "2026-12-25T08:56:16.858Z"
+    "tested_at": "2026-12-28T13:15:31.533Z"
   },
-  "scanned_at": "2026-12-25T09:37:16.066Z",
+  "scanned_at": "2026-12-28T13:15:31.822Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 11,

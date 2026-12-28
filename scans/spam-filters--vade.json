@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=cloud.vadesecure.com",
-    "tested_at": "2026-12-25T08:56:07.853Z"
+    "tested_at": "2026-12-28T13:15:24.095Z"
   },
-  "scanned_at": "2026-12-25T09:29:07.298Z",
+  "scanned_at": "2026-12-28T13:15:25.691Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,

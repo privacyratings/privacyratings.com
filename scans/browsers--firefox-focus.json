@@ -3,9 +3,9 @@
     "repo": "mozilla-firefox/firefox",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-25T08:55:40.609Z"
+    "checked_at": "2026-12-28T13:15:15.072Z"
   },
-  "scanned_at": "2026-12-25T08:55:53.457Z",
+  "scanned_at": "2026-12-28T13:15:15.072Z",
   "trackers": {
     "url": "https://www.firefox.com/en-US/mobile/focus/",
     "found": [

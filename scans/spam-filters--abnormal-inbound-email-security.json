@@ -13,9 +13,9 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=portal.abnormalsecurity.com",
-    "tested_at": "2026-12-25T08:55:58.038Z"
+    "tested_at": "2026-12-28T13:15:14.481Z"
   },
-  "scanned_at": "2026-12-25T09:20:34.364Z",
+  "scanned_at": "2026-12-28T13:15:15.229Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

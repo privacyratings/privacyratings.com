@@ -1,9 +1,8 @@
 {
-  "scanned_at": "2026-12-25T08:56:53.238Z",
+  "scanned_at": "2026-12-28T13:15:16.036Z",
   "trackers": {
     "url": "https://www.gnu.org/software/coreutils/manual/html_node/shred-invocation.html",
     "found": [],
-    "tested_at": "2026-10-01T10:59:36.206Z",
-    "last_error": "The operation was aborted"
+    "tested_at": "2026-12-28T13:15:16.036Z"
   }
 }

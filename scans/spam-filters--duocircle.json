@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=portal.duocircle.com",
-    "tested_at": "2026-12-25T08:55:59.120Z"
+    "tested_at": "2026-12-28T13:15:15.272Z"
   },
-  "scanned_at": "2026-12-25T09:21:21.246Z",
+  "scanned_at": "2026-12-28T13:15:24.588Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

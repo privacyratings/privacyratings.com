@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=customerportal.darktrace.com",
-    "tested_at": "2026-12-25T08:55:58.931Z"
+    "tested_at": "2026-12-28T13:15:14.439Z"
   },
-  "scanned_at": "2026-12-25T09:21:04.356Z",
+  "scanned_at": "2026-12-28T13:15:17.740Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

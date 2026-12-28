@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=build.fillout.com",
     "tested_at": "2026-12-26T11:01:31.722Z"
   },
-  "scanned_at": "2026-12-27T11:26:57.507Z",
+  "scanned_at": "2026-12-28T13:31:49.263Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 6,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=build.fillout.com&hideResults=on",
-    "tested_at": "2026-12-16T00:44:10.064Z"
+    "tested_at": "2026-12-28T13:31:49.263Z"
   },
   "trackers": {
     "url": "https://www.fillout.com",

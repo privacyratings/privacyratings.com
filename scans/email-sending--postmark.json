@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=postmarkapp.com",
-    "tested_at": "2026-12-25T08:56:14.069Z"
+    "tested_at": "2026-12-28T13:15:29.296Z"
   },
-  "scanned_at": "2026-12-25T09:37:21.377Z",
+  "scanned_at": "2026-12-28T13:15:29.921Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 2,

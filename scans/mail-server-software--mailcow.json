@@ -3,9 +3,9 @@
     "repo": "mailcow/mailcow-dockerized",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-25T08:55:39.790Z"
+    "checked_at": "2026-12-28T13:15:14.146Z"
   },
-  "scanned_at": "2026-12-25T08:55:51.487Z",
+  "scanned_at": "2026-12-28T13:15:14.146Z",
   "trackers": {
     "url": "https://mailcow.email",
     "found": [],

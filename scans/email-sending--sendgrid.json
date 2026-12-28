@@ -13,9 +13,9 @@
     "tests_passed": 7,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=sendgrid.com",
-    "tested_at": "2026-12-25T08:56:15.044Z"
+    "tested_at": "2026-12-28T13:15:30.155Z"
   },
-  "scanned_at": "2026-12-25T09:35:40.603Z",
+  "scanned_at": "2026-12-28T13:15:31.031Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 8,

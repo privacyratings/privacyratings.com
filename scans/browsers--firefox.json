@@ -3,9 +3,9 @@
     "repo": "mozilla-firefox/firefox",
     "license": null,
     "archived": false,
-    "checked_at": "2026-12-25T08:55:40.794Z"
+    "checked_at": "2026-12-28T13:15:15.102Z"
   },
-  "scanned_at": "2026-12-25T08:55:53.216Z",
+  "scanned_at": "2026-12-28T13:15:15.102Z",
   "trackers": {
     "url": "https://www.firefox.com/en-US/",
     "found": [

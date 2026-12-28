@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mandrillapp.com",
-    "tested_at": "2026-12-25T08:56:10.199Z"
+    "tested_at": "2026-12-28T13:15:26.309Z"
   },
-  "scanned_at": "2026-12-25T09:29:30.276Z",
+  "scanned_at": "2026-12-28T13:15:26.659Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

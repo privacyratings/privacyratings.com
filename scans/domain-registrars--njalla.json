@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=njal.la",
     "tested_at": "2026-12-25T09:03:53.786Z"
   },
-  "scanned_at": "2026-12-25T10:58:18.789Z",
+  "scanned_at": "2026-12-28T13:24:13.080Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=njal.la&hideResults=on",
-    "tested_at": "2026-12-21T12:03:32.515Z"
+    "tested_at": "2026-12-28T13:24:13.080Z"
   },
   "trackers": {
     "url": "https://njal.la/domains/",

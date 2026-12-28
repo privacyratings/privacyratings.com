@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mailtrap.io",
-    "tested_at": "2026-12-25T08:56:11.629Z"
+    "tested_at": "2026-12-28T13:15:27.775Z"
   },
-  "scanned_at": "2026-12-25T09:31:39.084Z",
+  "scanned_at": "2026-12-28T13:15:30.493Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
