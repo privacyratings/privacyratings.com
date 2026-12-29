@@ -8,14 +8,14 @@
     }
   },
   "observatory": {
-    "grade": "A+",
-    "score": 120,
-    "tests_passed": 12,
+    "grade": "B+",
+    "score": 80,
+    "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=prieco.net",
-    "tested_at": "2026-12-25T08:56:21.646Z"
+    "tested_at": "2026-12-29T12:39:44.653Z"
   },
-  "scanned_at": "2026-12-28T13:15:15.298Z",
+  "scanned_at": "2026-12-29T12:39:44.927Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,

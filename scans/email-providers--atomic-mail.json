@@ -33,7 +33,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-28T13:15:17.808Z",
+    "tested_at": "2026-12-29T12:39:45.837Z",
     "imap": {
       "offered": false
     },
@@ -53,7 +53,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=atomicmail.io",
     "tested_at": "2026-12-26T11:01:19.582Z"
   },
-  "scanned_at": "2026-12-28T13:15:17.808Z",
+  "scanned_at": "2026-12-29T12:39:45.837Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 4,
@@ -64,12 +64,6 @@
     "url": "https://atomicmail.io",
     "found": [
       {
-        "name": "Cloudflare Web Analytics",
-        "host": "static.cloudflareinsights.com",
-        "soft": true,
-        "analytics": true
-      },
-      {
         "name": "Google Tag Manager",
         "host": "www.googletagmanager.com"
       },
@@ -78,7 +72,6 @@
         "host": "inline code"
       }
     ],
-    "tested_at": "2026-11-03T01:38:56.381Z",
-    "last_error": "HTTP 403"
+    "tested_at": "2026-12-29T12:39:43.336Z"
   }
 }

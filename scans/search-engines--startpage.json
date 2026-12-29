@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.startpage.com",
-    "tested_at": "2026-12-25T08:56:25.668Z"
+    "tested_at": "2026-12-29T12:39:45.307Z"
   },
-  "scanned_at": "2026-12-25T09:41:33.416Z",
+  "scanned_at": "2026-12-29T12:39:45.552Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

@@ -89,12 +89,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.startmail.com",
     "tested_at": "2026-12-27T11:12:41.492Z"
   },
-  "scanned_at": "2026-12-28T13:16:10.727Z",
+  "scanned_at": "2026-12-29T12:41:14.512Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.startmail.com&hideResults=on",
-    "tested_at": "2026-12-24T11:35:31.718Z"
+    "tested_at": "2026-12-29T12:41:14.512Z"
   },
   "trackers": {
     "url": "https://www.startmail.com",

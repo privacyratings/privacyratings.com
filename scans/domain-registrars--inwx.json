@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.inwx.com",
     "tested_at": "2026-12-25T09:03:51.244Z"
   },
-  "scanned_at": "2026-12-28T13:26:22.681Z",
+  "scanned_at": "2026-12-29T12:53:11.959Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.inwx.com&hideResults=on",
-    "tested_at": "2026-12-21T12:07:16.931Z"
+    "tested_at": "2026-12-29T12:53:11.959Z"
   },
   "trackers": {
     "url": "https://www.inwx.com/en",

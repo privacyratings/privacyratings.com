@@ -3,9 +3,9 @@
     "repo": "dessant/web-archives",
     "license": "GPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-25T08:55:43.381Z"
+    "checked_at": "2026-12-29T12:39:44.393Z"
   },
-  "scanned_at": "2026-12-25T08:56:00.337Z",
+  "scanned_at": "2026-12-29T12:39:44.393Z",
   "trackers": {
     "url": "https://github.com/dessant/web-archives",
     "skipped": "The website is a code host or app store page, not a site run by the project.",

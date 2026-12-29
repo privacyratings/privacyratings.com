@@ -3,9 +3,9 @@
     "repo": "mozilla/multi-account-containers",
     "license": "MPL-2.0",
     "archived": false,
-    "checked_at": "2026-12-25T08:55:42.597Z"
+    "checked_at": "2026-12-29T12:39:43.592Z"
   },
-  "scanned_at": "2026-12-25T08:55:58.908Z",
+  "scanned_at": "2026-12-29T12:39:43.592Z",
   "trackers": {
     "url": "https://support.mozilla.org/en-US/kb/containers",
     "found": [],

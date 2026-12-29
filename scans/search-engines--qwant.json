@@ -13,14 +13,14 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.qwant.com",
-    "tested_at": "2026-12-25T08:56:23.361Z"
+    "tested_at": "2026-12-29T12:39:45.229Z"
   },
-  "scanned_at": "2026-12-25T09:44:27.793Z",
+  "scanned_at": "2026-12-29T12:47:09.219Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.qwant.com&hideResults=on",
-    "tested_at": "2026-12-24T11:43:24.169Z"
+    "tested_at": "2026-12-29T12:47:09.219Z"
   },
   "trackers": {
     "url": "https://www.qwant.com",

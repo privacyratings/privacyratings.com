@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=login.mimecast.com",
     "tested_at": "2026-12-28T13:15:19.787Z"
   },
-  "scanned_at": "2026-12-28T13:15:30.050Z",
+  "scanned_at": "2026-12-29T12:55:33.737Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 12,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=login.mimecast.com&hideResults=on",
-    "tested_at": "2026-12-24T11:35:31.807Z"
+    "tested_at": "2026-12-29T12:55:33.737Z"
   },
   "trackers": {
     "url": "https://www.mimecast.com/products/email-and-collaboration-security/",

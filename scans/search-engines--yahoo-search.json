@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=search.yahoo.com",
-    "tested_at": "2026-12-25T08:56:30.772Z"
+    "tested_at": "2026-12-29T12:39:48.391Z"
   },
-  "scanned_at": "2026-12-25T09:45:37.217Z",
+  "scanned_at": "2026-12-29T12:48:53.183Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 6,

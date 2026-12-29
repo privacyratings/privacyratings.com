@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=tidycal.com",
     "tested_at": "2026-12-25T09:04:09.665Z"
   },
-  "scanned_at": "2026-12-25T11:21:41.271Z",
+  "scanned_at": "2026-12-29T12:52:28.039Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=tidycal.com&hideResults=on",
-    "tested_at": "2026-12-22T12:01:59.623Z"
+    "tested_at": "2026-12-29T12:52:28.039Z"
   },
   "trackers": {
     "url": "https://tidycal.com",

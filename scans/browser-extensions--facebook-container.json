@@ -3,9 +3,9 @@
     "repo": "mozilla/contain-facebook",
     "license": "MPL-2.0",
     "archived": false,
-    "checked_at": "2026-12-25T08:55:42.552Z"
+    "checked_at": "2026-12-29T12:39:43.490Z"
   },
-  "scanned_at": "2026-12-25T08:55:58.832Z",
+  "scanned_at": "2026-12-29T12:39:43.490Z",
   "trackers": {
     "url": "https://addons.mozilla.org/en-US/firefox/addon/facebook-container/",
     "skipped": "The website is a code host or app store page, not a site run by the project.",

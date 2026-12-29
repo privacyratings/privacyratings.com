@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=metager.org",
-    "tested_at": "2026-12-25T08:56:18.322Z"
+    "tested_at": "2026-12-29T12:39:42.815Z"
   },
-  "scanned_at": "2026-12-25T09:41:26.310Z",
+  "scanned_at": "2026-12-29T12:39:44.342Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

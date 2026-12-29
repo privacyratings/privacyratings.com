@@ -19,9 +19,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=newpipe.net",
-    "tested_at": "2026-12-25T08:56:38.034Z"
+    "tested_at": "2026-12-29T12:39:52.070Z"
   },
-  "scanned_at": "2026-12-27T11:12:34.273Z",
+  "scanned_at": "2026-12-29T12:39:53.488Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.trustifi.com",
     "tested_at": "2026-12-28T13:15:23.262Z"
   },
-  "scanned_at": "2026-12-28T13:15:24.107Z",
+  "scanned_at": "2026-12-29T12:51:42.713Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 6,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=app.trustifi.com&hideResults=on",
-    "tested_at": "2026-12-23T11:44:56.904Z"
+    "tested_at": "2026-12-29T12:51:42.713Z"
   },
   "trackers": {
     "url": "https://trustifi.com",

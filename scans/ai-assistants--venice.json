@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=venice.ai",
     "tested_at": "2026-12-25T09:10:22.648Z"
   },
-  "scanned_at": "2026-12-25T11:46:37.263Z",
+  "scanned_at": "2026-12-29T12:58:03.710Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=venice.ai&hideResults=on",
-    "tested_at": "2026-12-22T12:01:30.488Z"
+    "tested_at": "2026-12-29T12:58:03.709Z"
   },
   "trackers": {
     "url": "https://venice.ai",

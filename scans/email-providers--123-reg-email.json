@@ -33,7 +33,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-28T13:15:16.616Z",
+    "tested_at": "2026-12-29T12:39:45.035Z",
     "imap": {
       "host": "imap.secureserver.net",
       "port": 993,
@@ -88,12 +88,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.123-reg.co.uk",
     "tested_at": "2026-12-26T11:01:18.068Z"
   },
-  "scanned_at": "2026-12-28T13:15:17.588Z",
+  "scanned_at": "2026-12-29T12:43:22.472Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.123-reg.co.uk&hideResults=on",
-    "tested_at": "2026-12-25T08:59:12.943Z"
+    "tested_at": "2026-12-29T12:43:22.472Z"
   },
   "trackers": {
     "url": "https://www.123-reg.co.uk/email-hosting/",
