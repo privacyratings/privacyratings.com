@@ -13,9 +13,9 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=hyperproof.app",
-    "tested_at": "2026-12-25T08:57:12.763Z"
+    "tested_at": "2026-12-30T11:57:05.238Z"
   },
-  "scanned_at": "2026-12-25T10:11:08.530Z",
+  "scanned_at": "2026-12-30T11:57:05.576Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

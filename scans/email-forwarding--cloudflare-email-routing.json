@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=dash.cloudflare.com",
     "tested_at": "2026-12-27T11:12:45.727Z"
   },
-  "scanned_at": "2026-12-27T11:12:45.903Z",
+  "scanned_at": "2026-12-30T12:04:22.730Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=dash.cloudflare.com&hideResults=on",
-    "tested_at": "2026-12-25T09:13:24.733Z"
+    "tested_at": "2026-12-30T12:04:22.730Z"
   },
   "trackers": {
     "url": "https://www.cloudflare.com/products/email-routing/",

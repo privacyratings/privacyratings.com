@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.nccgroup.com",
-    "tested_at": "2026-12-25T08:57:07.431Z"
+    "tested_at": "2026-12-30T11:56:56.579Z"
   },
-  "scanned_at": "2026-12-25T10:07:19.912Z",
+  "scanned_at": "2026-12-30T11:56:58.583Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

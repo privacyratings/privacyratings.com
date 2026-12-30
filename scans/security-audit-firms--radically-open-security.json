@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.radicallyopensecurity.com",
-    "tested_at": "2026-12-25T08:57:08.365Z"
+    "tested_at": "2026-12-30T11:56:58.810Z"
   },
-  "scanned_at": "2026-12-25T10:08:53.331Z",
+  "scanned_at": "2026-12-30T11:57:01.104Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

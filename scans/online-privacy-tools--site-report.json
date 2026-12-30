@@ -13,9 +13,9 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=sitereport.netcraft.com",
-    "tested_at": "2026-12-25T08:57:02.042Z"
+    "tested_at": "2026-12-30T11:56:49.336Z"
   },
-  "scanned_at": "2026-12-25T10:00:28.343Z",
+  "scanned_at": "2026-12-30T11:56:50.621Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

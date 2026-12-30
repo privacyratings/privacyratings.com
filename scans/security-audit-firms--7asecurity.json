@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=7asecurity.com",
-    "tested_at": "2026-12-25T08:57:03.411Z"
+    "tested_at": "2026-12-30T11:56:50.745Z"
   },
-  "scanned_at": "2026-12-25T10:03:33.539Z",
+  "scanned_at": "2026-12-30T11:56:52.186Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

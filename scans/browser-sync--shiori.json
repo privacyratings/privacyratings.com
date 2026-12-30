@@ -3,9 +3,9 @@
     "repo": "go-shiori/shiori",
     "license": "MIT",
     "archived": false,
-    "checked_at": "2026-12-25T08:55:44.429Z"
+    "checked_at": "2026-12-30T11:56:39.796Z"
   },
-  "scanned_at": "2026-12-25T08:56:03.058Z",
+  "scanned_at": "2026-12-30T11:56:39.796Z",
   "trackers": {
     "url": "https://github.com/go-shiori/shiori",
     "skipped": "The website is a code host or app store page, not a site run by the project.",

@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=partyvpn.com",
     "tested_at": "2026-12-26T11:01:28.709Z"
   },
-  "scanned_at": "2026-12-29T12:48:44.831Z",
+  "scanned_at": "2026-12-30T12:09:00.937Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=trailofbits.com",
-    "tested_at": "2026-12-25T08:57:10.685Z"
+    "tested_at": "2026-12-30T11:57:02.271Z"
   },
-  "scanned_at": "2026-12-25T10:18:00.538Z",
+  "scanned_at": "2026-12-30T11:57:08.006Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 6,

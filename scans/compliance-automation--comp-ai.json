@@ -19,9 +19,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.trycomp.ai",
-    "tested_at": "2026-12-25T08:57:11.566Z"
+    "tested_at": "2026-12-30T11:57:04.239Z"
   },
-  "scanned_at": "2026-12-25T10:11:07.535Z",
+  "scanned_at": "2026-12-30T11:57:05.127Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

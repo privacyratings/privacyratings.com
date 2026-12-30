@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.virustotal.com",
-    "tested_at": "2026-12-25T08:57:02.620Z"
+    "tested_at": "2026-12-30T11:56:50.448Z"
   },
-  "scanned_at": "2026-12-25T10:02:11.678Z",
+  "scanned_at": "2026-12-30T11:56:50.650Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 1,

@@ -39,7 +39,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-28T13:16:07.556Z",
+    "tested_at": "2026-12-30T11:57:23.310Z",
     "imap": {
       "host": "mail.runbox.com",
       "port": 993,
@@ -93,7 +93,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=runbox.com",
     "tested_at": "2026-12-27T11:12:40.761Z"
   },
-  "scanned_at": "2026-12-28T13:16:11.248Z",
+  "scanned_at": "2026-12-30T12:04:21.921Z",
   "ssllabs": {
     "error": "No endpoint could be graded",
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=runbox.com&hideResults=on",

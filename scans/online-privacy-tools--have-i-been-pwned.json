@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=haveibeenpwned.com",
-    "tested_at": "2026-12-25T08:56:58.935Z"
+    "tested_at": "2026-12-30T11:56:44.912Z"
   },
-  "scanned_at": "2026-12-29T12:39:44.330Z",
+  "scanned_at": "2026-12-30T11:56:45.134Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

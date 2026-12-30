@@ -33,7 +33,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-29T12:39:44.324Z",
+    "tested_at": "2026-12-30T11:56:41.281Z",
     "imap": {
       "host": "imap.aol.com",
       "port": 993,
@@ -99,12 +99,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mail.aol.com",
     "tested_at": "2026-12-26T11:01:18.177Z"
   },
-  "scanned_at": "2026-12-29T12:39:45.693Z",
+  "scanned_at": "2026-12-30T11:56:42.483Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=mail.aol.com&hideResults=on",
-    "tested_at": "2026-12-25T09:00:45.680Z"
+    "tested_at": "2026-12-30T11:56:41.499Z"
   },
   "trackers": {
     "url": "https://mail.aol.com",

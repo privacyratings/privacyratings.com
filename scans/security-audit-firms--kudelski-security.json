@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=kudelskisecurity.com",
-    "tested_at": "2026-12-25T08:57:06.705Z"
+    "tested_at": "2026-12-30T11:56:55.869Z"
   },
-  "scanned_at": "2026-12-27T11:17:56.525Z",
+  "scanned_at": "2026-12-30T11:56:56.378Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

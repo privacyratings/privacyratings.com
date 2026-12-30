@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=sec-consult.com",
-    "tested_at": "2026-12-25T08:57:10.471Z"
+    "tested_at": "2026-12-30T11:56:59.937Z"
   },
-  "scanned_at": "2026-12-27T11:16:40.556Z",
+  "scanned_at": "2026-12-30T11:57:02.089Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

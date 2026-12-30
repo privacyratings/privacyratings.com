@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=vonage.com",
     "tested_at": "2026-12-25T08:57:32.194Z"
   },
-  "scanned_at": "2026-12-29T12:39:44.077Z",
+  "scanned_at": "2026-12-30T11:56:40.880Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,

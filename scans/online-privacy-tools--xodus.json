@@ -19,9 +19,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=reports.exodus-privacy.eu.org",
-    "tested_at": "2026-12-25T08:57:02.847Z"
+    "tested_at": "2026-12-30T11:56:51.046Z"
   },
-  "scanned_at": "2026-12-26T11:05:55.866Z",
+  "scanned_at": "2026-12-30T11:56:52.863Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

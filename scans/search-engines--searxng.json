@@ -3,9 +3,9 @@
     "repo": "searxng/searxng",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-25T08:55:43.900Z"
+    "checked_at": "2026-12-30T11:56:39.308Z"
   },
-  "scanned_at": "2026-12-25T08:56:01.529Z",
+  "scanned_at": "2026-12-30T11:56:39.308Z",
   "trackers": {
     "url": "https://docs.searxng.org",
     "found": [],

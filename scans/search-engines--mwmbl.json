@@ -4,7 +4,7 @@
     "repo": "mwmbl/mwmbl",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-25T08:55:43.723Z"
+    "checked_at": "2026-12-30T11:56:39.092Z"
   },
   "internetnl": {
     "web": {
@@ -21,7 +21,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mwmbl.org",
     "tested_at": "2026-12-29T12:39:43.586Z"
   },
-  "scanned_at": "2026-12-29T12:39:44.925Z",
+  "scanned_at": "2026-12-30T11:56:39.092Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

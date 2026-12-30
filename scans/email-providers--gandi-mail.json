@@ -17,8 +17,8 @@
       "domain": "gandi.net",
       "dnssec": false,
       "mx": [
-        "mail12.gandi.net",
-        "mail8.gandi.net"
+        "mail8.gandi.net",
+        "mail12.gandi.net"
       ],
       "spf": true,
       "dmarc": "none",
@@ -34,7 +34,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-29T12:39:51.114Z",
+    "tested_at": "2026-12-30T11:56:46.350Z",
     "imap": {
       "host": "mail.gandi.net",
       "port": 993,
@@ -91,12 +91,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=webmail.gandi.net",
     "tested_at": "2026-12-26T11:01:21.409Z"
   },
-  "scanned_at": "2026-12-29T12:39:53.080Z",
+  "scanned_at": "2026-12-30T12:02:52.044Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=webmail.gandi.net&hideResults=on",
-    "tested_at": "2026-12-25T09:00:28.698Z"
+    "tested_at": "2026-12-30T12:02:52.044Z"
   },
   "trackers": {
     "url": "https://www.gandi.net/en/domain/email",
