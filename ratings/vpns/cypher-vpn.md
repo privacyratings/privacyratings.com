@@ -2,6 +2,7 @@
 name: Cypher VPN
 description: No-account VPN paid for only in cryptocurrency, including Monero. A random key replaces the login, and connections use VLESS/Reality or AmneziaWG for networks that block plain WireGuard.
 website: https://cyphervpn.net
+jurisdiction: PA
 domain: cyphervpn.net
 criteria:
   open_source:
