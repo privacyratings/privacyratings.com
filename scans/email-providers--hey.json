@@ -3,13 +3,13 @@
   "internetnl": {
     "web": {
       "score": 64,
-      "report": "https://batch.internet.nl/site/app.hey.com/23851122/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/app.hey.com/24002769/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     },
     "mail": {
       "score": 62,
-      "report": "https://batch.internet.nl/mail/hey.com/23653926/",
-      "tested_at": "2026-12-24T12:18:44.800Z"
+      "report": "https://batch.internet.nl/mail/hey.com/23717515/",
+      "tested_at": "2026-12-31T13:13:20.702Z"
     }
   },
   "mail": {
@@ -33,7 +33,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-30T11:56:49.417Z",
+    "tested_at": "2026-12-31T12:24:39.050Z",
     "imap": {
       "offered": false
     },
@@ -53,12 +53,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.hey.com",
     "tested_at": "2026-12-26T11:01:22.739Z"
   },
-  "scanned_at": "2026-12-30T11:59:43.997Z",
+  "scanned_at": "2026-12-31T12:27:46.598Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=app.hey.com&hideResults=on",
-    "tested_at": "2026-12-25T09:01:41.386Z"
+    "tested_at": "2026-12-31T12:27:46.598Z"
   },
   "trackers": {
     "url": "https://www.hey.com",

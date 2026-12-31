@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 93,
-      "report": "https://batch.internet.nl/site/easyoptouts.com/23850628/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/easyoptouts.com/24003010/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=easyoptouts.com",
-    "tested_at": "2026-12-25T08:57:15.579Z"
+    "tested_at": "2026-12-31T12:24:36.496Z"
   },
-  "scanned_at": "2026-12-25T10:28:29.885Z",
+  "scanned_at": "2026-12-31T12:24:36.879Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 8,

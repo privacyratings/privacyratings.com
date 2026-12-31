@@ -2,14 +2,14 @@
   "domain": "mail.ru",
   "internetnl": {
     "mail": {
-      "score": 67,
-      "report": "https://batch.internet.nl/mail/mail.ru/23653931/",
-      "tested_at": "2026-12-24T12:18:44.800Z"
+      "score": 66,
+      "report": "https://batch.internet.nl/mail/mail.ru/23717505/",
+      "tested_at": "2026-12-31T13:13:20.702Z"
     },
     "web": {
-      "score": 70,
-      "report": "https://batch.internet.nl/site/mail.ru/23850710/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "score": 65,
+      "report": "https://batch.internet.nl/site/mail.ru/24002234/",
+      "tested_at": "2026-12-31T13:13:20.284Z"
     }
   },
   "mail": {
@@ -32,7 +32,7 @@
         },
         "submission": {
           "host": "smtp.mail.ru",
-          "port": 25
+          "port": 2525
         },
         "imaps": {
           "host": "imap.mail.ru",
@@ -48,7 +48,7 @@
         }
       }
     },
-    "tested_at": "2026-12-30T11:57:06.605Z",
+    "tested_at": "2026-12-31T12:24:51.799Z",
     "imap": {
       "host": "imap.mail.ru",
       "port": 993,
@@ -103,12 +103,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mail.ru",
     "tested_at": "2026-12-27T11:12:34.957Z"
   },
-  "scanned_at": "2026-12-30T11:57:09.777Z",
+  "scanned_at": "2026-12-31T12:43:13.447Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 6,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=mail.ru&hideResults=on",
-    "tested_at": "2026-12-25T09:21:51.526Z"
+    "tested_at": "2026-12-31T12:43:13.447Z"
   },
   "trackers": {
     "url": "https://account.mail.ru/login?autologin_exp=v22&autologin_project=home&errorCode=11300&errorText=invalid+user&page=https%3A%2F%2Fmail.ru%2F%3Fautologin%3D1798188938&state=690a525d33b9404ca43c37e6c7a292fc",

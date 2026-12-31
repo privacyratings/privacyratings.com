@@ -3,13 +3,13 @@
   "internetnl": {
     "mail": {
       "score": 59,
-      "report": "https://batch.internet.nl/mail/mailo.com/23653908/",
-      "tested_at": "2026-12-24T12:18:44.800Z"
+      "report": "https://batch.internet.nl/mail/mailo.com/23717501/",
+      "tested_at": "2026-12-31T13:13:20.702Z"
     },
     "web": {
       "score": 51,
-      "report": "https://batch.internet.nl/site/www.mailo.com/23850646/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/www.mailo.com/24002997/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
   "mail": {
@@ -33,7 +33,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-30T11:57:09.744Z",
+    "tested_at": "2026-12-31T12:24:54.681Z",
     "imap": {
       "host": "mail.mailo.com",
       "port": 993,
@@ -91,7 +91,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.mailo.com",
     "tested_at": "2026-12-27T11:12:38.450Z"
   },
-  "scanned_at": "2026-12-30T12:02:17.554Z",
+  "scanned_at": "2026-12-31T12:24:57.202Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

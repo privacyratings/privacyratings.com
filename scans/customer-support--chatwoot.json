@@ -9,8 +9,8 @@
   "internetnl": {
     "web": {
       "score": 62,
-      "report": "https://batch.internet.nl/site/app.chatwoot.com/23850689/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/app.chatwoot.com/24002991/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
   "observatory": {
@@ -19,9 +19,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.chatwoot.com",
-    "tested_at": "2026-12-25T08:57:23.175Z"
+    "tested_at": "2026-12-31T12:24:48.101Z"
   },
-  "scanned_at": "2026-12-25T10:23:31.477Z",
+  "scanned_at": "2026-12-31T12:24:48.973Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

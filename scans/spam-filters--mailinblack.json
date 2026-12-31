@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 64,
-      "report": "https://batch.internet.nl/site/app.mailinblack.com/23850832/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/app.mailinblack.com/24002672/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.mailinblack.com",
     "tested_at": "2026-12-28T13:15:17.840Z"
   },
-  "scanned_at": "2026-12-28T13:15:19.224Z",
+  "scanned_at": "2026-12-31T12:32:39.069Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=app.mailinblack.com&hideResults=on",
-    "tested_at": "2026-12-25T09:23:35.157Z"
+    "tested_at": "2026-12-31T12:32:39.069Z"
   },
   "trackers": {
     "url": "https://www.mailinblack.com",

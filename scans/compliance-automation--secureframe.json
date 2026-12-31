@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 76,
-      "report": "https://batch.internet.nl/site/app.secureframe.com/23850586/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/app.secureframe.com/24002583/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.secureframe.com",
-    "tested_at": "2026-12-25T08:57:13.259Z"
+    "tested_at": "2026-12-31T12:24:30.644Z"
   },
-  "scanned_at": "2026-12-25T10:16:00.684Z",
+  "scanned_at": "2026-12-31T12:24:31.592Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

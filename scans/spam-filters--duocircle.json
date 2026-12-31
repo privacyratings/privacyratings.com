@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 62,
-      "report": "https://batch.internet.nl/site/portal.duocircle.com/23850479/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/portal.duocircle.com/24002854/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=portal.duocircle.com",
     "tested_at": "2026-12-28T13:15:15.272Z"
   },
-  "scanned_at": "2026-12-28T13:15:24.588Z",
+  "scanned_at": "2026-12-31T12:30:18.092Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=portal.duocircle.com&hideResults=on",
-    "tested_at": "2026-12-25T09:21:21.245Z"
+    "tested_at": "2026-12-31T12:30:18.092Z"
   },
   "trackers": {
     "url": "https://www.duocircle.com",

@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 66,
-      "report": "https://batch.internet.nl/site/www.helpscout.com/23850684/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/www.helpscout.com/24002655/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.helpscout.com",
-    "tested_at": "2026-12-25T08:57:23.357Z"
+    "tested_at": "2026-12-31T12:24:49.084Z"
   },
-  "scanned_at": "2026-12-25T10:23:46.489Z",
+  "scanned_at": "2026-12-31T12:24:49.443Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

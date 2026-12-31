@@ -3,13 +3,13 @@
   "internetnl": {
     "web": {
       "score": 100,
-      "report": "https://batch.internet.nl/site/www.startmail.com/23851135/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/www.startmail.com/24002574/",
+      "tested_at": "2026-12-31T13:13:20.284Z"
     },
     "mail": {
       "score": 92,
-      "report": "https://batch.internet.nl/mail/startmail.com/23653955/",
-      "tested_at": "2026-12-24T12:18:44.800Z"
+      "report": "https://batch.internet.nl/mail/startmail.com/23717478/",
+      "tested_at": "2026-12-31T13:13:20.702Z"
     }
   },
   "mail": {

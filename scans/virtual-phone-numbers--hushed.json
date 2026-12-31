@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 47,
-      "report": "https://batch.internet.nl/site/hushed.com/23850414/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/hushed.com/24003077/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=hushed.com",
-    "tested_at": "2026-12-25T08:57:24.564Z"
+    "tested_at": "2026-12-31T12:24:51.763Z"
   },
-  "scanned_at": "2026-12-25T10:29:37.524Z",
+  "scanned_at": "2026-12-31T12:24:54.910Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

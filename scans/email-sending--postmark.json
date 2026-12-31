@@ -2,9 +2,9 @@
   "domain": "postmarkapp.com",
   "internetnl": {
     "web": {
-      "score": 63,
-      "report": "https://batch.internet.nl/site/postmarkapp.com/23850881/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "score": 61,
+      "report": "https://batch.internet.nl/site/postmarkapp.com/24002870/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=postmarkapp.com",
     "tested_at": "2026-12-28T13:15:29.296Z"
   },
-  "scanned_at": "2026-12-28T13:15:29.921Z",
+  "scanned_at": "2026-12-31T12:37:46.959Z",
   "ssllabs": {
-    "grade": "B",
+    "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=postmarkapp.com&hideResults=on",
-    "tested_at": "2026-12-25T09:37:21.377Z"
+    "tested_at": "2026-12-31T12:37:46.958Z"
   },
   "trackers": {
     "url": "https://postmarkapp.com",

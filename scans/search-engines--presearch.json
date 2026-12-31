@@ -3,11 +3,11 @@
   "internetnl": {
     "web": {
       "score": 73,
-      "report": "https://batch.internet.nl/site/presearch.com/23850754/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/presearch.com/24002461/",
+      "tested_at": "2026-12-31T13:13:20.284Z"
     }
   },
-  "scanned_at": "2026-12-30T11:57:10.191Z",
+  "scanned_at": "2026-12-31T12:24:59.220Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,

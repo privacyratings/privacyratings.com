@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 75,
-      "report": "https://batch.internet.nl/site/www.kanary.com/23851199/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/www.kanary.com/24003094/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.kanary.com",
-    "tested_at": "2026-12-25T08:57:16.703Z"
+    "tested_at": "2026-12-31T12:24:37.877Z"
   },
-  "scanned_at": "2026-12-25T10:21:27.133Z",
+  "scanned_at": "2026-12-31T12:24:38.402Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,

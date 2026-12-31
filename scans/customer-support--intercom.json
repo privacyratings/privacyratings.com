@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 75,
-      "report": "https://batch.internet.nl/site/www.intercom.com/23850996/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/www.intercom.com/24002532/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.intercom.com",
-    "tested_at": "2026-12-25T08:57:23.381Z"
+    "tested_at": "2026-12-31T12:24:49.339Z"
   },
-  "scanned_at": "2026-12-26T11:08:56.570Z",
+  "scanned_at": "2026-12-31T12:24:51.246Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

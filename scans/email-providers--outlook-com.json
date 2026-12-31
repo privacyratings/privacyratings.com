@@ -2,14 +2,14 @@
   "domain": "outlook.live.com",
   "internetnl": {
     "web": {
-      "score": 96,
-      "report": "https://batch.internet.nl/site/outlook.live.com/23851141/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "score": 76,
+      "report": "https://batch.internet.nl/site/outlook.live.com/24003035/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     },
     "mail": {
       "score": 66,
-      "report": "https://batch.internet.nl/mail/outlook.com/23653935/",
-      "tested_at": "2026-12-24T12:18:44.800Z"
+      "report": "https://batch.internet.nl/mail/outlook.com/23717529/",
+      "tested_at": "2026-12-31T13:13:20.702Z"
     }
   },
   "mail": {
@@ -33,7 +33,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-30T11:57:12.008Z",
+    "tested_at": "2026-12-31T12:24:56.938Z",
     "imap": {
       "host": "outlook.office365.com",
       "port": 993,
@@ -91,7 +91,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=outlook.live.com",
     "tested_at": "2026-12-27T11:12:38.057Z"
   },
-  "scanned_at": "2026-12-30T11:59:50.052Z",
+  "scanned_at": "2026-12-31T12:25:12.122Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 8,

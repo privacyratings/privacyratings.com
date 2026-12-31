@@ -9,16 +9,16 @@
   "internetnl": {
     "web": {
       "score": 95,
-      "report": "https://batch.internet.nl/site/search.brave.com/23850875/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/search.brave.com/24002845/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
-  "scanned_at": "2026-12-30T11:57:09.674Z",
+  "scanned_at": "2026-12-31T12:39:18.478Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 12,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=search.brave.com&hideResults=on",
-    "tested_at": "2026-12-25T09:37:17.371Z"
+    "tested_at": "2026-12-31T12:39:18.478Z"
   },
   "trackers": {
     "url": "https://search.brave.com",

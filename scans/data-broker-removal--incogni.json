@@ -3,19 +3,19 @@
   "internetnl": {
     "web": {
       "score": 73,
-      "report": "https://batch.internet.nl/site/incogni.com/23850496/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/incogni.com/24001984/",
+      "tested_at": "2026-12-31T13:13:20.284Z"
     }
   },
   "observatory": {
-    "grade": "F",
-    "score": 10,
-    "tests_passed": 7,
+    "grade": "D",
+    "score": 30,
+    "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=incogni.com",
-    "tested_at": "2026-12-25T08:57:16.084Z"
+    "tested_at": "2026-12-31T12:24:36.986Z"
   },
-  "scanned_at": "2026-12-25T10:21:50.249Z",
+  "scanned_at": "2026-12-31T12:24:37.755Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,

@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 93,
-      "report": "https://batch.internet.nl/site/10minutemail.com/23851167/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/10minutemail.com/24002724/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
   "observatory": {
@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=10minutemail.com",
     "tested_at": "2026-12-30T11:56:39.762Z"
   },
-  "scanned_at": "2026-12-30T11:56:40.129Z",
+  "scanned_at": "2026-12-31T12:24:30.814Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

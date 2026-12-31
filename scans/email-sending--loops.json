@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 78,
-      "report": "https://batch.internet.nl/site/loops.so/23850587/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/loops.so/24002032/",
+      "tested_at": "2026-12-31T13:13:20.284Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=loops.so",
     "tested_at": "2026-12-28T13:15:25.894Z"
   },
-  "scanned_at": "2026-12-28T13:15:26.421Z",
+  "scanned_at": "2026-12-31T12:37:46.870Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=loops.so&hideResults=on",
-    "tested_at": "2026-12-25T09:33:44.041Z"
+    "tested_at": "2026-12-31T12:37:46.870Z"
   },
   "trackers": {
     "url": "https://loops.so",

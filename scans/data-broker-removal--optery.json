@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 82,
-      "report": "https://batch.internet.nl/site/www.optery.com/23851046/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/www.optery.com/24002673/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.optery.com",
-    "tested_at": "2026-12-25T08:57:17.014Z"
+    "tested_at": "2026-12-31T12:24:38.541Z"
   },
-  "scanned_at": "2026-12-25T10:17:28.307Z",
+  "scanned_at": "2026-12-31T12:24:39.213Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

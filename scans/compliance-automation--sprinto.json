@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 86,
-      "report": "https://batch.internet.nl/site/app.sprinto.com/23850717/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/app.sprinto.com/24002722/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.sprinto.com",
-    "tested_at": "2026-12-25T08:57:13.782Z"
+    "tested_at": "2026-12-31T12:24:31.794Z"
   },
-  "scanned_at": "2026-12-25T10:12:43.729Z",
+  "scanned_at": "2026-12-31T12:24:32.839Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 61,
-      "report": "https://batch.internet.nl/site/duckduckgo.com/23850420/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/duckduckgo.com/24002267/",
+      "tested_at": "2026-12-31T13:13:20.284Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=duckduckgo.com",
     "tested_at": "2026-12-27T11:12:45.940Z"
   },
-  "scanned_at": "2026-12-30T11:56:38.754Z",
+  "scanned_at": "2026-12-31T12:39:18.584Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=duckduckgo.com&hideResults=on",
-    "tested_at": "2026-12-25T09:37:17.613Z"
+    "tested_at": "2026-12-31T12:39:18.584Z"
   },
   "trackers": {
     "url": "https://duckduckgo.com",

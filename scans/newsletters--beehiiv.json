@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 76,
-      "report": "https://batch.internet.nl/site/www.beehiiv.com/23850404/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/www.beehiiv.com/24002801/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.beehiiv.com",
-    "tested_at": "2026-12-25T08:57:18.138Z"
+    "tested_at": "2026-12-31T12:24:41.118Z"
   },
-  "scanned_at": "2026-12-25T10:17:45.111Z",
+  "scanned_at": "2026-12-31T12:24:42.220Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

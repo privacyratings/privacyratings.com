@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 92,
-      "report": "https://batch.internet.nl/site/crypton.sh/23850367/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/crypton.sh/24002651/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=crypton.sh",
-    "tested_at": "2026-12-25T08:57:23.920Z"
+    "tested_at": "2026-12-31T12:24:51.306Z"
   },
-  "scanned_at": "2026-12-25T10:30:44.473Z",
+  "scanned_at": "2026-12-31T12:24:53.717Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

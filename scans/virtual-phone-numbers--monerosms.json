@@ -9,8 +9,8 @@
   "internetnl": {
     "web": {
       "score": 61,
-      "report": "https://batch.internet.nl/site/monerosms.com/23850527/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/monerosms.com/24002554/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
   "observatory": {
@@ -19,9 +19,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=monerosms.com",
-    "tested_at": "2026-12-25T08:57:25.266Z"
+    "tested_at": "2026-12-31T12:24:54.782Z"
   },
-  "scanned_at": "2026-12-25T10:28:25.170Z",
+  "scanned_at": "2026-12-31T12:24:55.324Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,

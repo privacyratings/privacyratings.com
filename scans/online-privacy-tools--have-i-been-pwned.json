@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 93,
-      "report": "https://batch.internet.nl/site/haveibeenpwned.com/23850415/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/haveibeenpwned.com/24002204/",
+      "tested_at": "2026-12-31T13:13:20.284Z"
     }
   },
   "observatory": {
@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=haveibeenpwned.com",
     "tested_at": "2026-12-30T11:56:44.912Z"
   },
-  "scanned_at": "2026-12-30T11:56:45.134Z",
+  "scanned_at": "2026-12-31T12:24:29.229Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

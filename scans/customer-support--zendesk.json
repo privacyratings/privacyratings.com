@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 73,
-      "report": "https://batch.internet.nl/site/www.zendesk.com/23850879/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/www.zendesk.com/24002943/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.zendesk.com",
-    "tested_at": "2026-12-25T08:57:23.559Z"
+    "tested_at": "2026-12-31T12:24:49.578Z"
   },
-  "scanned_at": "2026-12-26T11:16:23.834Z",
+  "scanned_at": "2026-12-31T12:24:49.985Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 4,

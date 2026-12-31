@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 62,
-      "report": "https://batch.internet.nl/site/grc.strikegraph.com/23851224/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/grc.strikegraph.com/24002716/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=grc.strikegraph.com",
-    "tested_at": "2026-12-25T08:57:14.519Z"
+    "tested_at": "2026-12-31T12:24:33.036Z"
   },
-  "scanned_at": "2026-12-27T11:17:30.417Z",
+  "scanned_at": "2026-12-31T12:24:33.688Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 75,
-      "report": "https://batch.internet.nl/site/substack.com/23851012/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/substack.com/24002781/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=substack.com",
-    "tested_at": "2026-12-25T08:57:22.316Z"
+    "tested_at": "2026-12-31T12:24:47.905Z"
   },
-  "scanned_at": "2026-12-26T11:14:41.758Z",
+  "scanned_at": "2026-12-31T12:24:48.852Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

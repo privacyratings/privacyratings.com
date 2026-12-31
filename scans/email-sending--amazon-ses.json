@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 76,
-      "report": "https://batch.internet.nl/site/aws.amazon.com/23850980/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/aws.amazon.com/24002326/",
+      "tested_at": "2026-12-31T13:13:20.284Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=aws.amazon.com",
     "tested_at": "2026-12-26T11:01:18.188Z"
   },
-  "scanned_at": "2026-12-26T11:01:23.097Z",
+  "scanned_at": "2026-12-31T12:34:35.250Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 12,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=aws.amazon.com&hideResults=on",
-    "tested_at": "2026-12-25T09:26:36.714Z"
+    "tested_at": "2026-12-31T12:34:35.250Z"
   },
   "trackers": {
     "url": "https://aws.amazon.com/ses/",

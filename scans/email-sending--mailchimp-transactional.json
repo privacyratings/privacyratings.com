@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 58,
-      "report": "https://batch.internet.nl/site/mandrillapp.com/23850938/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/mandrillapp.com/24002097/",
+      "tested_at": "2026-12-31T13:13:20.284Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mandrillapp.com",
     "tested_at": "2026-12-28T13:15:26.309Z"
   },
-  "scanned_at": "2026-12-28T13:15:26.659Z",
+  "scanned_at": "2026-12-31T12:35:29.815Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=mandrillapp.com&hideResults=on",
-    "tested_at": "2026-12-25T09:29:30.276Z"
+    "tested_at": "2026-12-31T12:35:29.815Z"
   },
   "trackers": {
     "url": "https://mailchimp.com/features/transactional-email/",

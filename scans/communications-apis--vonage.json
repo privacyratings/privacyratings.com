@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 61,
-      "report": "https://batch.internet.nl/site/vonage.com/23851055/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/vonage.com/24002304/",
+      "tested_at": "2026-12-31T13:13:20.284Z"
     }
   },
   "observatory": {
@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=vonage.com",
     "tested_at": "2026-12-25T08:57:32.194Z"
   },
-  "scanned_at": "2026-12-30T11:56:40.880Z",
+  "scanned_at": "2026-12-31T12:24:31.190Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,

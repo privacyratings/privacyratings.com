@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 73,
-      "report": "https://batch.internet.nl/site/activecampaign.com/23850657/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/activecampaign.com/24002343/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=activecampaign.com",
-    "tested_at": "2026-12-25T08:57:17.635Z"
+    "tested_at": "2026-12-31T12:24:40.646Z"
   },
-  "scanned_at": "2026-12-25T10:17:44.603Z",
+  "scanned_at": "2026-12-31T12:24:41.703Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

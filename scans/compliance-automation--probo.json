@@ -9,8 +9,8 @@
   "internetnl": {
     "web": {
       "score": 80,
-      "report": "https://batch.internet.nl/site/us.probo.com/23851118/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/us.probo.com/24003053/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
   "observatory": {
@@ -19,9 +19,9 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=us.probo.com",
-    "tested_at": "2026-12-25T08:57:13.207Z"
+    "tested_at": "2026-12-31T12:24:27.822Z"
   },
-  "scanned_at": "2026-12-26T11:21:25.488Z",
+  "scanned_at": "2026-12-31T12:24:28.300Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 12,

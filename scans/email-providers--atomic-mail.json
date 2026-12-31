@@ -3,13 +3,13 @@
   "internetnl": {
     "mail": {
       "score": 64,
-      "report": "https://batch.internet.nl/mail/atomicmail.io/23653943/",
-      "tested_at": "2026-12-24T12:18:44.800Z"
+      "report": "https://batch.internet.nl/mail/atomicmail.io/23717507/",
+      "tested_at": "2026-12-31T13:13:20.702Z"
     },
     "web": {
       "score": 75,
-      "report": "https://batch.internet.nl/site/atomicmail.io/23850924/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/atomicmail.io/24003066/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
   "mail": {
@@ -33,7 +33,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-30T11:56:42.614Z",
+    "tested_at": "2026-12-31T12:24:32.281Z",
     "imap": {
       "offered": false
     },
@@ -53,12 +53,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=atomicmail.io",
     "tested_at": "2026-12-26T11:01:19.582Z"
   },
-  "scanned_at": "2026-12-30T11:59:44.057Z",
+  "scanned_at": "2026-12-31T12:29:39.401Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=atomicmail.io&hideResults=on",
-    "tested_at": "2026-12-25T09:02:16.133Z"
+    "tested_at": "2026-12-31T12:29:39.401Z"
   },
   "trackers": {
     "url": "https://atomicmail.io",

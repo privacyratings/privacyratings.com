@@ -2,14 +2,14 @@
   "domain": "webmail.gandi.net",
   "internetnl": {
     "web": {
-      "score": 73,
-      "report": "https://batch.internet.nl/site/webmail.gandi.net/23850706/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "score": 71,
+      "report": "https://batch.internet.nl/site/webmail.gandi.net/24003042/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     },
     "mail": {
       "score": 70,
-      "report": "https://batch.internet.nl/mail/gandi.net/23654016/",
-      "tested_at": "2026-12-24T12:18:44.800Z"
+      "report": "https://batch.internet.nl/mail/gandi.net/23717533/",
+      "tested_at": "2026-12-31T13:13:20.702Z"
     }
   },
   "mail": {
@@ -17,8 +17,8 @@
       "domain": "gandi.net",
       "dnssec": false,
       "mx": [
-        "mail8.gandi.net",
-        "mail12.gandi.net"
+        "mail12.gandi.net",
+        "mail8.gandi.net"
       ],
       "spf": true,
       "dmarc": "none",
@@ -34,7 +34,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-30T11:56:46.350Z",
+    "tested_at": "2026-12-31T12:24:36.383Z",
     "imap": {
       "host": "mail.gandi.net",
       "port": 993,
@@ -91,7 +91,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=webmail.gandi.net",
     "tested_at": "2026-12-26T11:01:21.409Z"
   },
-  "scanned_at": "2026-12-30T12:02:52.044Z",
+  "scanned_at": "2026-12-31T12:24:38.200Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 2,

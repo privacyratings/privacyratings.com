@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 66,
-      "report": "https://batch.internet.nl/site/customer.io/23850571/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/customer.io/24002094/",
+      "tested_at": "2026-12-31T13:13:20.284Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=customer.io",
     "tested_at": "2026-12-28T13:15:24.699Z"
   },
-  "scanned_at": "2026-12-28T13:15:25.025Z",
+  "scanned_at": "2026-12-31T12:34:35.358Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=customer.io&hideResults=on",
-    "tested_at": "2026-12-25T09:29:29.748Z"
+    "tested_at": "2026-12-31T12:34:35.358Z"
   },
   "trackers": {
     "url": "https://customer.io",

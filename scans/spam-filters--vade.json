@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 64,
-      "report": "https://batch.internet.nl/site/cloud.vadesecure.com/23851104/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/cloud.vadesecure.com/24003040/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=cloud.vadesecure.com",
     "tested_at": "2026-12-28T13:15:24.095Z"
   },
-  "scanned_at": "2026-12-28T13:15:25.691Z",
+  "scanned_at": "2026-12-31T12:34:35.028Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=cloud.vadesecure.com&hideResults=on",
-    "tested_at": "2026-12-25T09:29:07.298Z"
+    "tested_at": "2026-12-31T12:34:35.027Z"
   },
   "trackers": {
     "url": "https://www.vadesecure.com/en/",

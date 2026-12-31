@@ -9,8 +9,8 @@
   "internetnl": {
     "web": {
       "score": 75,
-      "report": "https://batch.internet.nl/site/app.keila.io/23851127/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/app.keila.io/24002501/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
   "observatory": {
@@ -19,9 +19,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.keila.io",
-    "tested_at": "2026-12-25T08:57:20.174Z"
+    "tested_at": "2026-12-31T12:24:43.991Z"
   },
-  "scanned_at": "2026-12-25T10:24:00.761Z",
+  "scanned_at": "2026-12-31T12:24:45.989Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

@@ -2,9 +2,9 @@
   "domain": "nadanada.me",
   "internetnl": {
     "web": {
-      "score": 73,
-      "report": "https://batch.internet.nl/site/nadanada.me/23851080/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "score": 75,
+      "report": "https://batch.internet.nl/site/nadanada.me/24003023/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=nadanada.me",
-    "tested_at": "2026-12-25T08:57:25.529Z"
+    "tested_at": "2026-12-31T12:24:55.171Z"
   },
-  "scanned_at": "2026-12-25T10:28:25.922Z",
+  "scanned_at": "2026-12-31T12:24:56.835Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,

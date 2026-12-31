@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 62,
-      "report": "https://batch.internet.nl/site/switch.egress.com/23850565/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/switch.egress.com/24002850/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=switch.egress.com",
     "tested_at": "2026-12-28T13:15:15.507Z"
   },
-  "scanned_at": "2026-12-28T13:15:20.533Z",
+  "scanned_at": "2026-12-31T12:31:35.222Z",
   "ssllabs": {
     "grade": "A-",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=switch.egress.com&hideResults=on",
-    "tested_at": "2026-12-25T09:22:34.005Z"
+    "tested_at": "2026-12-31T12:31:35.222Z"
   },
   "trackers": {
     "url": "https://www.egress.com",

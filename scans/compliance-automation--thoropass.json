@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 80,
-      "report": "https://batch.internet.nl/site/login.thoropass.com/23850730/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/login.thoropass.com/24002627/",
+      "tested_at": "2026-12-31T13:13:20.284Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=login.thoropass.com",
-    "tested_at": "2026-12-25T08:57:14.680Z"
+    "tested_at": "2026-12-31T12:24:33.924Z"
   },
-  "scanned_at": "2026-12-25T10:12:49.714Z",
+  "scanned_at": "2026-12-31T12:24:34.181Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 12,

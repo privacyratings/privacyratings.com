@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 73,
-      "report": "https://batch.internet.nl/site/voice.google.com/23851169/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/voice.google.com/24002708/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 9,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=voice.google.com",
-    "tested_at": "2026-12-25T08:57:24.130Z"
+    "tested_at": "2026-12-31T12:24:51.351Z"
   },
-  "scanned_at": "2026-12-25T10:29:48.478Z",
+  "scanned_at": "2026-12-31T12:24:51.610Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

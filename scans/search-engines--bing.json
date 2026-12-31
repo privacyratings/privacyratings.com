@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 75,
-      "report": "https://batch.internet.nl/site/www.bing.com/23850967/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/www.bing.com/24002986/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
   "observatory": {
@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.bing.com",
     "tested_at": "2026-12-28T13:15:31.533Z"
   },
-  "scanned_at": "2026-12-28T13:15:31.822Z",
+  "scanned_at": "2026-12-31T12:39:18.148Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 11,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.bing.com&hideResults=on",
-    "tested_at": "2026-12-25T09:37:16.066Z"
+    "tested_at": "2026-12-31T12:39:18.148Z"
   },
   "trackers": {
     "url": "https://www.bing.com",

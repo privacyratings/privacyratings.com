@@ -3,13 +3,13 @@
   "internetnl": {
     "mail": {
       "score": 100,
-      "report": "https://batch.internet.nl/mail/soverin.nl/23653909/",
-      "tested_at": "2026-12-24T12:18:44.800Z"
+      "report": "https://batch.internet.nl/mail/soverin.nl/23717539/",
+      "tested_at": "2026-12-31T13:13:20.702Z"
     },
     "web": {
-      "score": 96,
-      "report": "https://batch.internet.nl/site/soverin.com/23850596/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "score": 100,
+      "report": "https://batch.internet.nl/site/soverin.com/24003084/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
   "mail": {

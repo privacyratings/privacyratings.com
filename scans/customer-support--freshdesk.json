@@ -3,8 +3,8 @@
   "internetnl": {
     "web": {
       "score": 59,
-      "report": "https://batch.internet.nl/site/www.freshworks.com/23851215/",
-      "tested_at": "2026-12-24T12:23:46.552Z"
+      "report": "https://batch.internet.nl/site/www.freshworks.com/24002721/",
+      "tested_at": "2026-12-31T13:13:20.285Z"
     }
   },
   "observatory": {
@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.freshworks.com",
-    "tested_at": "2026-12-25T08:57:23.312Z"
+    "tested_at": "2026-12-31T12:24:48.962Z"
   },
-  "scanned_at": "2026-12-25T10:26:27.747Z",
+  "scanned_at": "2026-12-31T12:24:49.238Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
