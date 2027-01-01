@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=silent.link",
-    "tested_at": "2026-12-25T08:57:27.508Z"
+    "tested_at": "2027-01-01T12:53:27.129Z"
   },
-  "scanned_at": "2026-12-26T11:12:18.006Z",
+  "scanned_at": "2027-01-01T12:53:27.690Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.google.com",
     "tested_at": "2026-12-28T13:15:31.972Z"
   },
-  "scanned_at": "2026-12-28T13:15:32.385Z",
+  "scanned_at": "2027-01-01T12:53:27.538Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 16,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.google.com&hideResults=on",
-    "tested_at": "2026-12-25T09:37:21.821Z"
+    "tested_at": "2027-01-01T12:53:27.538Z"
   },
   "trackers": {
     "url": "https://www.google.com",

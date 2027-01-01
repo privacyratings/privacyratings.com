@@ -13,9 +13,9 @@
     "tests_passed": 7,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=bandwidth.com",
-    "tested_at": "2026-12-25T08:57:28.810Z"
+    "tested_at": "2027-01-01T12:53:29.188Z"
   },
-  "scanned_at": "2026-12-26T11:15:53.194Z",
+  "scanned_at": "2027-01-01T12:53:30.292Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,

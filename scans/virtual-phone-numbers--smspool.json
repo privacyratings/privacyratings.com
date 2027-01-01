@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.smspool.net",
-    "tested_at": "2026-12-25T08:57:27.629Z"
+    "tested_at": "2027-01-01T12:53:27.890Z"
   },
-  "scanned_at": "2026-12-25T10:33:13.082Z",
+  "scanned_at": "2027-01-01T12:53:28.434Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=brevo.com",
     "tested_at": "2026-12-28T13:15:24.191Z"
   },
-  "scanned_at": "2026-12-28T13:15:26.201Z",
+  "scanned_at": "2027-01-01T12:53:26.863Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 8,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=brevo.com&hideResults=on",
-    "tested_at": "2026-12-25T09:42:36.091Z"
+    "tested_at": "2027-01-01T12:53:26.863Z"
   },
   "trackers": {
     "url": "https://www.brevo.com",

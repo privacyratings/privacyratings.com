@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mojeek.com",
     "tested_at": "2026-12-26T11:01:23.279Z"
   },
-  "scanned_at": "2026-12-26T11:01:25.223Z",
+  "scanned_at": "2027-01-01T12:54:36.638Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=mojeek.com&hideResults=on",
-    "tested_at": "2026-12-25T09:48:59.957Z"
+    "tested_at": "2027-01-01T12:54:36.638Z"
   },
   "trackers": {
     "url": "https://www.mojeek.com",

@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=uruky.com",
     "tested_at": "2026-12-29T12:39:47.938Z"
   },
-  "scanned_at": "2026-12-29T12:39:49.630Z",
+  "scanned_at": "2027-01-01T12:56:09.097Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=uruky.com&hideResults=on",
-    "tested_at": "2026-12-25T09:45:16.955Z"
+    "tested_at": "2027-01-01T12:56:09.097Z"
   },
   "trackers": {
     "url": "https://uruky.com",

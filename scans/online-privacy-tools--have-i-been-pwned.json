@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=haveibeenpwned.com",
     "tested_at": "2026-12-30T11:56:44.912Z"
   },
-  "scanned_at": "2026-12-31T12:24:29.229Z",
+  "scanned_at": "2027-01-01T13:03:45.707Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=haveibeenpwned.com&hideResults=on",
-    "tested_at": "2026-12-25T09:57:10.486Z"
+    "tested_at": "2027-01-01T13:03:45.707Z"
   },
   "trackers": {
     "url": "https://haveibeenpwned.com",

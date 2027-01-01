@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=marginalia-search.com",
     "tested_at": "2026-12-29T12:39:42.656Z"
   },
-  "scanned_at": "2026-12-30T11:56:39.038Z",
+  "scanned_at": "2027-01-01T12:56:08.857Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=marginalia-search.com&hideResults=on",
-    "tested_at": "2026-12-25T09:37:55.239Z"
+    "tested_at": "2027-01-01T12:56:08.857Z"
   },
   "trackers": {
     "url": "https://marginalia-search.com",

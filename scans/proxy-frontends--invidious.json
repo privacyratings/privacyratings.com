@@ -21,7 +21,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=invidious.io",
     "tested_at": "2026-12-29T12:39:51.951Z"
   },
-  "scanned_at": "2026-12-30T11:56:40.399Z",
+  "scanned_at": "2027-01-01T12:59:27.541Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 1,

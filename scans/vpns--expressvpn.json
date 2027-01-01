@@ -19,9 +19,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.expressvpn.com",
-    "tested_at": "2026-12-25T08:57:34.504Z"
+    "tested_at": "2027-01-01T12:53:40.410Z"
   },
-  "scanned_at": "2026-12-25T10:40:14.501Z",
+  "scanned_at": "2027-01-01T12:53:41.252Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

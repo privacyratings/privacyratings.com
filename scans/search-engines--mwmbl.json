@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mwmbl.org",
     "tested_at": "2026-12-29T12:39:43.586Z"
   },
-  "scanned_at": "2026-12-30T11:56:39.092Z",
+  "scanned_at": "2027-01-01T12:56:02.636Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=mwmbl.org&hideResults=on",
-    "tested_at": "2026-12-25T09:42:01.058Z"
+    "tested_at": "2027-01-01T12:56:02.635Z"
   },
   "trackers": {
     "url": "https://mwmbl.org",

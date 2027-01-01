@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.startpage.com",
     "tested_at": "2026-12-29T12:39:45.307Z"
   },
-  "scanned_at": "2026-12-29T12:39:45.552Z",
+  "scanned_at": "2027-01-01T12:57:07.450Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=www.startpage.com&hideResults=on",
-    "tested_at": "2026-12-25T09:41:33.416Z"
+    "tested_at": "2027-01-01T12:57:07.450Z"
   },
   "trackers": {
     "url": "https://www.startpage.com",

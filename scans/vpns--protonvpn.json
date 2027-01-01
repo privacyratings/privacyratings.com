@@ -19,9 +19,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=protonvpn.com",
-    "tested_at": "2026-12-25T09:03:35.663Z"
+    "tested_at": "2027-01-01T12:53:42.176Z"
   },
-  "scanned_at": "2026-12-26T11:15:19.549Z",
+  "scanned_at": "2027-01-01T12:53:44.030Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

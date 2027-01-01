@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=riseup.net",
-    "tested_at": "2026-12-25T09:03:35.811Z"
+    "tested_at": "2027-01-01T12:53:42.532Z"
   },
-  "scanned_at": "2026-12-25T10:41:41.725Z",
+  "scanned_at": "2027-01-01T12:53:43.459Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

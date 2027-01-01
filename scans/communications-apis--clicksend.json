@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=clicksend.com",
-    "tested_at": "2026-12-25T08:57:28.897Z"
+    "tested_at": "2027-01-01T12:53:30.242Z"
   },
-  "scanned_at": "2026-12-25T10:35:33.317Z",
+  "scanned_at": "2027-01-01T12:53:32.323Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,

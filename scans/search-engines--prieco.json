@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=prieco.net",
     "tested_at": "2026-12-29T12:39:44.653Z"
   },
-  "scanned_at": "2026-12-31T12:24:30.678Z",
+  "scanned_at": "2027-01-01T12:57:33.344Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=prieco.net&hideResults=on",
-    "tested_at": "2026-12-25T09:42:59.829Z"
+    "tested_at": "2027-01-01T12:57:33.344Z"
   },
   "trackers": {
     "url": "https://prieco.net",

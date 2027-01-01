@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=plivo.com",
-    "tested_at": "2026-12-25T08:57:29.934Z"
+    "tested_at": "2027-01-01T12:53:32.470Z"
   },
-  "scanned_at": "2026-12-28T13:24:12.877Z",
+  "scanned_at": "2027-01-01T12:53:32.947Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 4,

@@ -34,7 +34,7 @@
         "pop3s": null
       }
     },
-    "tested_at": "2026-12-31T12:24:50.858Z",
+    "tested_at": "2027-01-01T12:54:02.338Z",
     "imap": {
       "host": "imap.mailfence.com",
       "port": 993,
@@ -88,7 +88,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mailfence.com",
     "tested_at": "2026-12-27T11:12:35.608Z"
   },
-  "scanned_at": "2026-12-31T12:24:52.843Z",
+  "scanned_at": "2027-01-01T12:54:04.636Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

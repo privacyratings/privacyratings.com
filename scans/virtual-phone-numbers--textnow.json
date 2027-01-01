@@ -13,9 +13,9 @@
     "tests_passed": 10,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.textnow.com",
-    "tested_at": "2026-12-25T08:57:28.160Z"
+    "tested_at": "2027-01-01T12:53:28.556Z"
   },
-  "scanned_at": "2026-12-26T11:15:19.401Z",
+  "scanned_at": "2027-01-01T12:53:29.058Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

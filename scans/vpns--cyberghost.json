@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.cyberghostvpn.com",
-    "tested_at": "2026-12-25T08:57:33.926Z"
+    "tested_at": "2027-01-01T12:53:39.696Z"
   },
-  "scanned_at": "2026-12-25T10:42:28.854Z",
+  "scanned_at": "2027-01-01T12:53:40.336Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 4,
