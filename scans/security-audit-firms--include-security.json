@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=includesecurity.com",
     "tested_at": "2026-12-30T11:56:54.766Z"
   },
-  "scanned_at": "2026-12-30T11:56:55.718Z",
+  "scanned_at": "2027-01-02T11:40:06.525Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=includesecurity.com&hideResults=on",
-    "tested_at": "2026-12-25T10:05:15.724Z"
+    "tested_at": "2027-01-02T11:40:06.525Z"
   },
   "trackers": {
     "url": "https://includesecurity.com",

@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=hubspot.com",
     "tested_at": "2026-12-31T12:24:42.449Z"
   },
-  "scanned_at": "2026-12-31T12:24:46.247Z",
+  "scanned_at": "2027-01-02T11:47:27.807Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=hubspot.com&hideResults=on",
-    "tested_at": "2026-12-25T10:19:34.765Z"
+    "tested_at": "2027-01-02T11:47:27.806Z"
   },
   "trackers": {
     "url": "https://www.hubspot.com",

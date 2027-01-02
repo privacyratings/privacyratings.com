@@ -4,7 +4,7 @@
     "repo": "trycompai/comp",
     "license": "AGPL-3.0",
     "archived": false,
-    "checked_at": "2026-12-25T08:55:49.438Z"
+    "checked_at": "2027-01-02T11:33:07.820Z"
   },
   "internetnl": {
     "web": {
@@ -21,12 +21,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.trycomp.ai",
     "tested_at": "2026-12-30T11:57:04.239Z"
   },
-  "scanned_at": "2026-12-30T11:57:05.127Z",
+  "scanned_at": "2027-01-02T11:44:32.294Z",
   "ssllabs": {
     "grade": "A",
     "endpoints": 2,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=app.trycomp.ai&hideResults=on",
-    "tested_at": "2026-12-25T10:11:07.535Z"
+    "tested_at": "2027-01-02T11:44:32.293Z"
   },
   "trackers": {
     "url": "https://www.trycomp.ai",

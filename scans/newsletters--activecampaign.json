@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=activecampaign.com",
     "tested_at": "2026-12-31T12:24:40.646Z"
   },
-  "scanned_at": "2026-12-31T12:24:41.703Z",
+  "scanned_at": "2027-01-02T11:51:11.582Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 4,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=activecampaign.com&hideResults=on",
-    "tested_at": "2026-12-25T10:17:44.603Z"
+    "tested_at": "2027-01-02T11:51:11.582Z"
   },
   "trackers": {
     "url": "https://www.activecampaign.com",

@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=codeberg.org",
     "tested_at": "2026-12-25T09:10:33.977Z"
   },
-  "scanned_at": "2027-01-01T12:53:28.032Z",
+  "scanned_at": "2027-01-02T11:33:13.943Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,
@@ -24,8 +24,7 @@
   },
   "trackers": {
     "url": "https://codeberg.org",
-    "skipped": "The website is a code host or app store page, not a site run by the project.",
-    "tested_at": "2026-09-30T13:19:24.206Z",
-    "last_error": "HTTP 403"
+    "found": [],
+    "tested_at": "2027-01-02T11:33:13.943Z"
   }
 }

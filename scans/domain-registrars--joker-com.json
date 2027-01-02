@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=joker.com",
-    "tested_at": "2026-12-25T09:03:52.580Z"
+    "tested_at": "2027-01-02T11:33:30.095Z"
   },
-  "scanned_at": "2026-12-26T11:21:26.758Z",
+  "scanned_at": "2027-01-02T11:33:32.008Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

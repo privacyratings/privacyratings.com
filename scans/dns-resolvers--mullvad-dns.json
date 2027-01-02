@@ -13,9 +13,9 @@
     "tests_passed": 12,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=mullvad.net",
-    "tested_at": "2026-12-25T09:03:40.455Z"
+    "tested_at": "2027-01-02T11:33:16.045Z"
   },
-  "scanned_at": "2026-12-25T10:47:42.657Z",
+  "scanned_at": "2027-01-02T11:33:18.290Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

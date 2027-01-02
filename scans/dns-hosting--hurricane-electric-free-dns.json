@@ -13,9 +13,9 @@
     "tests_passed": 8,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=dns.he.net",
-    "tested_at": "2026-12-25T09:03:49.540Z"
+    "tested_at": "2027-01-02T11:33:24.354Z"
   },
-  "scanned_at": "2026-12-28T13:25:33.519Z",
+  "scanned_at": "2027-01-02T11:33:25.966Z",
   "ssllabs": {
     "grade": "B",
     "endpoints": 1,

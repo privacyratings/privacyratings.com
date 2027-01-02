@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=app.luadns.com",
-    "tested_at": "2026-12-25T09:03:49.596Z"
+    "tested_at": "2027-01-02T11:33:25.956Z"
   },
-  "scanned_at": "2026-12-25T10:53:22.489Z",
+  "scanned_at": "2027-01-02T11:33:26.729Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

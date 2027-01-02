@@ -15,12 +15,12 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=leastauthority.com",
     "tested_at": "2026-12-30T11:56:55.990Z"
   },
-  "scanned_at": "2026-12-30T11:56:58.357Z",
+  "scanned_at": "2027-01-02T11:42:54.334Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,
     "report": "https://www.ssllabs.com/ssltest/analyze.html?d=leastauthority.com&hideResults=on",
-    "tested_at": "2026-12-25T10:07:29.902Z"
+    "tested_at": "2027-01-02T11:42:54.334Z"
   },
   "trackers": {
     "url": "https://leastauthority.com",

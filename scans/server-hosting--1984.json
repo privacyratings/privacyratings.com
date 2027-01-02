@@ -13,9 +13,9 @@
     "tests_passed": 11,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=1984.hosting",
-    "tested_at": "2026-12-25T09:03:55.379Z"
+    "tested_at": "2027-01-02T11:33:35.784Z"
   },
-  "scanned_at": "2026-12-25T10:58:00.057Z",
+  "scanned_at": "2027-01-02T11:33:37.834Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 1,

@@ -15,7 +15,7 @@
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.radicallyopensecurity.com",
     "tested_at": "2026-12-30T11:56:58.810Z"
   },
-  "scanned_at": "2026-12-30T11:57:01.104Z",
+  "scanned_at": "2027-01-02T11:44:18.335Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 2,

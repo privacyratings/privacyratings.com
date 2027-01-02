@@ -13,9 +13,9 @@
     "tests_passed": 7,
     "tests_quantity": 12,
     "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.godaddy.com",
-    "tested_at": "2026-12-25T09:03:50.708Z"
+    "tested_at": "2027-01-02T11:33:26.765Z"
   },
-  "scanned_at": "2026-12-25T10:51:41.248Z",
+  "scanned_at": "2027-01-02T11:33:27.279Z",
   "ssllabs": {
     "grade": "A+",
     "endpoints": 3,
